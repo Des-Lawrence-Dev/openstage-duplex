@@ -1,0 +1,139 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "chime_15_combo",
+  "name": "Chime 15 Combo",
+  "category": "amp_combo",
+  "description": "Smaller top-boost chime: sparkling and touch-sensitive.",
+  "era_style": "1950s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 15,
+  "speakers": "1x12",
+  "default_cab": "chime_1x12",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "vox_chime",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 1,
+      "paGain": 1.0,
+      "paVmax": 22.0,
+      "paP": 1.8,
+      "paCross": 0.0,
+      "paSag": 0.2,
+      "otHpHz": 70.0,
+      "otLpHz": 9500.0,
+      "presHz": 4200.0,
+      "nfbPresBase": 2.0,
+      "watts": 15,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 40,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 60,
+              "lp": 13000,
+              "shelfHz": 1800,
+              "shelfDb": 4,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 22,
+              "gMax": 22,
+              "vmax": 75,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 18,
+              "gMax": 18,
+              "vmax": 80,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 220000.0,
+            "R2": 220000.0,
+            "R3": 220000.0,
+            "R4": 100000.0,
+            "C1": 4.7e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 3000,
+          "brightDb": 4,
+          "cutHz": 8000.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Cut",
+      "param": "extra",
+      "index": 7,
+      "default": 0.2
+    }
+  ],
+  "fixed_params": {
+    "mid": 0.5,
+    "presence": 0.5,
+    "master": 0.5,
+    "voice": 0.5,
+    "level": 0.5
+  },
+  "art": "art/chime_15_combo.svg",
+  "palette": {
+    "body": "#335c67",
+    "accent": "#f4f1de"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

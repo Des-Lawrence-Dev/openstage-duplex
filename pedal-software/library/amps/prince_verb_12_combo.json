@@ -1,0 +1,145 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "prince_verb_12_combo",
+  "name": "Prince Verb 12",
+  "category": "amp_combo",
+  "description": "Small, characterful and easy to push, with reverb and tremolo.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 12,
+  "speakers": "1x10",
+  "default_cab": "blackface_1x10",
+  "builtin_fx": [
+    "spring_reverb",
+    "tremolo"
+  ],
+  "builtin_fx_chain": [
+    {
+      "fx": "tremolo",
+      "library_id": "bias_tremolo_60s",
+      "family": "modulation",
+      "position": "after_amp_before_cab",
+      "note": "stand-in block; not the amp's own circuit"
+    },
+    {
+      "fx": "spring_reverb",
+      "library_id": "blackface_amp_spring",
+      "family": "reverb",
+      "position": "after_amp_before_cab",
+      "note": "stand-in block; not the amp's own circuit"
+    }
+  ],
+  "engine": {
+    "family": "amp",
+    "kind": "fender_blackface",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 26.0,
+      "paP": 2.2,
+      "paCross": 0.0,
+      "paSag": 0.26,
+      "otHpHz": 80.0,
+      "otLpHz": 6500.0,
+      "presHz": 4200.0,
+      "nfbPresBase": 2.0,
+      "watts": 12,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 1,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 42,
+              "vmax": 75,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 1500,
+              "shelfDb": 2,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 28,
+              "gMax": 28,
+              "vmax": 80,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 4800.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 2200,
+          "brightDb": 5
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.45
+    },
+    {
+      "label": "Reverb",
+      "param": "extra",
+      "index": 7,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "mid": 0.5,
+    "presence": 0.5,
+    "master": 0.5,
+    "voice": 0.5,
+    "level": 0.5
+  },
+  "art": "art/prince_verb_12_combo.svg",
+  "palette": {
+    "body": "#101820",
+    "accent": "#c8c8c8"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

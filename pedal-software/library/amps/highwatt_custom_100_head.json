@@ -1,0 +1,139 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "highwatt_custom_100_head",
+  "name": "Highwatt Custom 100 Head",
+  "category": "amp_head",
+  "description": "Super-clean, brutal headroom with a tight, articulate low end.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 100,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "hiwatt",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 70.0,
+      "paP": 2.0,
+      "paCross": 0.03,
+      "paSag": 0.05,
+      "otHpHz": 40.0,
+      "otLpHz": 8200.0,
+      "presHz": 3600.0,
+      "nfbPresBase": -2.0,
+      "watts": 100,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 2,
+              "gMax": 20,
+              "vmax": 120,
+              "bias": 0.15,
+              "hp": 35,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 15,
+              "gMax": 15,
+              "vmax": 120,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 12,
+              "gMax": 12,
+              "vmax": 140,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "stackKind": 3,
+          "gainRangeDb": 36.0,
+          "brightHz": 2500,
+          "brightDb": 2
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.7
+    }
+  ],
+  "fixed_params": {
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/highwatt_custom_100_head.svg",
+  "palette": {
+    "body": "#3a3a3a",
+    "accent": "#d8d8d8"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

@@ -1,0 +1,280 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "mark_five_combo",
+  "name": "Mark Five Combo",
+  "category": "amp_combo",
+  "description": "Modern, versatile Mark combo with multiple voicings.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 90,
+  "speakers": "1x12",
+  "default_cab": "mesa_1x12",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "mesa_mark",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 36.0,
+      "paP": 2.6,
+      "paCross": 0.015,
+      "paSag": 0.08,
+      "otHpHz": 45.0,
+      "otLpHz": 10000.0,
+      "presHz": 4000.0,
+      "nfbPresBase": -1.0,
+      "watts": 90,
+      "numVoices": 3,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 30,
+              "vmax": 80,
+              "bias": 0.15,
+              "hp": 40,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 25,
+              "gMax": 25,
+              "vmax": 80,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 18,
+              "gMax": 18,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "masterLaw": 1,
+          "brightHz": 2400,
+          "brightDb": 3
+        },
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 55,
+              "vmax": 68,
+              "bias": 0.15,
+              "hp": 60,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 42,
+              "gMax": 42,
+              "vmax": 65,
+              "bias": 0.15,
+              "hp": 90,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 85,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "masterLaw": 1,
+          "contourDb": 4
+        },
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 5,
+              "gMax": 85,
+              "vmax": 58,
+              "bias": 0.15,
+              "hp": 90,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 62,
+              "gMax": 62,
+              "vmax": 58,
+              "bias": 0.15,
+              "hp": 120,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 26,
+              "gMax": 26,
+              "vmax": 65,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 85,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1,
+          "contourDb": 6
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.55
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Mode",
+      "param": "voice",
+      "index": 6,
+      "default": 0.5
+    },
+    {
+      "label": "Contour",
+      "param": "extra",
+      "index": 7,
+      "default": 0.2
+    }
+  ],
+  "fixed_params": {
+    "level": 0.5
+  },
+  "art": "art/mark_five_combo.svg",
+  "palette": {
+    "body": "#1f1f1f",
+    "accent": "#c9a24b"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

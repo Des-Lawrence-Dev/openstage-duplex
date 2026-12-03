@@ -1,0 +1,364 @@
+{
+  "family": "amps",
+  "count": 51,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "showtime_85_head",
+      "name": "Showtime 85 Head",
+      "category": "amp_head",
+      "manifest": "amps/showtime_85_head.json",
+      "art": "art/showtime_85_head.svg"
+    },
+    {
+      "id": "duo_showtime_100_head",
+      "name": "Duo Showtime 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/duo_showtime_100_head.json",
+      "art": "art/duo_showtime_100_head.svg"
+    },
+    {
+      "id": "tweed_bass_head_59",
+      "name": "Tweed Bass Head 59",
+      "category": "amp_head",
+      "manifest": "amps/tweed_bass_head_59.json",
+      "art": "art/tweed_bass_head_59.svg"
+    },
+    {
+      "id": "valve_titan_300_head",
+      "name": "Valve Titan 300 Head",
+      "category": "amp_head",
+      "manifest": "amps/valve_titan_300_head.json",
+      "art": "art/valve_titan_300_head.svg"
+    },
+    {
+      "id": "brit_stack_45_head",
+      "name": "Brit Stack 45 Head",
+      "category": "amp_head",
+      "manifest": "amps/brit_stack_45_head.json",
+      "art": "art/brit_stack_45_head.svg"
+    },
+    {
+      "id": "perspex_lead_100_head",
+      "name": "Perspex Lead 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/perspex_lead_100_head.json",
+      "art": "art/perspex_lead_100_head.svg"
+    },
+    {
+      "id": "perspex_lead_50_head",
+      "name": "Perspex Lead 50 Head",
+      "category": "amp_head",
+      "manifest": "amps/perspex_lead_50_head.json",
+      "art": "art/perspex_lead_50_head.svg"
+    },
+    {
+      "id": "crunch_master_800_head",
+      "name": "Crunch Master 800 Head",
+      "category": "amp_head",
+      "manifest": "amps/crunch_master_800_head.json",
+      "art": "art/crunch_master_800_head.svg"
+    },
+    {
+      "id": "silver_jubilant_100_head",
+      "name": "Silver Jubilant 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/silver_jubilant_100_head.json",
+      "art": "art/silver_jubilant_100_head.svg"
+    },
+    {
+      "id": "twin_channel_900_head",
+      "name": "Twin Channel 900 Head",
+      "category": "amp_head",
+      "manifest": "amps/twin_channel_900_head.json",
+      "art": "art/twin_channel_900_head.svg"
+    },
+    {
+      "id": "quad_channel_410_head",
+      "name": "Quad Channel 410 Head",
+      "category": "amp_head",
+      "manifest": "amps/quad_channel_410_head.json",
+      "art": "art/quad_channel_410_head.svg"
+    },
+    {
+      "id": "deep_brit_100_head",
+      "name": "Deep Brit 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/deep_brit_100_head.json",
+      "art": "art/deep_brit_100_head.svg"
+    },
+    {
+      "id": "chime_100_head",
+      "name": "Chime 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/chime_100_head.json",
+      "art": "art/chime_100_head.svg"
+    },
+    {
+      "id": "highwatt_custom_100_head",
+      "name": "Highwatt Custom 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/highwatt_custom_100_head.json",
+      "art": "art/highwatt_custom_100_head.svg"
+    },
+    {
+      "id": "mark_lead_2c_head",
+      "name": "Mark Lead 2C Head",
+      "category": "amp_head",
+      "manifest": "amps/mark_lead_2c_head.json",
+      "art": "art/mark_lead_2c_head.svg"
+    },
+    {
+      "id": "dual_rectify_100_head",
+      "name": "Dual Rectify 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/dual_rectify_100_head.json",
+      "art": "art/dual_rectify_100_head.svg"
+    },
+    {
+      "id": "triple_rectify_150_head",
+      "name": "Triple Rectify 150 Head",
+      "category": "amp_head",
+      "manifest": "amps/triple_rectify_150_head.json",
+      "art": "art/triple_rectify_150_head.svg"
+    },
+    {
+      "id": "mark_five_head",
+      "name": "Mark Five Head",
+      "category": "amp_head",
+      "manifest": "amps/mark_five_head.json",
+      "art": "art/mark_five_head.svg"
+    },
+    {
+      "id": "solo_lead_100_head",
+      "name": "Solo Lead 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/solo_lead_100_head.json",
+      "art": "art/solo_lead_100_head.svg"
+    },
+    {
+      "id": "fifty_one_fifty_120_head",
+      "name": "Fifty One Fifty 120 Head",
+      "category": "amp_head",
+      "manifest": "amps/fifty_one_fifty_120_head.json",
+      "art": "art/fifty_one_fifty_120_head.svg"
+    },
+    {
+      "id": "rapture_100_head",
+      "name": "Rapture 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/rapture_100_head.json",
+      "art": "art/rapture_100_head.svg"
+    },
+    {
+      "id": "vee_four_100_head",
+      "name": "Vee Four 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/vee_four_100_head.json",
+      "art": "art/vee_four_100_head.svg"
+    },
+    {
+      "id": "rocker_verb_100_head",
+      "name": "Rocker Verb 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/rocker_verb_100_head.json",
+      "art": "art/rocker_verb_100_head.svg"
+    },
+    {
+      "id": "tangerine_120_head",
+      "name": "Tangerine 120 Head",
+      "category": "amp_head",
+      "manifest": "amps/tangerine_120_head.json",
+      "art": "art/tangerine_120_head.svg"
+    },
+    {
+      "id": "brown_eye_100_head",
+      "name": "Brown Eye 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/brown_eye_100_head.json",
+      "art": "art/brown_eye_100_head.svg"
+    },
+    {
+      "id": "boutique_ods_100_head",
+      "name": "Boutique ODS 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/boutique_ods_100_head.json",
+      "art": "art/boutique_ods_100_head.svg"
+    },
+    {
+      "id": "deluxe_verb_22_combo",
+      "name": "Deluxe Verb 22",
+      "category": "amp_combo",
+      "manifest": "amps/deluxe_verb_22_combo.json",
+      "art": "art/deluxe_verb_22_combo.svg"
+    },
+    {
+      "id": "twin_verb_85_combo",
+      "name": "Twin Verb 85",
+      "category": "amp_combo",
+      "manifest": "amps/twin_verb_85_combo.json",
+      "art": "art/twin_verb_85_combo.svg"
+    },
+    {
+      "id": "prince_verb_12_combo",
+      "name": "Prince Verb 12",
+      "category": "amp_combo",
+      "manifest": "amps/prince_verb_12_combo.json",
+      "art": "art/prince_verb_12_combo.svg"
+    },
+    {
+      "id": "champ_5_tweed_combo",
+      "name": "Champ 5 Tweed",
+      "category": "amp_combo",
+      "manifest": "amps/champ_5_tweed_combo.json",
+      "art": "art/champ_5_tweed_combo.svg"
+    },
+    {
+      "id": "tweed_deluxe_15_combo",
+      "name": "Tweed Deluxe 15",
+      "category": "amp_combo",
+      "manifest": "amps/tweed_deluxe_15_combo.json",
+      "art": "art/tweed_deluxe_15_combo.svg"
+    },
+    {
+      "id": "tweed_bass_4x10_combo",
+      "name": "Tweed Bass 4x10",
+      "category": "amp_combo",
+      "manifest": "amps/tweed_bass_4x10_combo.json",
+      "art": "art/tweed_bass_4x10_combo.svg"
+    },
+    {
+      "id": "super_verb_40_combo",
+      "name": "Super Verb 40",
+      "category": "amp_combo",
+      "manifest": "amps/super_verb_40_combo.json",
+      "art": "art/super_verb_40_combo.svg"
+    },
+    {
+      "id": "vibro_lux_verb_35_combo",
+      "name": "Vibro Lux Verb 35",
+      "category": "amp_combo",
+      "manifest": "amps/vibro_lux_verb_35_combo.json",
+      "art": "art/vibro_lux_verb_35_combo.svg"
+    },
+    {
+      "id": "break_bass_15_combo",
+      "name": "Break Bass 15",
+      "category": "amp_combo",
+      "manifest": "amps/break_bass_15_combo.json",
+      "art": "art/break_bass_15_combo.svg"
+    },
+    {
+      "id": "chime_15_combo",
+      "name": "Chime 15 Combo",
+      "category": "amp_combo",
+      "manifest": "amps/chime_15_combo.json",
+      "art": "art/chime_15_combo.svg"
+    },
+    {
+      "id": "chime_30_top_boost_combo",
+      "name": "Chime 30 Top Boost",
+      "category": "amp_combo",
+      "manifest": "amps/chime_30_top_boost_combo.json",
+      "art": "art/chime_30_top_boost_combo.svg"
+    },
+    {
+      "id": "crunch_master_800_combo",
+      "name": "Crunch Master 800 Combo",
+      "category": "amp_combo",
+      "manifest": "amps/crunch_master_800_combo.json",
+      "art": "art/crunch_master_800_combo.svg"
+    },
+    {
+      "id": "mark_lead_2c_combo",
+      "name": "Mark Lead 2C Combo",
+      "category": "amp_combo",
+      "manifest": "amps/mark_lead_2c_combo.json",
+      "art": "art/mark_lead_2c_combo.svg"
+    },
+    {
+      "id": "mark_five_combo",
+      "name": "Mark Five Combo",
+      "category": "amp_combo",
+      "manifest": "amps/mark_five_combo.json",
+      "art": "art/mark_five_combo.svg"
+    },
+    {
+      "id": "boutique_chime_dc30_combo",
+      "name": "Boutique Chime DC30",
+      "category": "amp_combo",
+      "manifest": "amps/boutique_chime_dc30_combo.json",
+      "art": "art/boutique_chime_dc30_combo.svg"
+    },
+    {
+      "id": "boutique_chime_hc30_combo",
+      "name": "Boutique Chime HC30",
+      "category": "amp_combo",
+      "manifest": "amps/boutique_chime_hc30_combo.json",
+      "art": "art/boutique_chime_hc30_combo.svg"
+    },
+    {
+      "id": "jazz_clean_120_combo",
+      "name": "Jazz Clean 120",
+      "category": "amp_combo",
+      "manifest": "amps/jazz_clean_120_combo.json",
+      "art": "art/jazz_clean_120_combo.svg"
+    },
+    {
+      "id": "express_wreck_30_combo",
+      "name": "Express Wreck 30",
+      "category": "amp_combo",
+      "manifest": "amps/express_wreck_30_combo.json",
+      "art": "art/express_wreck_30_combo.svg"
+    },
+    {
+      "id": "mac_18_boutique_combo",
+      "name": "Mac 18 Boutique",
+      "category": "amp_combo",
+      "manifest": "amps/mac_18_boutique_combo.json",
+      "art": "art/mac_18_boutique_combo.svg"
+    },
+    {
+      "id": "classic_30_valve_combo",
+      "name": "Classic 30 Valve",
+      "category": "amp_combo",
+      "manifest": "amps/classic_30_valve_combo.json",
+      "art": "art/classic_30_valve_combo.svg"
+    },
+    {
+      "id": "studio_preamp_x100",
+      "name": "Studio Preamp X-100",
+      "category": "amp_rack",
+      "manifest": "amps/studio_preamp_x100.json",
+      "art": "art/studio_preamp_x100.svg"
+    },
+    {
+      "id": "triple_lead_preamp_3x",
+      "name": "Triple Lead Preamp 3X",
+      "category": "amp_rack",
+      "manifest": "amps/triple_lead_preamp_3x.json",
+      "art": "art/triple_lead_preamp_3x.svg"
+    },
+    {
+      "id": "tube_preamp_mp1",
+      "name": "Tube Preamp MP-1",
+      "category": "amp_rack",
+      "manifest": "amps/tube_preamp_mp1.json",
+      "art": "art/tube_preamp_mp1.svg"
+    },
+    {
+      "id": "dual_mode_preamp_jm1",
+      "name": "Dual Mode Preamp JM-1",
+      "category": "amp_rack",
+      "manifest": "amps/dual_mode_preamp_jm1.json",
+      "art": "art/dual_mode_preamp_jm1.svg"
+    },
+    {
+      "id": "rack_lead_preamp_88",
+      "name": "Rack Lead Preamp 88",
+      "category": "amp_rack",
+      "manifest": "amps/rack_lead_preamp_88.json",
+      "art": "art/rack_lead_preamp_88.svg"
+    }
+  ]
+}

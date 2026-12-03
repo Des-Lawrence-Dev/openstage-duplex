@@ -1,0 +1,230 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "brown_eye_100_head",
+  "name": "Brown Eye 100 Head",
+  "category": "amp_head",
+  "description": "Modded-brit gain, very tight and defined, with a saturation voice.",
+  "era_style": "2010s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 100,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "british_modded",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 46.0,
+      "paP": 2.0,
+      "paCross": 0.03,
+      "paSag": 0.14,
+      "otHpHz": 60.0,
+      "otLpHz": 8200.0,
+      "presHz": 3600.0,
+      "nfbPresBase": -2.0,
+      "watts": 100,
+      "numVoices": 2,
+      "voices": [
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 70,
+              "vmax": 62,
+              "bias": 0.15,
+              "hp": 100,
+              "lp": 13000,
+              "shelfHz": 1000,
+              "shelfDb": 3,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 45,
+              "gMax": 45,
+              "vmax": 60,
+              "bias": 0.15,
+              "hp": 130,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 22,
+              "gMax": 22,
+              "vmax": 66,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 85,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 220000.0,
+            "R2": 1000000.0,
+            "R3": 22000.0,
+            "R4": 33000.0,
+            "C1": 4.7e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1,
+          "brightHz": 2600,
+          "brightDb": 3
+        },
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 5,
+              "gMax": 95,
+              "vmax": 58,
+              "bias": 0.15,
+              "hp": 130,
+              "lp": 13000,
+              "shelfHz": 1000,
+              "shelfDb": 3,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 65,
+              "gMax": 65,
+              "vmax": 56,
+              "bias": 0.15,
+              "hp": 160,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 24,
+              "gMax": 24,
+              "vmax": 62,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 85,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 220000.0,
+            "R2": 1000000.0,
+            "R3": 22000.0,
+            "R4": 33000.0,
+            "C1": 4.7e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.55
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Voice",
+      "param": "voice",
+      "index": 6,
+      "default": 0.2
+    }
+  ],
+  "fixed_params": {
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/brown_eye_100_head.svg",
+  "palette": {
+    "body": "#5d4037",
+    "accent": "#ffd54f"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

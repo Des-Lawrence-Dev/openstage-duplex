@@ -1,0 +1,145 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "twin_verb_85_combo",
+  "name": "Twin Verb 85",
+  "category": "amp_combo",
+  "description": "Loud, glassy clean: huge headroom, shimmering reverb and tremolo.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 85,
+  "speakers": "2x12",
+  "default_cab": "blackface_open_2x12",
+  "builtin_fx": [
+    "spring_reverb",
+    "tremolo"
+  ],
+  "builtin_fx_chain": [
+    {
+      "fx": "tremolo",
+      "library_id": "bias_tremolo_60s",
+      "family": "modulation",
+      "position": "after_amp_before_cab",
+      "note": "stand-in block; not the amp's own circuit"
+    },
+    {
+      "fx": "spring_reverb",
+      "library_id": "blackface_amp_spring",
+      "family": "reverb",
+      "position": "after_amp_before_cab",
+      "note": "stand-in block; not the amp's own circuit"
+    }
+  ],
+  "engine": {
+    "family": "amp",
+    "kind": "fender_blackface",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 48.0,
+      "paP": 2.6,
+      "paCross": 0.015,
+      "paSag": 0.12,
+      "otHpHz": 45.0,
+      "otLpHz": 11000.0,
+      "presHz": 4000.0,
+      "nfbPresBase": -4.0,
+      "watts": 85,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 1,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 40,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 1500,
+              "shelfDb": 2,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 30,
+              "gMax": 30,
+              "vmax": 110,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 10000.0,
+            "R4": 100000.0,
+            "C1": 1.2e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 2200,
+          "brightDb": 5
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.35
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Reverb",
+      "param": "extra",
+      "index": 7,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "mid": 0.5,
+    "presence": 0.5,
+    "master": 0.5,
+    "voice": 0.5,
+    "level": 0.5
+  },
+  "art": "art/twin_verb_85_combo.svg",
+  "palette": {
+    "body": "#16213e",
+    "accent": "#e0e0e0"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

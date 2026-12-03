@@ -1,0 +1,91 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "champ_5_tweed_combo",
+  "name": "Champ 5 Tweed",
+  "category": "amp_combo",
+  "description": "Five-watt single-ended tweed: one knob, instant dirt, a recording favourite.",
+  "era_style": "1950s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 5,
+  "speakers": "1x8",
+  "default_cab": "tweed_1x8",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "fender_tweed",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 1,
+      "paGain": 1.0,
+      "paVmax": 17.0,
+      "paP": 2.0,
+      "paCross": 0.0,
+      "paSag": 0.32,
+      "otHpHz": 80.0,
+      "otLpHz": 6500.0,
+      "presHz": 4200.0,
+      "nfbPresBase": 2.0,
+      "watts": 5,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 1,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 100,
+              "vmax": 45,
+              "bias": 0.15,
+              "hp": 25,
+              "lp": 9000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 0,
+          "post": [],
+          "stackKind": 0,
+          "gainRangeDb": 36.0,
+          "brightHz": 1800,
+          "brightDb": 2
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "bass": 0.5,
+    "mid": 0.5,
+    "treble": 0.5,
+    "presence": 0.5,
+    "master": 0.5,
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/champ_5_tweed_combo.svg",
+  "palette": {
+    "body": "#d7b56d",
+    "accent": "#3b2f1d"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

@@ -1,0 +1,160 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "fifty_one_fifty_120_head",
+  "name": "Fifty One Fifty 120 Head",
+  "category": "amp_head",
+  "description": "Tight, aggressive high-gain stage head for hard rock and metal.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 120,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "highgain_modern",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 40.0,
+      "paP": 2.6,
+      "paCross": 0.015,
+      "paSag": 0.12,
+      "otHpHz": 45.0,
+      "otLpHz": 10000.0,
+      "presHz": 4000.0,
+      "nfbPresBase": 0.0,
+      "watts": 120,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 80,
+              "vmax": 58,
+              "bias": 0.15,
+              "hp": 100,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 55,
+              "gMax": 55,
+              "vmax": 58,
+              "bias": 0.15,
+              "hp": 130,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 24,
+              "gMax": 24,
+              "vmax": 62,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 85,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 20000.0,
+            "R4": 68000.0,
+            "C1": 2.7e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1,
+          "brightHz": 2600,
+          "brightDb": 2
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.6
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/fifty_one_fifty_120_head.svg",
+  "palette": {
+    "body": "#111111",
+    "accent": "#d6a21e"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

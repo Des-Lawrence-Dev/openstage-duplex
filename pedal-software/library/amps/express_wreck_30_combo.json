@@ -1,0 +1,138 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "express_wreck_30_combo",
+  "name": "Express Wreck 30",
+  "category": "amp_combo",
+  "description": "Boutique legend: hairy, harmonically rich, and very touch-sensitive.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 30,
+  "speakers": "1x12",
+  "default_cab": "boutique_1x12",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "boutique_chime",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 28.0,
+      "paP": 2.0,
+      "paCross": 0.0,
+      "paSag": 0.2,
+      "otHpHz": 70.0,
+      "otLpHz": 9500.0,
+      "presHz": 4200.0,
+      "nfbPresBase": 2.0,
+      "watts": 30,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 60,
+              "vmax": 65,
+              "bias": 0.15,
+              "hp": 40,
+              "lp": 13000,
+              "shelfHz": 1400,
+              "shelfDb": 3,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 34,
+              "gMax": 34,
+              "vmax": 65,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 22,
+              "gMax": 22,
+              "vmax": 75,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 2400,
+          "brightDb": 3
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "mid": 0.5,
+    "master": 0.5,
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/express_wreck_30_combo.svg",
+  "palette": {
+    "body": "#6b4e3d",
+    "accent": "#f5e6c8"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

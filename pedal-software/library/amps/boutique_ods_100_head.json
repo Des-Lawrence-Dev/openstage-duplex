@@ -1,0 +1,232 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "boutique_ods_100_head",
+  "name": "Boutique ODS 100 Head",
+  "category": "amp_head",
+  "description": "Legendary smooth, bell-like overdrive with a mid-boost voicing.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 100,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "boutique_clean",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 40.0,
+      "paP": 2.6,
+      "paCross": 0.015,
+      "paSag": 0.16,
+      "otHpHz": 45.0,
+      "otLpHz": 11000.0,
+      "presHz": 4000.0,
+      "nfbPresBase": -4.0,
+      "watts": 100,
+      "numVoices": 2,
+      "voices": [
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 50,
+              "vmax": 75,
+              "bias": 0.15,
+              "hp": 35,
+              "lp": 13000,
+              "shelfHz": 1400,
+              "shelfDb": 3,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 30,
+              "gMax": 30,
+              "vmax": 75,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 15,
+              "gMax": 15,
+              "vmax": 80,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 18,
+              "gMax": 18,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1,
+          "brightHz": 2400,
+          "brightDb": 3
+        },
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 80,
+              "vmax": 65,
+              "bias": 0.15,
+              "hp": 60,
+              "lp": 13000,
+              "shelfHz": 1400,
+              "shelfDb": 3,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 40,
+              "gMax": 40,
+              "vmax": 65,
+              "bias": 0.15,
+              "hp": 80,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 18,
+              "gMax": 18,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 18,
+              "gMax": 18,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1,
+          "brightHz": 2400,
+          "brightDb": 2
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Boost",
+      "param": "voice",
+      "index": 6,
+      "default": 0.2
+    }
+  ],
+  "fixed_params": {
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/boutique_ods_100_head.svg",
+  "palette": {
+    "body": "#6d4c41",
+    "accent": "#ffe0b2"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

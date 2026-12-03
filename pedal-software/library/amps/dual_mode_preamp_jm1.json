@@ -1,0 +1,219 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "dual_mode_preamp_jm1",
+  "name": "Dual Mode Preamp JM-1",
+  "category": "amp_rack",
+  "description": "Programmable-era British preamp: crunch and lead modes with a cleaner solid-state output.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 0,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "rack_preamp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 2,
+      "paGain": 1.0,
+      "paVmax": 28.0,
+      "paSag": 0.0,
+      "otHpHz": 30.0,
+      "otLpHz": 18000.0,
+      "ssClipV": 0.95,
+      "presHz": 5000.0,
+      "nfbPresBase": 0.0,
+      "watts": 0,
+      "numVoices": 2,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 48,
+              "vmax": 66,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 11000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 34,
+              "gMax": 34,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 26,
+              "gMax": 26,
+              "vmax": 82,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 220000.0,
+            "R2": 1000000.0,
+            "R3": 22000.0,
+            "R4": 33000.0,
+            "C1": 4.7e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 2800,
+          "brightDb": 4
+        },
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 62,
+              "vmax": 62,
+              "bias": 0.15,
+              "hp": 60,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 46,
+              "gMax": 46,
+              "vmax": 64,
+              "bias": 0.15,
+              "hp": 90,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 26,
+              "gMax": 26,
+              "vmax": 66,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 22,
+              "gMax": 22,
+              "vmax": 84,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 220000.0,
+            "R2": 1000000.0,
+            "R3": 22000.0,
+            "R4": 33000.0,
+            "C1": 4.7e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1,
+          "brightHz": 2600,
+          "brightDb": 3
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.55
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Mode",
+      "param": "voice",
+      "index": 6,
+      "default": 0.3
+    }
+  ],
+  "fixed_params": {
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/dual_mode_preamp_jm1.svg",
+  "palette": {
+    "body": "#101010",
+    "accent": "#e0a526"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

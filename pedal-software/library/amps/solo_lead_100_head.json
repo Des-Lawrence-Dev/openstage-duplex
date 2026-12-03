@@ -1,0 +1,160 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "solo_lead_100_head",
+  "name": "Solo Lead 100 Head",
+  "category": "amp_head",
+  "description": "The original high-gain boutique head: thick, smooth, singing.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 100,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "boutique_highgain",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 46.0,
+      "paP": 2.0,
+      "paCross": 0.03,
+      "paSag": 0.14,
+      "otHpHz": 60.0,
+      "otLpHz": 8200.0,
+      "presHz": 3600.0,
+      "nfbPresBase": -2.0,
+      "watts": 100,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 75,
+              "vmax": 60,
+              "bias": 0.15,
+              "hp": 60,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 50,
+              "gMax": 50,
+              "vmax": 58,
+              "bias": 0.15,
+              "hp": 100,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 25,
+              "gMax": 25,
+              "vmax": 62,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 85,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 1000000.0,
+            "R3": 25000.0,
+            "R4": 47000.0,
+            "C1": 4.7e-10,
+            "C2": 2e-08,
+            "C3": 2e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1,
+          "brightHz": 2600,
+          "brightDb": 3
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.6
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.55
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/solo_lead_100_head.svg",
+  "palette": {
+    "body": "#a31621",
+    "accent": "#fcf7ff"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

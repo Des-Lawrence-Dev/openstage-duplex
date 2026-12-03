@@ -1,0 +1,129 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "tweed_deluxe_15_combo",
+  "name": "Tweed Deluxe 15",
+  "category": "amp_combo",
+  "description": "Raw, dynamic tweed crunch: two volumes, one tone.",
+  "era_style": "1950s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 15,
+  "speakers": "1x12",
+  "default_cab": "tweed_1x12",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "fender_tweed",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 24.0,
+      "paP": 2.0,
+      "paCross": 0.015,
+      "paSag": 0.3,
+      "otHpHz": 45.0,
+      "otLpHz": 7500.0,
+      "presHz": 4000.0,
+      "nfbPresBase": -4.0,
+      "watts": 15,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 65,
+              "vmax": 60,
+              "bias": 0.15,
+              "hp": 25,
+              "lp": 11000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 30,
+              "gMax": 30,
+              "vmax": 60,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 25,
+              "gMax": 25,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 10000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 1800,
+          "brightDb": 3,
+          "stackMidFixed": 0.35
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "bass": 0.5,
+    "mid": 0.5,
+    "presence": 0.5,
+    "master": 0.5,
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/tweed_deluxe_15_combo.svg",
+  "palette": {
+    "body": "#c9a35c",
+    "accent": "#3a2c12"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

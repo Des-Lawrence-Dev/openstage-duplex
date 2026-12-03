@@ -1,0 +1,139 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "chime_100_head",
+  "name": "Chime 100 Head",
+  "category": "amp_head",
+  "description": "Big British chime: the 30-watt sound with four EL34s.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 100,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "vox_chime",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 46.0,
+      "paP": 2.0,
+      "paCross": 0.03,
+      "paSag": 0.14,
+      "otHpHz": 60.0,
+      "otLpHz": 11000.0,
+      "presHz": 3600.0,
+      "nfbPresBase": -2.0,
+      "watts": 100,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 38,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 60,
+              "lp": 14000,
+              "shelfHz": 1800,
+              "shelfDb": 4,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 22,
+              "gMax": 22,
+              "vmax": 80,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 18,
+              "gMax": 18,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 1000000.0,
+            "R2": 1000000.0,
+            "R3": 10000.0,
+            "R4": 100000.0,
+            "C1": 5e-11,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 3000,
+          "brightDb": 4,
+          "cutHz": 9000.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Cut",
+      "param": "extra",
+      "index": 7,
+      "default": 0.2
+    }
+  ],
+  "fixed_params": {
+    "mid": 0.5,
+    "presence": 0.5,
+    "master": 0.5,
+    "voice": 0.5,
+    "level": 0.5
+  },
+  "art": "art/chime_100_head.svg",
+  "palette": {
+    "body": "#0d1b2a",
+    "accent": "#c0c0c0"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

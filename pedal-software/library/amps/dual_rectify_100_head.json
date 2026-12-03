@@ -1,0 +1,284 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "dual_rectify_100_head",
+  "name": "Dual Rectify 100 Head",
+  "category": "amp_head",
+  "description": "Scooped, tight modern metal with three gain modes.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 100,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "mesa_rectifier",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 38.0,
+      "paP": 2.6,
+      "paCross": 0.015,
+      "paSag": 0.22,
+      "otHpHz": 45.0,
+      "otLpHz": 9000.0,
+      "presHz": 4000.0,
+      "nfbPresBase": -1.0,
+      "watts": 100,
+      "numVoices": 3,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 45,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 60,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 35,
+              "gMax": 35,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 90,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "masterLaw": 1,
+          "brightHz": 2500,
+          "brightDb": 3
+        },
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 70,
+              "vmax": 62,
+              "bias": 0.15,
+              "hp": 80,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 55,
+              "gMax": 55,
+              "vmax": 60,
+              "bias": 0.15,
+              "hp": 110,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 24,
+              "gMax": 24,
+              "vmax": 65,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1
+        },
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 5,
+              "gMax": 100,
+              "vmax": 56,
+              "bias": 0.15,
+              "hp": 100,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 70,
+              "gMax": 70,
+              "vmax": 55,
+              "bias": 0.15,
+              "hp": 130,
+              "lp": 13000,
+              "shelfHz": 900,
+              "shelfDb": 2,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 26,
+              "gMax": 26,
+              "vmax": 60,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 250000.0,
+            "R3": 25000.0,
+            "R4": 100000.0,
+            "C1": 2.5e-10,
+            "C2": 1.0000000000000001e-07,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.55
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Mode",
+      "param": "voice",
+      "index": 6,
+      "default": 0.9
+    }
+  ],
+  "fixed_params": {
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/dual_rectify_100_head.svg",
+  "palette": {
+    "body": "#4a4e69",
+    "accent": "#f2e9e4"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

@@ -1,0 +1,143 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "tweed_bass_head_59",
+  "name": "Tweed Bass Head 59",
+  "category": "amp_head",
+  "description": "The blueprint tweed head: loose, fat and ready to break up.",
+  "era_style": "1950s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 50,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "fender_tweed",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 32.0,
+      "paP": 2.6,
+      "paCross": 0.015,
+      "paSag": 0.28,
+      "otHpHz": 45.0,
+      "otLpHz": 10000.0,
+      "presHz": 4000.0,
+      "nfbPresBase": -4.0,
+      "watts": 50,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 46,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 25,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 35,
+              "gMax": 35,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 32,
+              "gMax": 32,
+              "vmax": 80,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 1000000.0,
+            "R3": 25000.0,
+            "R4": 56000.0,
+            "C1": 2.5e-10,
+            "C2": 2e-08,
+            "C3": 2e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 2000,
+          "brightDb": 4
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.45
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "master": 0.5,
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/tweed_bass_head_59.svg",
+  "palette": {
+    "body": "#d9b26f",
+    "accent": "#4a3b1a"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

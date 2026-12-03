@@ -1,0 +1,143 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "perspex_lead_100_head",
+  "name": "Perspex Lead 100 Head",
+  "category": "amp_head",
+  "description": "The classic metal-panel roar: raw, loud, harmonically rich.",
+  "era_style": "late 1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 100,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "british_plexi",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 46.0,
+      "paP": 2.0,
+      "paCross": 0.03,
+      "paSag": 0.14,
+      "otHpHz": 60.0,
+      "otLpHz": 8200.0,
+      "presHz": 3600.0,
+      "nfbPresBase": -2.0,
+      "watts": 100,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 52,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 12000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 34,
+              "gMax": 34,
+              "vmax": 75,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 700,
+              "shelfDb": 2,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 26,
+              "gMax": 26,
+              "vmax": 85,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 1000000.0,
+            "R3": 25000.0,
+            "R4": 56000.0,
+            "C1": 5e-10,
+            "C2": 2.2000000000000002e-08,
+            "C3": 2.2000000000000002e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "brightHz": 2800,
+          "brightDb": 5
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.6
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.55
+    }
+  ],
+  "fixed_params": {
+    "master": 0.5,
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/perspex_lead_100_head.svg",
+  "palette": {
+    "body": "#d4af37",
+    "accent": "#1a1a1a"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

@@ -1,0 +1,134 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "tangerine_120_head",
+  "name": "Tangerine 120 Head",
+  "category": "amp_head",
+  "description": "Classic orange-panel head: huge, woolly mids for fuzz and doom.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 120,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "orange_style",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 40.0,
+      "paP": 2.0,
+      "paCross": 0.03,
+      "paSag": 0.18,
+      "otHpHz": 60.0,
+      "otLpHz": 8200.0,
+      "presHz": 3600.0,
+      "nfbPresBase": -2.0,
+      "watts": 120,
+      "numVoices": 1,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 3,
+              "gMax": 45,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 50,
+              "lp": 13000,
+              "shelfHz": 900,
+              "shelfDb": 3,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 30,
+              "gMax": 30,
+              "vmax": 70,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 85,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "stackKind": 3,
+          "gainRangeDb": 36.0,
+          "brightHz": 2200,
+          "brightDb": 3
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.6
+    }
+  ],
+  "fixed_params": {
+    "presence": 0.5,
+    "voice": 0.5,
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/tangerine_120_head.svg",
+  "palette": {
+    "body": "#ff6d00",
+    "accent": "#2b2b2b"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}

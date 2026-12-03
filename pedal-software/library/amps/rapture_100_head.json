@@ -1,0 +1,273 @@
+{
+  "schema": "pedal-library/amp/1",
+  "id": "rapture_100_head",
+  "name": "Rapture 100 Head",
+  "category": "amp_head",
+  "description": "Three-channel boutique: rich, saturated and detailed.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "watts": 100,
+  "speakers": "",
+  "default_cab": "",
+  "builtin_fx": [],
+  "builtin_fx_chain": [],
+  "engine": {
+    "family": "amp",
+    "kind": "boutique_highgain",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "paKind": 0,
+      "paGain": 1.0,
+      "paVmax": 46.0,
+      "paP": 2.0,
+      "paCross": 0.03,
+      "paSag": 0.14,
+      "otHpHz": 60.0,
+      "otLpHz": 8200.0,
+      "presHz": 3600.0,
+      "nfbPresBase": -2.0,
+      "watts": 100,
+      "numVoices": 3,
+      "voices": [
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 35,
+              "vmax": 75,
+              "bias": 0.15,
+              "hp": 45,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 26,
+              "gMax": 26,
+              "vmax": 75,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 18,
+              "gMax": 18,
+              "vmax": 95,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 1000000.0,
+            "R3": 33000.0,
+            "R4": 51000.0,
+            "C1": 2.2e-10,
+            "C2": 1.5000000000000002e-08,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "masterLaw": 1,
+          "brightHz": 2500,
+          "brightDb": 3
+        },
+        {
+          "nPre": 2,
+          "pre": [
+            {
+              "gMin": 4,
+              "gMax": 60,
+              "vmax": 66,
+              "bias": 0.15,
+              "hp": 60,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 45,
+              "gMax": 45,
+              "vmax": 64,
+              "bias": 0.15,
+              "hp": 90,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 1000000.0,
+            "R3": 33000.0,
+            "R4": 51000.0,
+            "C1": 2.2e-10,
+            "C2": 1.5000000000000002e-08,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 36.0,
+          "masterLaw": 1
+        },
+        {
+          "nPre": 3,
+          "pre": [
+            {
+              "gMin": 5,
+              "gMax": 90,
+              "vmax": 58,
+              "bias": 0.15,
+              "hp": 90,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 60,
+              "gMax": 60,
+              "vmax": 58,
+              "bias": 0.15,
+              "hp": 120,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            },
+            {
+              "gMin": 24,
+              "gMax": 24,
+              "vmax": 64,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "gainStage": 0,
+          "nPost": 1,
+          "post": [
+            {
+              "gMin": 20,
+              "gMax": 20,
+              "vmax": 90,
+              "bias": 0.15,
+              "hp": 30,
+              "lp": 13000,
+              "shelfHz": 0,
+              "shelfDb": 0,
+              "gridK": 2.0
+            }
+          ],
+          "ts": {
+            "R1": 250000.0,
+            "R2": 1000000.0,
+            "R3": 33000.0,
+            "R4": 51000.0,
+            "C1": 2.2e-10,
+            "C2": 1.5000000000000002e-08,
+            "C3": 4.7000000000000004e-08
+          },
+          "stackKind": 1,
+          "gainRangeDb": 46.0,
+          "masterLaw": 1
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "gain",
+      "index": 0,
+      "default": 0.55
+    },
+    {
+      "label": "Bass",
+      "param": "bass",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "mid",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "treble",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Presence",
+      "param": "presence",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Master",
+      "param": "master",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Channel",
+      "param": "voice",
+      "index": 6,
+      "default": 0.8
+    }
+  ],
+  "fixed_params": {
+    "extra": 0.5,
+    "level": 0.5
+  },
+  "art": "art/rapture_100_head.svg",
+  "palette": {
+    "body": "#2d1e2f",
+    "accent": "#e0aaff"
+  },
+  "circuit_basis": {
+    "level": "tone stack from published component values; gain stages approximate",
+    "fitted": [
+      "gain staging",
+      "power amp"
+    ]
+  },
+  "model_status": "behavioural model of the amplifier circuit family; not a capture or sample of any product; use with a cabinet block"
+}
