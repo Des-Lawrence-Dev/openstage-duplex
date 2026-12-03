@@ -8,7 +8,7 @@
 
 ## Status
 
-> Design stage. Renders, UI mockups, architecture notes and an early software prototype exist (the software is not published here yet). **No physical prototype has been built yet.**
+> Design stage. Renders, UI mockups, architecture notes and an early software prototype exist (the software prototype is published in `pedal-software/` and `companion-software/`; it has not been tested on real hardware). **No physical prototype has been built yet.**
 
 ## Design renders
 
@@ -54,11 +54,12 @@ Early simulator screens (the on-device UI is still being designed):
 | `chassis-design/` | 3D model (Blender) and build script |
 | `hardware/` | Bill of materials and cost estimate (PCB and electronics designs to come) |
 | `docs/` | Specification, 3D model notes and images |
-| `pedal-software/`, `companion-software/` | Planned: on-device software and companion editor app |
+| `pedal-software/` | On-device C++17 audio engine, DSP model library, touchscreen UI and tests (early prototype, not yet tested on real hardware) |
+| `companion-software/` | Browser-based companion editor app (open `index.html`, or use the macOS launcher) |
 
 ## 3D model
 
-The pedal model is a Blender file with a build script that regenerates it: see [`chassis-design/`](chassis-design/) and [`docs/3D-MODEL.md`](docs/3D-MODEL.md). An interactive exploded build view is planned and is not in the repo yet.
+The pedal model is a Blender file (stored gzip-compressed as `pedal_3d_v3.blend.gz`; decompress before opening) with a build script that regenerates it: see [`chassis-design/`](chassis-design/) and [`docs/3D-MODEL.md`](docs/3D-MODEL.md). An interactive exploded build view is planned and is not in the repo yet.
 
 ## Licence
 
