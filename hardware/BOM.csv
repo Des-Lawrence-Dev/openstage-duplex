@@ -1,0 +1,39 @@
+ref,category,item,qty,unit_low_gbp,unit_high_gbp,ext_low_gbp,ext_high_gbp,price_basis
+C1,Compute,"ARM compute cartridge (CM5-class module, 8GB RAM)",1,55,110,55,110,Sourced anchor
+C2,Compute,Cartridge socket/connector and heat-spreader interface,1,15,40,15,40,Planning estimate
+C3,Compute,M.2 NVMe SSD 256GB (user upgradeable),1,20,40,20,40,Planning estimate
+C4,Compute,Temperature sensors,3,1,3,3,9,Planning estimate
+D1,Display,Touchscreen 10-12in IPS capacitive,1,45,110,45,110,Planning estimate
+D2,Display,Footswitch scribble strips (small OLED/LCD),10,4,12,40,120,Planning estimate
+D3,Display,Encoder scribble strips,6,4,12,24,72,Planning estimate
+U1,Controls,"Footswitches, rugged momentary with LED ring",10,6,20,60,200,Planning estimate
+U2,Controls,Endless push encoders with LED ring,6,4,14,24,84,Planning estimate
+U3,Controls,Encoder knobs,6,1,4,6,24,Planning estimate
+U4,Controls,Switch module PCBs (daisy-chained),4,3,8,12,32,Planning estimate
+U5,Controls,"Control board (I/O MCU, LED/scribble drivers, MIDI opto)",1,12,30,12,30,Planning estimate
+A1,Audio,ADC/DAC codec (2 in / 6 out class),1,15,45,15,45,Planning estimate
+A2,Audio,"Input stages: mic/line/Hi-Z, 2 channels",2,4,12,8,24,Planning estimate
+A3,Audio,"Balanced output drivers (XLR L/R, TRS L/R)",4,2,5,8,20,Planning estimate
+A4,Audio,Low-jitter master clock oscillator,1,3,10,3,10,Planning estimate
+A5,Audio,USB audio isolator,1,6,15,6,15,Planning estimate
+A6,Audio,Headphone amplifier,1,3,8,3,8,Planning estimate
+A7,Audio,Phantom 48V supply and relays,1,5,15,5,15,Planning estimate
+A8,Audio,"Audio I/O board (PCB, passives, regulators)",1,25,60,25,60,Planning estimate
+K1,Connectors,Combo XLR/TRS inputs (Neutrik NCJ-series),2,3,6,6,12,Sourced anchor
+K2,Connectors,"XLR male outputs, balanced",2,3,7,6,14,Planning estimate
+K3,Connectors,"1/4in TRS outputs, balanced",2,1.5,4,3,8,Sourced anchor
+K4,Connectors,1/4in jacks: 2 FX send/returns,4,1.5,3.5,6,14,Planning estimate
+K5,Connectors,"1/4in jacks: EXP 1-2, AUX 1-2",4,1.5,3.5,6,14,Planning estimate
+K6,Connectors,Headphone jack,1,1.5,4,1.5,4,Planning estimate
+K7,Connectors,MIDI in/out 5-pin DIN,2,1,3,2,6,Planning estimate
+K8,Connectors,"USB-C (computer), USB-C (service), 2x USB-A",4,0.8,3,3.2,12,Planning estimate
+K9,Connectors,Ethernet RJ45 with magnetics,1,2,6,2,6,Planning estimate
+K10,Connectors,SD card slot,1,1,3,1,3,Planning estimate
+K11,Connectors,S/PDIF and word clock jacks,2,2,5,4,10,Planning estimate
+K12,Connectors,Ground-lift switches (XLR),2,1,3,2,6,Planning estimate
+K13,Connectors,IEC C14 inlet with fuse and mains filter,1,4,10,4,10,Planning estimate
+P1,Power,"Certified AC-DC module, 24V 60-100W",1,18,40,18,40,Planning estimate
+P2,Power,Rail generation and regulation,1,8,20,8,20,Planning estimate
+T1,Thermal,"Heat spreader, thermal interface and low-noise rear fan",1,10,30,10,30,Planning estimate
+M1,Mechanical,"Aluminium enclosure, faceplate and rear panels",1,120,350,120,350,Planning estimate
+M2,Mechanical,"Fasteners, standoffs, shielding, gaskets, cabling",1,15,40,15,40,Planning estimate
