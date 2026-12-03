@@ -1,0 +1,85 @@
+{
+  "schema": "pedal-library/mic/1",
+  "id": "tube_condenser_67",
+  "name": "Tube Condenser 67",
+  "category": "microphone",
+  "description": "Warm, thick tube condenser.",
+  "mic_type": "condenser",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "mic",
+    "latency_samples": 0,
+    "config": {
+      "hpHz": 30,
+      "proxDb": 8,
+      "lpHz": 14000,
+      "airDb": 0,
+      "darkDb": 0,
+      "darkHz": 6000,
+      "warmDb": 1.0,
+      "pk": [
+        {
+          "f": 150,
+          "g": 1.5,
+          "q": 0.8
+        },
+        {
+          "f": 7000,
+          "g": 2,
+          "q": 1.0
+        }
+      ],
+      "figure8": 0
+    }
+  },
+  "controls": [
+    {
+      "label": "Distance",
+      "param": "dist",
+      "index": 0,
+      "default": 0.2
+    },
+    {
+      "label": "Position",
+      "param": "pos",
+      "index": 1,
+      "default": 0.3
+    },
+    {
+      "label": "Low cut",
+      "param": "lowcut",
+      "index": 2,
+      "default": 0.0
+    },
+    {
+      "label": "High cut",
+      "param": "highcut",
+      "index": 3,
+      "default": 1.0
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "Room",
+      "param": "room",
+      "index": 5,
+      "default": 0.0
+    }
+  ],
+  "art": "art/tube_condenser_67.svg",
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "proximity effect",
+      "presence peaks",
+      "roll-off from general character of published plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture of any product"
+}

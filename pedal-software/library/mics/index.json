@@ -1,0 +1,77 @@
+{
+  "family": "mics",
+  "count": 10,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "dyno_57",
+      "name": "Dyno 57",
+      "category": "microphone",
+      "manifest": "mics/dyno_57.json",
+      "art": "art/dyno_57.svg"
+    },
+    {
+      "id": "big_dyno_42",
+      "name": "Big Dyno 42",
+      "category": "microphone",
+      "manifest": "mics/big_dyno_42.json",
+      "art": "art/big_dyno_42.svg"
+    },
+    {
+      "id": "flat_dyno_60",
+      "name": "Flat Dyno 60",
+      "category": "microphone",
+      "manifest": "mics/flat_dyno_60.json",
+      "art": "art/flat_dyno_60.svg"
+    },
+    {
+      "id": "ribbon_r12",
+      "name": "Ribbon R12",
+      "category": "microphone",
+      "manifest": "mics/ribbon_r12.json",
+      "art": "art/ribbon_r12.svg"
+    },
+    {
+      "id": "double_ribbon_16",
+      "name": "Double Ribbon 16",
+      "category": "microphone",
+      "manifest": "mics/double_ribbon_16.json",
+      "art": "art/double_ribbon_16.svg"
+    },
+    {
+      "id": "british_ribbon_38",
+      "name": "British Ribbon 38",
+      "category": "microphone",
+      "manifest": "mics/british_ribbon_38.json",
+      "art": "art/british_ribbon_38.svg"
+    },
+    {
+      "id": "large_condenser_87",
+      "name": "Large Condenser 87",
+      "category": "microphone",
+      "manifest": "mics/large_condenser_87.json",
+      "art": "art/large_condenser_87.svg"
+    },
+    {
+      "id": "open_condenser_414",
+      "name": "Open Condenser 414",
+      "category": "microphone",
+      "manifest": "mics/open_condenser_414.json",
+      "art": "art/open_condenser_414.svg"
+    },
+    {
+      "id": "tube_condenser_67",
+      "name": "Tube Condenser 67",
+      "category": "microphone",
+      "manifest": "mics/tube_condenser_67.json",
+      "art": "art/tube_condenser_67.svg"
+    },
+    {
+      "id": "broadcast_dynamic_7b",
+      "name": "Broadcast Dynamic 7B",
+      "category": "microphone",
+      "manifest": "mics/broadcast_dynamic_7b.json",
+      "art": "art/broadcast_dynamic_7b.svg"
+    }
+  ]
+}
