@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Pedal Companion</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#14161a;--p1:#1c1f25;--p2:#242831;--ln:#323744;--tx:#e6e8ec;--mu:#8b93a3;--ac:#ff9f1c;--ok:#4cc38a;--bad:#ef5a5a;--bl:#4aa3ff}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font:13px/1.35 -apple-system,Segoe UI,Roboto,sans-serif}
+button,select,input{font:inherit;color:inherit}
+button{background:var(--p2);border:1px solid var(--ln);border-radius:6px;padding:5px 10px;cursor:pointer}button:hover{border-color:var(--ac)}
+button.pri{background:var(--ac);color:#111;border-color:var(--ac);font-weight:600}
+input,select{background:#0f1115;border:1px solid var(--ln);border-radius:5px;padding:4px 6px}
+#app{display:grid;grid-template-rows:44px 1fr 26px;height:100%}
+header{display:flex;align-items:center;gap:8px;padding:0 12px;background:var(--p1);border-bottom:1px solid var(--ln)}
+header h1{font-size:14px;margin:0 10px 0 0;letter-spacing:.5px}header .sp{flex:1}
+.tabs button{border-radius:6px 6px 0 0;border-bottom:none}.tabs button.on{background:var(--ac);color:#111;border-color:var(--ac)}
+main{display:grid;grid-template-columns:300px 1fr 300px;min-height:0}
+aside,section{min-height:0;overflow:auto}aside{background:var(--p1);padding:8px}
+#lib{border-right:1px solid var(--ln)}#insp{border-left:1px solid var(--ln)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}.chip{padding:2px 8px;border-radius:12px;font-size:11px;border:1px solid var(--ln);cursor:pointer;background:var(--p2)}.chip.on{background:var(--ac);color:#111;border-color:var(--ac)}
+#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.card{background:var(--p2);border:1px solid var(--ln);border-radius:6px;padding:3px;text-align:center;cursor:grab;font-size:10px;overflow:hidden}
+.card:hover{border-color:var(--ac)}.card img{width:100%;height:84px;object-fit:contain;display:block;background:#0b0c0f;border-radius:4px;pointer-events:none}
+.card div{height:26px;overflow:hidden;margin-top:2px}
+#stage{padding:14px;background:#101216}
+.lane{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding:10px 0 16px;min-height:300px}
+.io{flex:none;width:54px;display:flex;align-items:center;justify-content:center;background:var(--p2);border:1px solid var(--ln);border-radius:8px;color:var(--mu);font-size:11px;writing-mode:vertical-rl}
+.drop{flex:none;width:18px;display:flex;align-items:center;justify-content:center;transition:.1s}.drop.over{width:70px;background:rgba(255,159,28,.2);border:2px dashed var(--ac);border-radius:8px}
+.drop:before{content:"";width:2px;height:60%;background:var(--ln)}.drop.over:before{display:none}
+.blk{flex:none;width:130px;background:var(--p2);border:2px solid var(--ln);border-radius:8px;padding:4px;cursor:grab;position:relative}
+.blk.sel{border-color:var(--ac)}.blk.off{opacity:.38}
+.blk img{width:100%;height:150px;object-fit:contain;background:#0b0c0f;border-radius:5px;pointer-events:none}
+.blk b{display:block;font-size:11px;margin:3px 0;height:30px;overflow:hidden}
+.blk .bt{display:flex;gap:3px}.blk .bt button{flex:1;padding:2px;font-size:11px}
+.hint{color:var(--mu);padding:14px;border:1px dashed var(--ln);border-radius:8px}
+.knob{margin:8px 0}.knob label{display:flex;justify-content:space-between;color:var(--mu);font-size:11px}.knob input{width:100%;accent-color:var(--ac)}
+.knob.ov label span:first-child{color:var(--ac)}
+h3{margin:12px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--mu)}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--ln);padding:4px;text-align:left}th{color:var(--mu);font-weight:500;font-size:11px}
+.pane{padding:14px}.row{display:flex;gap:8px;align-items:center;margin:6px 0;flex-wrap:wrap}
+.tree li{list-style:none;margin:2px 0}.tree ul{padding-left:18px;margin:2px 0}
+.tn{display:inline-block;padding:3px 8px;border:1px solid var(--ln);border-radius:5px;background:var(--p2);cursor:grab}.tn.on{border-color:var(--ac)}
+.sl{border:1px dashed var(--ln);border-radius:8px;padding:6px;margin:6px 0}.sl.over{border-color:var(--ac);background:rgba(255,159,28,.07)}
+footer{display:flex;align-items:center;padding:0 12px;background:var(--p1);border-top:1px solid var(--ln);color:var(--mu);font-size:11px;gap:14px}
+.ok{color:var(--ok)}.bad{color:var(--bad)}pre{background:#0b0c0f;padding:10px;border-radius:6px;overflow:auto;font-size:11px;max-height:70vh}
+#toast{position:fixed;right:14px;bottom:36px;background:var(--p2);border:1px solid var(--ac);padding:8px 12px;border-radius:8px;display:none;max-width:420px}
+</style></head><body>
+<div id="app">
+<header><h1>PEDAL COMPANION</h1>
+ <div class="tabs" id="tabs"></div><span class="sp"></span>
+ <select id="songSel" title="Song being edited"></select>
+ <button id="bNew">New song</button><button id="bCheck">Check on pedal engine</button><button class="pri" id="bSave">Save</button>
+</header>
+<main><aside id="lib"><input id="q" placeholder="Search 237 pedals, amps, cabs, racks…" style="width:100%"><div class="chips" id="chips"></div><div id="grid"></div></aside>
+<section id="stage"></section><aside id="insp"></aside></main>
+<footer><span id="st"></span><span id="eng"></span><span style="flex:1"></span><span>Drag a card onto the chain · drag blocks to reorder · drop a preset .json anywhere to import</span></footer>
+</div><div id="toast"></div>
+<script src="catalog.js"></script>
+<script>
+(function(){
+'use strict';
+const $=(s,r=document)=>r.querySelector(s), el=(t,a={},...k)=>{const e=document.createElement(t);for(const x in a){if(x==='class')e.className=a[x];else if(x.startsWith('on'))e.addEventListener(x.slice(2),a[x]);else e.setAttribute(x,a[x])}k.flat().forEach(c=>e.append(c));return e};
+const CAT=window.CATALOG.items, BY={};CAT.forEach(i=>BY[i.id]=i);
+const FAM={drive:'Pedals',delay:'Delay',reverb:'Reverb',modulation:'Modulation',dynamics_filter:'Dynamics/Filter',rack:'Rack',amps:'Amps',cabinets:'Cabs',speakers:'Speakers',mics:'Mics'};
+const ART=id=>'../library/art/'+id+'.svg';
+const FS=[...Array(10)].map((_,i)=>'fs'+(i+1)), KN=['knob1','knob2','knob3','knob4','exp1','exp2'];
+const ACTIONS=['toggle_bypass','scene','next_scene','prev_scene','next_preset','prev_preset','tap_tempo','tuner','param','param_nudge','none'];
+let uid=1,S={tab:'chain',fam:'',q:'',sel:null,scene:-1,cur:0,fx:{},bank:{name:'My Bank',setlists:[{name:'Gig 1',items:[]}],controls:[]},songs:[]};
+const toast=(m)=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>t.style.display='none',3500)};
+const newSong=(name)=>({id:'song'+(uid++),name:name||'New Song',blocks:[],scenes:[{name:'Scene 1',params:{},bypass:{}}],controls:[]});
+S.songs.push(newSong('Init Song'));
+const song=()=>S.songs[S.cur];
+const slug=s=>(s||'x').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'')||'x';
+
+/* ---------- blocks / values ---------- */
+function mkBlock(id){const m=BY[id];const b={uid:'b'+(uid++),model:id,vals:{},bypass:false};b.nid=slug(BY[id].c||BY[id].f).slice(0,18)+'_'+b.uid.slice(1);m.k.forEach(k=>b.vals[k[1]]=k[2]);if(m.f==='cabinets'){b.speaker=m.ds;b.mic=''}return b}
+function ids(s){const o={};s.blocks.forEach(b=>o[b.uid]=b.raw?b.raw.id:b.nid);return o}
+function eff(b,p){const sc=S.scene>=0?song().scenes[S.scene]:null;const k=ids(song())[b.uid]+'.'+p;return sc&&k in sc.params?sc.params[k]:b.vals[p]}
+function effBy(b){const sc=S.scene>=0?song().scenes[S.scene]:null;const k=ids(song())[b.uid];return sc&&k in sc.bypass?sc.bypass[k]:b.bypass}
+function setVal(b,p,v){if(S.scene<0)b.vals[p]=v;else{const k=ids(song())[b.uid]+'.'+p;const sc=song().scenes[S.scene];if(Math.abs(v-b.vals[p])<1e-6)delete sc.params[k];else sc.params[k]=v}}
+function setBy(b,v){if(S.scene<0)b.bypass=v;else{const k=ids(song())[b.uid],sc=song().scenes[S.scene];if(v===b.bypass)delete sc.bypass[k];else sc.bypass[k]=v}}
+
+/* ---------- export / import ---------- */
+function toPreset(s){const id=ids(s),nodes=[{id:'in',type:'input',config:{bus:'in1'}}],chain=['in'];
+ s.blocks.forEach(b=>{if(b.raw){nodes.push(b.raw);chain.push(b.raw.id);return}const cfg={model:b.model};if(b.speaker&&b.speaker!==BY[b.model].ds)cfg.speaker=b.speaker;if(b.mic)cfg.mic=b.mic;
+  const n={id:id[b.uid],type:'lib',config:cfg,params:Object.assign({},b.vals)};if(b.bypass)n.bypass=true;nodes.push(n);chain.push(n.id)});
+ nodes.push({id:'out',type:'output',config:{bus:'main_l'}});chain.push('out');
+ const p={version:1,name:s.name,nodes,chains:[chain]};
+ const sc=s.scenes.filter(x=>x);if(sc.length>1||Object.keys(sc[0].params).length||Object.keys(sc[0].bypass).length)p.scenes=sc.map(x=>({name:x.name,params:x.params,bypass:x.bypass}));
+ const live=new Set(Object.values(id));const cs=s.controls.filter(c=>c.action&&c.action!=='none'&&(!['toggle_bypass','param','param_nudge','tap_tempo'].includes(c.action)||live.has((c.target||'').split('.')[0]))).map(c=>{const o={source:c.source,on:'press',action:c.action};if(c.target)o.target=c.target;if(c.label)o.label=c.label;return o});if(cs.length)p.controls=cs;
+ return p}
+const fileOf=s=>slug(s.name)+'.json';
+function fromPreset(p,fallback){if(p.edges&&p.edges.length||!p.chains||p.chains.length!==1)throw new Error('Only single-chain presets can be edited graphically here (this one has edges/splits). Edit it in the classic editor.');
+ const s=newSong(p.name||fallback);const byId={};p.nodes.forEach(n=>byId[n.id]=n);
+ p.chains[0].forEach(i=>{const n=byId[i];if(!n||n.type==='input'||n.type==='output')return;
+  if(n.type==='lib'&&BY[n.config.model]){const b=mkBlock(n.config.model);Object.assign(b.vals,n.params||{});b.bypass=!!n.bypass;b.nid=n.id;if(n.config.speaker)b.speaker=n.config.speaker;if(n.config.mic)b.mic=n.config.mic;s.blocks.push(b)}
+  else s.blocks.push({uid:'b'+(uid++),model:null,raw:n,vals:{},bypass:!!n.bypass})});
+ // scene keys are written with node ids; they are re-derived from position, so map old ids to new ones
+ const map={};
+ s.scenes=(p.scenes&&p.scenes.length?p.scenes:[{name:'Scene 1'}]).map(x=>{const o={name:x.name||'Scene',params:{},bypass:{}};for(const k in x.params||{}){const[n,q]=k.split('.');o.params[(map[n]||n)+'.'+q]=x.params[k]}for(const k in x.bypass||{})o.bypass[map[k]||k]=x.bypass[k];return o});
+ s.controls=(p.controls||[]).map(c=>({source:c.source,action:c.action,target:map[c.target]||c.target||'',label:c.label||''}));return s}
+
+/* ---------- library ---------- */
+function drawLib(){const ch=$('#chips');ch.innerHTML='';[['','All'],...Object.entries(FAM)].forEach(([k,v])=>ch.append(el('span',{class:'chip'+(S.fam===k?' on':''),onclick:()=>{S.fam=k;drawLib()}},v)));
+ const g=$('#grid');g.innerHTML='';const q=S.q.toLowerCase();let n=0;
+ CAT.filter(i=>(!S.fam||i.f===S.fam)&&(!q||(i.n+' '+i.c+' '+i.d+' '+i.e).toLowerCase().includes(q))).forEach(i=>{n++;
+  const c=el('div',{class:'card',draggable:'true',title:i.n+' — '+i.d,ondragstart:e=>{e.dataTransfer.setData('text/x-lib',i.id);e.dataTransfer.effectAllowed='copy'},ondblclick:()=>addBlock(i.id,song().blocks.length)},el('img',{src:ART(i.id),loading:'lazy'}),el('div',{},i.n));g.append(c)});
+ $('#st').textContent=n+' of '+CAT.length+' items'}
+$('#q').oninput=e=>{S.q=e.target.value;drawLib()};
+
+function addBlock(id,at){if(['speakers','mics'].includes(BY[id].f)){toast('Speakers/mics are options of a Cab block (see Inspector).');return}const b=mkBlock(id);song().blocks.splice(at,0,b);S.sel=b.uid;draw()}
+
+/* ---------- chain tab ---------- */
+function dropZone(at){const d=el('div',{class:'drop'});
+ d.ondragover=e=>{e.preventDefault();d.classList.add('over')};d.ondragleave=()=>d.classList.remove('over');
+ d.ondrop=e=>{e.preventDefault();d.classList.remove('over');const L=e.dataTransfer.getData('text/x-lib'),M=e.dataTransfer.getData('text/x-blk');
+  if(L)addBlock(L,at);else if(M){const bl=song().blocks,f=bl.findIndex(b=>b.uid===M);if(f<0)return;const[b]=bl.splice(f,1);bl.splice(at>f?at-1:at,0,b);draw()}};return d}
+function drawChain(r){const s=song();
+ r.append(el('div',{class:'row'},el('b',{},'Song:'),el('input',{value:s.name,onchange:e=>{s.name=e.target.value;draw()}}),el('b',{style:'margin-left:14px'},'Editing:'),
+  el('select',{onchange:e=>{S.scene=+e.target.value;draw()}},el('option',{value:-1},'Base values'),...s.scenes.map((x,i)=>el('option',Object.assign({value:i},S.scene===i?{selected:''}:{}),'Scene: '+x.name)))));
+ const lane=el('div',{class:'lane'});lane.append(el('div',{class:'io'},'INPUT'),dropZone(0));
+ if(!s.blocks.length)lane.append(el('div',{class:'hint',style:'align-self:center'},'Drag pedals, amps, cabs and racks here from the library (or double-click a card).'),dropZone(0));
+ s.blocks.forEach((b,i)=>{const m=b.model?BY[b.model]:null,off=effBy(b);
+  const c=el('div',{class:'blk'+(S.sel===b.uid?' sel':'')+(off?' off':''),draggable:'true',onclick:()=>{S.sel=b.uid;draw()},ondragstart:e=>{e.dataTransfer.setData('text/x-blk',b.uid)}},
+   m?el('img',{src:ART(b.model)}):el('div',{class:'hint',style:'height:150px'},b.raw.type),el('b',{},m?m.n:b.raw.type+' ('+b.raw.id+')'),
+   el('div',{class:'bt'},el('button',{title:'Bypass',onclick:e=>{e.stopPropagation();setBy(b,!off);draw()}},off?'OFF':'ON'),el('button',{title:'Remove',onclick:e=>{e.stopPropagation();s.blocks.splice(i,1);if(S.sel===b.uid)S.sel=null;draw()}},'✕')));
+  lane.append(c,dropZone(i+1))});
+ lane.append(el('div',{class:'io'},'OUTPUT'));r.append(lane);
+ r.append(el('p',{style:'color:var(--mu)'},'Signal flows left → right. Amps, cabs and racks are all ordinary blocks, so any order works (e.g. pedals → amp → cab → rack reverb).'))}
+
+function drawInsp(){const a=$('#insp');a.innerHTML='';const s=song(),b=s.blocks.find(x=>x.uid===S.sel);
+ if(!b){a.append(el('div',{class:'hint'},'Select a block to edit its knobs.'));return}
+ if(!b.model){a.append(el('h3',{},'Block'),el('pre',{},JSON.stringify(b.raw,null,1)));return}
+ const m=BY[b.model];a.append(el('img',{src:ART(b.model),style:'width:100%;height:190px;object-fit:contain;background:#0b0c0f;border-radius:6px'}),el('h3',{},m.n),el('div',{style:'color:var(--mu)'},m.d+(m.e?' ('+m.e+')':'')),
+  el('div',{style:'color:var(--mu);font-size:11px;margin-top:4px'},FAM[m.f]+' · '+m.c),el('h3',{},S.scene<0?'Controls (base)':'Controls — scene "'+s.scenes[S.scene].name+'"'));
+ m.k.forEach(k=>{const v=eff(b,k[1]),ov=S.scene>=0&&Math.abs(v-b.vals[k[1]])>1e-6;
+  const inp=el('input',{type:'range',min:0,max:1,step:.005,value:v});const val=el('span',{},v.toFixed(2));
+  inp.oninput=()=>{setVal(b,k[1],+inp.value);val.textContent=(+inp.value).toFixed(2);inp.parentNode.className='knob'+(S.scene>=0&&Math.abs(+inp.value-b.vals[k[1]])>1e-6?' ov':'')};
+  inp.ondblclick=()=>{inp.value=k[2];inp.oninput()};a.append(el('div',{class:'knob'+(ov?' ov':'')},el('label',{},el('span',{},k[0]),val),inp))});
+ if(m.f==='cabinets'){a.append(el('h3',{},'Speaker'),el('select',{onchange:e=>{b.speaker=e.target.value;draw()}},...m.sp.map(x=>el('option',Object.assign({value:x},b.speaker===x?{selected:''}:{}),x))),
+   el('h3',{},'Microphone'),el('select',{onchange:e=>{b.mic=e.target.value;draw()}},el('option',{value:''},'(none)'),...CAT.filter(i=>i.f==='mics').map(x=>el('option',Object.assign({value:x.id},b.mic===x.id?{selected:''}:{}),x.n))))}
+ if(m.f==='amps'&&m.dc)a.append(el('div',{style:'color:var(--mu);margin-top:10px;font-size:11px'},'Suggested cab: '+(BY[m.dc]?BY[m.dc].n:m.dc)))}
+
+/* ---------- scenes ---------- */
+function drawScenes(r){const s=song();r.append(el('h3',{},'Scenes for "'+s.name+'"'),el('p',{style:'color:var(--mu)'},'A scene stores only what differs from Base. Pick a scene on the Chain tab ("Editing") and move knobs or bypass blocks — changes land in that scene.'));
+ const t=el('table',{},el('tr',{},el('th',{},'#'),el('th',{},'Name'),el('th',{},'Overrides'),el('th',{})));
+ s.scenes.forEach((x,i)=>t.append(el('tr',{},el('td',{},i+1),el('td',{},el('input',{value:x.name,onchange:e=>{x.name=e.target.value}})),el('td',{},Object.keys(x.params).length+' params, '+Object.keys(x.bypass).length+' bypass'),
+  el('td',{},el('button',{onclick:()=>{S.scene=i;S.tab='chain';draw()}},'Edit'),' ',el('button',{onclick:()=>{s.scenes.splice(i+1,0,JSON.parse(JSON.stringify(Object.assign({},x,{name:x.name+' copy'}))));draw()}},'Duplicate'),' ',el('button',{onclick:()=>{if(s.scenes.length>1){s.scenes.splice(i,1);S.scene=-1;draw()}}},'✕')))));
+ r.append(t,el('div',{class:'row'},el('button',{onclick:()=>{s.scenes.push({name:'Scene '+(s.scenes.length+1),params:{},bypass:{}});draw()}},'+ Add scene')))}
+
+/* ---------- controls ---------- */
+function drawControls(r){const s=song();r.append(el('h3',{},'Footswitch & knob assignments — song level ("'+s.name+'")'),el('p',{style:'color:var(--mu)'},'These are written into the preset’s real "controls" array and work on the current pedal software. Bank- and setlist-level layers are stored in bank.json (see Bank tab) and are not yet honoured by the pedal firmware.'));
+ const ids2=ids(s),t=el('table',{},el('tr',{},el('th',{},'Control'),el('th',{},'Action'),el('th',{},'Target'),el('th',{},'Label')));
+ [...FS,...KN].forEach(src=>{let c=s.controls.find(x=>x.source===src);if(!c){c={source:src,action:'none',target:'',label:''};s.controls.push(c)}
+  const tgt=el('select',{onchange:e=>c.target=e.target.value});const fill=()=>{tgt.innerHTML='';let opts=[];
+   if(['toggle_bypass','param','param_nudge','tap_tempo'].includes(c.action)){opts=s.blocks.map((b,i)=>[b.raw?b.raw.id:ids2[b.uid],b.model?BY[b.model].n:b.raw.id])}
+   else if(c.action==='scene')opts=s.scenes.map(x=>[x.name,x.name]);else opts=[['','—']];
+   if(!opts.some(o=>o[0]===c.target))c.target=opts[0]?opts[0][0]:'';opts.forEach(o=>tgt.append(el('option',Object.assign({value:o[0]},c.target===o[0]?{selected:''}:{}),o[1])))};fill();
+  t.append(el('tr',{},el('td',{},src.toUpperCase()),el('td',{},el('select',{onchange:e=>{c.action=e.target.value;fill()}},...ACTIONS.map(a=>el('option',Object.assign({value:a},c.action===a?{selected:''}:{}),a)))),el('td',{},tgt),el('td',{},el('input',{value:c.label,style:'width:100px',onchange:e=>c.label=e.target.value}))))});
+ r.append(t)}
+
+/* ---------- bank ---------- */
+function drawBank(r){const B=S.bank;r.append(el('div',{class:'row'},el('b',{},'Bank:'),el('input',{value:B.name,onchange:e=>B.name=e.target.value}),el('button',{onclick:()=>{B.setlists.push({name:'Setlist '+(B.setlists.length+1),items:[]});draw()}},'+ Setlist')),
+ el('p',{style:'color:var(--mu)'},'Bank › Setlist › Song › Scene. Drag songs from the left list into a setlist, and drag within a setlist to reorder.'));
+ const wrap=el('div',{class:'row',style:'align-items:flex-start'});
+ const left=el('div',{style:'width:240px'},el('h3',{},'Songs (presets)'));S.songs.forEach((x,i)=>left.append(el('div',{style:'margin:3px 0'},el('span',{class:'tn'+(i===S.cur?' on':''),draggable:'true',ondragstart:e=>e.dataTransfer.setData('text/x-song',x.id),onclick:()=>{S.cur=i;S.scene=-1;S.sel=null;draw()}},x.name))));
+ const right=el('div',{style:'flex:1;min-width:300px'});
+ B.setlists.forEach((sl,si)=>{const box=el('div',{class:'sl'});box.ondragover=e=>{e.preventDefault();box.classList.add('over')};box.ondragleave=()=>box.classList.remove('over');
+  box.ondrop=e=>{e.preventDefault();box.classList.remove('over');const sid=e.dataTransfer.getData('text/x-song'),mv=e.dataTransfer.getData('text/x-item');
+   if(sid)sl.items.push({song:sid,scene:0});else if(mv){const[a,b]=mv.split(':').map(Number);const[it]=B.setlists[a].items.splice(b,1);sl.items.push(it)}draw()};
+  box.append(el('div',{class:'row'},el('input',{value:sl.name,onchange:e=>sl.name=e.target.value}),el('button',{onclick:()=>{B.setlists.splice(si,1);draw()}},'✕')));
+  if(!sl.items.length)box.append(el('div',{style:'color:var(--mu)'},'Drop songs here'));
+  sl.items.forEach((it,ii)=>{const sg=S.songs.find(x=>x.id===it.song);if(!sg)return;
+   const row=el('div',{class:'row',draggable:'true',ondragstart:e=>e.dataTransfer.setData('text/x-item',si+':'+ii)},el('span',{class:'tn'},(ii+1)+'. '+sg.name),
+    el('select',{onchange:e=>it.scene=+e.target.value},...sg.scenes.map((x,k)=>el('option',Object.assign({value:k},it.scene===k?{selected:''}:{}),'Scene: '+x.name))),el('button',{onclick:()=>{sl.items.splice(ii,1);draw()}},'✕'));
+   row.ondragover=e=>e.preventDefault();row.ondrop=e=>{e.preventDefault();e.stopPropagation();const mv=e.dataTransfer.getData('text/x-item'),sid=e.dataTransfer.getData('text/x-song');
+    if(sid){sl.items.splice(ii,0,{song:sid,scene:0})}else if(mv){const[a,b]=mv.split(':').map(Number);const[x]=B.setlists[a].items.splice(b,1);sl.items.splice(a===si&&b<ii?ii-1:ii,0,x)}draw()};box.append(row)});
+  right.append(box)});
+ wrap.append(left,right);r.append(wrap)}
+
+/* ---------- json / io ---------- */
+function drawJson(r){const s=song();r.append(el('h3',{},'Preset JSON — '+fileOf(s)),el('pre',{},JSON.stringify(toPreset(s),null,2)),el('h3',{},'Setlists / bank.json'),el('pre',{},JSON.stringify(bankFiles(),null,2)))}
+function bankFiles(){const B=S.bank,out={};out['bank.json']={name:B.name,setlists:B.setlists.filter(x=>x.items.length).map(x=>slug(x.name)+'.json')};
+ B.setlists.filter(sl=>sl.items.length).forEach(sl=>out[slug(sl.name)+'.json']={name:sl.name,items:sl.items.map(it=>{const sg=S.songs.find(x=>x.id===it.song);return{preset:fileOf(sg).replace(/\.json$/,''),scene:it.scene,label:sg.name}})});return out}
+let API=false;
+async function save(){const files={};S.songs.forEach(x=>files['presets/'+fileOf(x)]=toPreset(x));const bf=bankFiles();for(const k in bf)files[(k==='bank.json'?'':'setlists/')+k]=bf[k];
+ if(API){let ok=0,bad=[];for(const k in files){let url=null;if(k.startsWith('presets/'))url='/api/save?name='+encodeURIComponent(k.slice(8));else if(k.startsWith('setlists/'))url='/api/setlist/save?name='+encodeURIComponent(k.slice(9));if(!url)continue;
+   const r=await fetch(url,{method:'POST',body:JSON.stringify(files[k])});const j=await r.json().catch(()=>({}));if(r.ok&&j.ok!==false)ok++;else bad.push(k+': '+(j.error||r.status))}
+  toast(bad.length?'Saved '+ok+'; problems: '+bad.join('; '):'Saved '+ok+' files to the pedal’s library');return}
+ if(window.showDirectoryPicker){try{const d=await showDirectoryPicker({mode:'readwrite'});for(const k in files){const parts=k.split('/');let h=d;for(let i=0;i<parts.length-1;i++)h=await h.getDirectoryHandle(parts[i],{create:true});const f=await h.getFileHandle(parts[parts.length-1],{create:true});const w=await f.createWritable();await w.write(JSON.stringify(files[k],null,2));await w.close()}toast('Wrote '+Object.keys(files).length+' files');return}catch(e){if(e.name==='AbortError')return}}
+ const blob=new Blob([JSON.stringify(files,null,2)],{type:'application/json'});const a=el('a',{href:URL.createObjectURL(blob),download:slug(S.bank.name)+'_bundle.json'});a.click();toast('Downloaded bundle ('+Object.keys(files).length+' files)')}
+async function check(){if(!API){toast('Not connected to a pedal engine. Start pedal_edit with --assets to enable checking.');return}
+ const r=await fetch('/api/check',{method:'POST',body:JSON.stringify(toPreset(song()))});const j=await r.json();const w=(j.warnings||[]).join('; ');
+ $('#eng').innerHTML=j.ok?'<span class="ok">✔ loads on engine</span>'+(j.budget&&j.budget.live_pct!==undefined?' · est. load '+j.budget.live_pct.toFixed(1)+'% of profile':'')+(w?' · '+w:''):'<span class="bad">✘ '+(j.error||'failed')+'</span>';toast(j.ok?'Preset builds on the pedal engine':'Engine error: '+j.error)}
+async function probe(){try{const r=await fetch('/api/presets');if(r.ok){API=true;$('#eng').innerHTML='<span class="ok">● pedal engine connected</span>';const j=await r.json();
+  for(const n of (j.presets||[])){if(/^(clean_combo|high_gain|multi_fx|studio_guitar)/.test(n)){try{const p=await (await fetch('/api/preset?name='+n)).json();S.songs.push(fromPreset(p,n))}catch(e){}}}
+  if(S.songs.length>1&&!S.songs[0].blocks.length){S.songs.shift()}S.cur=0;draw()}}catch(e){}}
+function importFile(f){f.text().then(t=>{try{const p=JSON.parse(t);S.songs.push(fromPreset(p,f.name.replace(/\.json$/,'')));S.cur=S.songs.length-1;S.sel=null;S.scene=-1;draw();toast('Imported '+f.name)}catch(e){toast('Import failed: '+e.message)}})}
+addEventListener('dragover',e=>{if(e.dataTransfer.types.includes('Files'))e.preventDefault()});addEventListener('drop',e=>{if(e.dataTransfer.files.length){e.preventDefault();[...e.dataTransfer.files].forEach(importFile)}});
+
+/* ---------- shell ---------- */
+const TABS=[['chain','Chain'],['scenes','Scenes'],['controls','Controls'],['bank','Bank & Setlists'],['json','JSON']];
+function draw(){const t=$('#tabs');t.innerHTML='';TABS.forEach(([k,v])=>t.append(el('button',{class:S.tab===k?'on':'',onclick:()=>{S.tab=k;draw()}},v)));
+ const ss=$('#songSel');ss.innerHTML='';S.songs.forEach((x,i)=>ss.append(el('option',Object.assign({value:i},i===S.cur?{selected:''}:{}),x.name)));
+ const st=$('#stage');st.innerHTML='';({chain:drawChain,scenes:drawScenes,controls:drawControls,bank:drawBank,json:drawJson}[S.tab])(st);drawInsp()}
+$('#songSel').onchange=e=>{S.cur=+e.target.value;S.scene=-1;S.sel=null;draw()};
+$('#bNew').onclick=()=>{S.songs.push(newSong('Song '+(S.songs.length+1)));S.cur=S.songs.length-1;S.scene=-1;S.sel=null;S.tab='chain';draw()};
+$('#bSave').onclick=save;$('#bCheck').onclick=check;
+drawLib();draw();probe();
+window.__companion={S,toPreset,fromPreset,bankFiles,addBlock,mkBlock,draw};
+})();
+</script></body></html>
