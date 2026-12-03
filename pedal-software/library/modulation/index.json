@@ -1,0 +1,140 @@
+{
+  "family": "modulation",
+  "count": 19,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "ensemble_chorus_76",
+      "name": "Ensemble Chorus 76",
+      "category": "modulation",
+      "manifest": "modulation/ensemble_chorus_76.json",
+      "art": "art/ensemble_chorus_76.svg"
+    },
+    {
+      "id": "compact_chorus_79",
+      "name": "Compact Chorus 79",
+      "category": "modulation",
+      "manifest": "modulation/compact_chorus_79.json",
+      "art": "art/compact_chorus_79.svg"
+    },
+    {
+      "id": "stereo_chorus_82",
+      "name": "Stereo Chorus 82",
+      "category": "modulation",
+      "manifest": "modulation/stereo_chorus_82.json",
+      "art": "art/stereo_chorus_82.svg"
+    },
+    {
+      "id": "mini_clone_chorus",
+      "name": "Mini Clone Chorus",
+      "category": "modulation",
+      "manifest": "modulation/mini_clone_chorus.json",
+      "art": "art/mini_clone_chorus.svg"
+    },
+    {
+      "id": "dimension_wide_chorus",
+      "name": "Dimension Wide Chorus",
+      "category": "modulation",
+      "manifest": "modulation/dimension_wide_chorus.json",
+      "art": "art/dimension_wide_chorus.svg"
+    },
+    {
+      "id": "poly_synth_chorus",
+      "name": "Poly Synth Chorus",
+      "category": "modulation",
+      "manifest": "modulation/poly_synth_chorus.json",
+      "art": "art/poly_synth_chorus.svg"
+    },
+    {
+      "id": "jet_flanger_76",
+      "name": "Jet Flanger 76",
+      "category": "modulation",
+      "manifest": "modulation/jet_flanger_76.json",
+      "art": "art/jet_flanger_76.svg"
+    },
+    {
+      "id": "deep_mistress_flanger",
+      "name": "Deep Mistress Flanger",
+      "category": "modulation",
+      "manifest": "modulation/deep_mistress_flanger.json",
+      "art": "art/deep_mistress_flanger.svg"
+    },
+    {
+      "id": "compact_flanger_80",
+      "name": "Compact Flanger 80",
+      "category": "modulation",
+      "manifest": "modulation/compact_flanger_80.json",
+      "art": "art/compact_flanger_80.svg"
+    },
+    {
+      "id": "phase_four_74",
+      "name": "Phase Four 74",
+      "category": "modulation",
+      "manifest": "modulation/phase_four_74.json",
+      "art": "art/phase_four_74.svg"
+    },
+    {
+      "id": "phase_two_74",
+      "name": "Phase Two 74",
+      "category": "modulation",
+      "manifest": "modulation/phase_two_74.json",
+      "art": "art/phase_two_74.svg"
+    },
+    {
+      "id": "little_pebble_phaser",
+      "name": "Little Pebble Phaser",
+      "category": "modulation",
+      "manifest": "modulation/little_pebble_phaser.json",
+      "art": "art/little_pebble_phaser.svg"
+    },
+    {
+      "id": "compact_phaser_80",
+      "name": "Compact Phaser 80",
+      "category": "modulation",
+      "manifest": "modulation/compact_phaser_80.json",
+      "art": "art/compact_phaser_80.svg"
+    },
+    {
+      "id": "throb_vibe_68",
+      "name": "Throb Vibe 68",
+      "category": "modulation",
+      "manifest": "modulation/throb_vibe_68.json",
+      "art": "art/throb_vibe_68.svg"
+    },
+    {
+      "id": "tube_vibrato_50s",
+      "name": "Tube Vibrato 50s",
+      "category": "modulation",
+      "manifest": "modulation/tube_vibrato_50s.json",
+      "art": "art/tube_vibrato_50s.svg"
+    },
+    {
+      "id": "photocell_tremolo_60s",
+      "name": "Photocell Tremolo 60s",
+      "category": "modulation",
+      "manifest": "modulation/photocell_tremolo_60s.json",
+      "art": "art/photocell_tremolo_60s.svg"
+    },
+    {
+      "id": "bias_tremolo_60s",
+      "name": "Bias Tremolo 60s",
+      "category": "modulation",
+      "manifest": "modulation/bias_tremolo_60s.json",
+      "art": "art/bias_tremolo_60s.svg"
+    },
+    {
+      "id": "stomp_tremolo_80s",
+      "name": "Stomp Tremolo 80s",
+      "category": "modulation",
+      "manifest": "modulation/stomp_tremolo_80s.json",
+      "art": "art/stomp_tremolo_80s.svg"
+    },
+    {
+      "id": "rotary_cabinet_122",
+      "name": "Rotary Cabinet 122",
+      "category": "modulation",
+      "manifest": "modulation/rotary_cabinet_122.json",
+      "art": "art/rotary_cabinet_122.svg"
+    }
+  ]
+}

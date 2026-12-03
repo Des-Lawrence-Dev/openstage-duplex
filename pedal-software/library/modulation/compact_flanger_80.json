@@ -1,0 +1,78 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "compact_flanger_80",
+  "name": "Compact Flanger 80",
+  "category": "modulation",
+  "description": "Compact analogue flanger with manual, depth, rate and resonance.",
+  "era_style": "early 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "flanger",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 2,
+      "aux3Role": 1,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kFlanger",
+          "lfoShape": 1,
+          "lfoMinHz": 0.05,
+          "lfoMaxHz": 6.0,
+          "centerMs": 0.9,
+          "centerMaxMs": 6.5,
+          "depthMs": 1.5,
+          "fbMax": 0.9,
+          "bwHz": 7000,
+          "satDrive": 1.0,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "fbSigned": 1
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Manual",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    },
+    {
+      "label": "Depth",
+      "param": "depth",
+      "index": 1,
+      "default": 0.55
+    },
+    {
+      "label": "Rate",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Res",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "mix": 0.5,
+    "tone": 0.7
+  },
+  "art": "art/compact_flanger_80.svg",
+  "palette": {
+    "body": "#c1121f",
+    "accent": "#f1faee"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "stereo_chorus_82",
+  "name": "Stereo Chorus 82",
+  "category": "modulation",
+  "description": "Thicker two-line chorus from the stereo-era compact.",
+  "era_style": "early 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "chorus",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.25,
+          "lfoMaxHz": 7,
+          "centerMs": 6.0,
+          "depthMs": 2.4,
+          "bwHz": 9500,
+          "satDrive": 1.2,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "dual": 1,
+          "dualRatio": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Rate",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Depth",
+      "param": "depth",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.7,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/stereo_chorus_82.svg",
+  "palette": {
+    "body": "#3a86ff",
+    "accent": "#f8f9fa"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

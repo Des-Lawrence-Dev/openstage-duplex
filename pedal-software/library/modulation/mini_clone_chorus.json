@@ -1,0 +1,81 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "mini_clone_chorus",
+  "name": "Mini Clone Chorus",
+  "category": "modulation",
+  "description": "One-knob depth chorus with a throbbing, slightly gritty character.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "chorus",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 2,
+      "voices": [
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.5,
+          "lfoMaxHz": 6,
+          "centerMs": 4.2,
+          "depthMs": 1.4,
+          "bwHz": 7500,
+          "satDrive": 2.0,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000
+        },
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.5,
+          "lfoMaxHz": 6,
+          "centerMs": 4.2,
+          "depthMs": 2.6,
+          "bwHz": 7500,
+          "satDrive": 2.0,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Rate",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Depth",
+      "param": "depth",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mode",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "mix": 0.55,
+    "tone": 0.7,
+    "aux3": 0.5
+  },
+  "art": "art/mini_clone_chorus.svg",
+  "palette": {
+    "body": "#2a9d8f",
+    "accent": "#fefae0"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

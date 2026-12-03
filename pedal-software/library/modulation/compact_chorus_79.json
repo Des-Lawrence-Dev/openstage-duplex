@@ -1,0 +1,73 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "compact_chorus_79",
+  "name": "Compact Chorus 79",
+  "category": "modulation",
+  "description": "Warm, swirling single-line analogue chorus with a classic wide sweep.",
+  "era_style": "late 1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "chorus",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.25,
+          "lfoMaxHz": 7,
+          "centerMs": 5.5,
+          "depthMs": 2.2,
+          "bwHz": 9000,
+          "satDrive": 1.2,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Rate",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Depth",
+      "param": "depth",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 3,
+      "default": 0.7
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/compact_chorus_79.svg",
+  "palette": {
+    "body": "#4cc9f0",
+    "accent": "#03045e"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

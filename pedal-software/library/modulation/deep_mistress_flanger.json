@@ -1,0 +1,73 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "deep_mistress_flanger",
+  "name": "Deep Mistress Flanger",
+  "category": "modulation",
+  "description": "Deep, resonant jet flanging with a self-oscillating colour control.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "flanger",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 2,
+      "aux3Role": 1,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kFlanger",
+          "lfoShape": 1,
+          "lfoMinHz": 0.05,
+          "lfoMaxHz": 6.0,
+          "centerMs": 0.55,
+          "centerMaxMs": 4.5,
+          "depthMs": 1.9,
+          "fbMax": 0.97,
+          "bwHz": 7500,
+          "satDrive": 1.4,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "fbSigned": 0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Rate",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Range",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    },
+    {
+      "label": "Color",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "depth": 0.8,
+    "mix": 0.5,
+    "tone": 0.7
+  },
+  "art": "art/deep_mistress_flanger.svg",
+  "palette": {
+    "body": "#5e60ce",
+    "accent": "#f8f9fa"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "dimension_wide_chorus",
+  "name": "Dimension Wide Chorus",
+  "category": "modulation",
+  "description": "Subtle, wide studio chorus: four fixed depths, no obvious wobble.",
+  "era_style": "late 1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "chorus",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 4,
+      "voices": [
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.5,
+          "lfoMaxHz": 0.5,
+          "centerMs": 4.0,
+          "depthMs": 0.7,
+          "bwHz": 12000,
+          "satDrive": 0.0,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "dual": 1,
+          "dualRatio": 1.0
+        },
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.5,
+          "lfoMaxHz": 0.5,
+          "centerMs": 4.0,
+          "depthMs": 1.1,
+          "bwHz": 12000,
+          "satDrive": 0.0,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "dual": 1,
+          "dualRatio": 1.0
+        },
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.7,
+          "lfoMaxHz": 0.7,
+          "centerMs": 4.0,
+          "depthMs": 1.7,
+          "bwHz": 12000,
+          "satDrive": 0.0,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "dual": 1,
+          "dualRatio": 1.0
+        },
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.9,
+          "lfoMaxHz": 0.9,
+          "centerMs": 4.0,
+          "depthMs": 2.3,
+          "bwHz": 12000,
+          "satDrive": 0.0,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "dual": 1,
+          "dualRatio": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Mode",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.3
+    }
+  ],
+  "fixed_params": {
+    "rate": 0.4,
+    "depth": 0.5,
+    "tone": 0.7,
+    "aux3": 0.5
+  },
+  "art": "art/dimension_wide_chorus.svg",
+  "palette": {
+    "body": "#1b263b",
+    "accent": "#e0e1dd"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

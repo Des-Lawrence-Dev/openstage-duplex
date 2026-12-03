@@ -1,0 +1,64 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "rotary_cabinet_122",
+  "name": "Rotary Cabinet 122",
+  "category": "modulation",
+  "description": "Horn-and-drum rotary speaker with slow/fast ramping.",
+  "era_style": "1940s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "rotary",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 3,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kRotary",
+          "fixedWet": 1,
+          "wetGain": 1.0,
+          "toneMinHz": 20000,
+          "toneMaxHz": 20000
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Speed",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.0
+    },
+    {
+      "label": "Depth",
+      "param": "depth",
+      "index": 1,
+      "default": 0.8
+    },
+    {
+      "label": "Balance",
+      "param": "tone",
+      "index": 3,
+      "default": 0.55
+    }
+  ],
+  "fixed_params": {
+    "rate": 0.4,
+    "mix": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/rotary_cabinet_122.svg",
+  "palette": {
+    "body": "#6f4518",
+    "accent": "#fbf3e4"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

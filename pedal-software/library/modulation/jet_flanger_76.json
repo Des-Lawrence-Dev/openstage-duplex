@@ -1,0 +1,78 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "jet_flanger_76",
+  "name": "Jet Flanger 76",
+  "category": "modulation",
+  "description": "Jet-plane sweep from a compact analogue flanger.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "flanger",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 2,
+      "aux3Role": 1,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kFlanger",
+          "lfoShape": 1,
+          "lfoMinHz": 0.05,
+          "lfoMaxHz": 6.0,
+          "centerMs": 0.7,
+          "centerMaxMs": 5.0,
+          "depthMs": 1.6,
+          "fbMax": 0.92,
+          "bwHz": 8500,
+          "satDrive": 1.0,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "fbSigned": 0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Manual",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.3
+    },
+    {
+      "label": "Width",
+      "param": "depth",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Speed",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Regen",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "mix": 0.5,
+    "tone": 0.7
+  },
+  "art": "art/jet_flanger_76.svg",
+  "palette": {
+    "body": "#ffd166",
+    "accent": "#3d405b"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

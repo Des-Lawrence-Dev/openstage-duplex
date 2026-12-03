@@ -1,0 +1,94 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "poly_synth_chorus",
+  "name": "Poly Synth Chorus",
+  "category": "modulation",
+  "description": "The famous polysynth chorus: modes I, II and I+II, lush and wide.",
+  "era_style": "early 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "chorus",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 3,
+      "voices": [
+        {
+          "type": "kChorus",
+          "lfoShape": 1,
+          "lfoMinHz": 0.5,
+          "lfoMaxHz": 0.5,
+          "centerMs": 3.5,
+          "depthMs": 1.5,
+          "bwHz": 9000,
+          "satDrive": 1.2,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "dual": 1,
+          "dualRatio": 1.0
+        },
+        {
+          "type": "kChorus",
+          "lfoShape": 1,
+          "lfoMinHz": 0.83,
+          "lfoMaxHz": 0.83,
+          "centerMs": 3.5,
+          "depthMs": 1.5,
+          "bwHz": 9000,
+          "satDrive": 1.2,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "dual": 1,
+          "dualRatio": 1.0
+        },
+        {
+          "type": "kChorus",
+          "lfoShape": 1,
+          "lfoMinHz": 8.0,
+          "lfoMaxHz": 8.0,
+          "centerMs": 3.5,
+          "depthMs": 0.35,
+          "bwHz": 9000,
+          "satDrive": 1.2,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "dual": 1,
+          "dualRatio": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Mode",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "rate": 0.4,
+    "depth": 0.5,
+    "tone": 0.7,
+    "aux3": 0.5
+  },
+  "art": "art/poly_synth_chorus.svg",
+  "palette": {
+    "body": "#7b2d26",
+    "accent": "#f0efeb"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

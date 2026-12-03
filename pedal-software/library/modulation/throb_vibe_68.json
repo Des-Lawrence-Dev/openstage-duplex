@@ -1,0 +1,100 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "throb_vibe_68",
+  "name": "Throb Vibe 68",
+  "category": "modulation",
+  "description": "Throbbing lamp-driven phase vibe with chorus and vibrato modes.",
+  "era_style": "late 1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "vibe",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 2,
+      "voices": [
+        {
+          "type": "kVibe",
+          "lfoMinHz": 0.5,
+          "lfoMaxHz": 9.0,
+          "stages": 4,
+          "fMinHz": 150,
+          "fMaxHz": 2400,
+          "lampMs": 28,
+          "spread": [
+            1.0,
+            2.1,
+            0.55,
+            1.45,
+            1,
+            1,
+            1,
+            1
+          ],
+          "toneMinHz": 20000,
+          "toneMaxHz": 20000
+        },
+        {
+          "type": "kVibe",
+          "lfoMinHz": 0.5,
+          "lfoMaxHz": 9.0,
+          "stages": 4,
+          "fMinHz": 150,
+          "fMaxHz": 2400,
+          "lampMs": 28,
+          "spread": [
+            1.0,
+            2.1,
+            0.55,
+            1.45,
+            1,
+            1,
+            1,
+            1
+          ],
+          "toneMinHz": 20000,
+          "toneMaxHz": 20000,
+          "fixedWet": 1
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Speed",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Intensity",
+      "param": "depth",
+      "index": 1,
+      "default": 0.8
+    },
+    {
+      "label": "Mode",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "mix": 0.5,
+    "tone": 0.7,
+    "aux3": 0.5
+  },
+  "art": "art/throb_vibe_68.svg",
+  "palette": {
+    "body": "#6d597a",
+    "accent": "#eaac8b"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

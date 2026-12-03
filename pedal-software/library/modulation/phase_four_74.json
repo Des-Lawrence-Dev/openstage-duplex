@@ -1,0 +1,57 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "phase_four_74",
+  "name": "Phase Four 74",
+  "category": "modulation",
+  "description": "Four-stage orange-box phaser: swirling, vocal sweeps.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "phaser",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kPhaser",
+          "lfoShape": 0,
+          "lfoMinHz": 0.2,
+          "lfoMaxHz": 10,
+          "stages": 4,
+          "fMinHz": 130,
+          "fMaxHz": 2800,
+          "toneMinHz": 20000,
+          "toneMaxHz": 20000
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Speed",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "depth": 1.0,
+    "mix": 1.0,
+    "tone": 0.7,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/phase_four_74.svg",
+  "palette": {
+    "body": "#fb8500",
+    "accent": "#023047"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

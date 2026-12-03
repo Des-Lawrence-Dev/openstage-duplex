@@ -1,0 +1,60 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "photocell_tremolo_60s",
+  "name": "Photocell Tremolo 60s",
+  "category": "modulation",
+  "description": "Optical amp tremolo: smooth, liquid pulse with lamp lag.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "tremolo",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kTremolo",
+          "lfoShape": 0,
+          "lfoMinHz": 2.0,
+          "lfoMaxHz": 12.0,
+          "fixedWet": 1,
+          "tremKind": "kTremOptical",
+          "lampMs": 16
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Speed",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Intensity",
+      "param": "depth",
+      "index": 1,
+      "default": 0.6
+    }
+  ],
+  "fixed_params": {
+    "mix": 0.5,
+    "tone": 0.7,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/photocell_tremolo_60s.svg",
+  "palette": {
+    "body": "#212529",
+    "accent": "#d4a373"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

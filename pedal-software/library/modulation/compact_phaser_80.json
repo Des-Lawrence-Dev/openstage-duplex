@@ -1,0 +1,65 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "compact_phaser_80",
+  "name": "Compact Phaser 80",
+  "category": "modulation",
+  "description": "Ubiquitous compact phaser with rate and resonance.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "phaser",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 2,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kPhaser",
+          "lfoShape": 0,
+          "lfoMinHz": 0.15,
+          "lfoMaxHz": 9,
+          "stages": 4,
+          "fMinHz": 140,
+          "fMaxHz": 3400,
+          "toneMinHz": 20000,
+          "toneMaxHz": 20000,
+          "fbMax": 0.75,
+          "fbSigned": 0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Rate",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Res",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.3
+    }
+  ],
+  "fixed_params": {
+    "depth": 1.0,
+    "mix": 1.0,
+    "tone": 0.7,
+    "aux3": 0.5
+  },
+  "art": "art/compact_phaser_80.svg",
+  "palette": {
+    "body": "#ff7b00",
+    "accent": "#10002b"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "little_pebble_phaser",
+  "name": "Little Pebble Phaser",
+  "category": "modulation",
+  "description": "Classic bubbly phaser with a colour switch for resonance.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "phaser",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 2,
+      "voices": [
+        {
+          "type": "kPhaser",
+          "lfoShape": 0,
+          "lfoMinHz": 0.3,
+          "lfoMaxHz": 8.0,
+          "stages": 4,
+          "fMinHz": 150,
+          "fMaxHz": 2600,
+          "toneMinHz": 20000,
+          "toneMaxHz": 20000,
+          "fbMax": 0.0
+        },
+        {
+          "type": "kPhaser",
+          "lfoShape": 0,
+          "lfoMinHz": 0.3,
+          "lfoMaxHz": 8.0,
+          "stages": 4,
+          "fMinHz": 150,
+          "fMaxHz": 2600,
+          "toneMinHz": 20000,
+          "toneMaxHz": 20000,
+          "fbMax": 0.55,
+          "fbSigned": 0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Rate",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Color",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "depth": 1.0,
+    "mix": 1.0,
+    "tone": 0.7,
+    "aux3": 0.5
+  },
+  "art": "art/little_pebble_phaser.svg",
+  "palette": {
+    "body": "#e5e5e5",
+    "accent": "#6a040f"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

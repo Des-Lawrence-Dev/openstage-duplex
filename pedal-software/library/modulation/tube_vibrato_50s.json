@@ -1,0 +1,64 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "tube_vibrato_50s",
+  "name": "Tube Vibrato 50s",
+  "category": "modulation",
+  "description": "Warm sine-wobble pitch vibrato from an old tube amp.",
+  "era_style": "1950s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "vibrato",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kVibrato",
+          "lfoShape": 0,
+          "lfoMinHz": 2.5,
+          "lfoMaxHz": 9.5,
+          "centerMs": 4.5,
+          "depthMs": 2.2,
+          "bwHz": 7500,
+          "satDrive": 1.3,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "fixedWet": 1
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Speed",
+      "param": "rate",
+      "index": 0,
+      "default": 0.35
+    },
+    {
+      "label": "Intensity",
+      "param": "depth",
+      "index": 1,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "mix": 0.5,
+    "tone": 0.7,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/tube_vibrato_50s.svg",
+  "palette": {
+    "body": "#5f0f40",
+    "accent": "#fb8b24"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

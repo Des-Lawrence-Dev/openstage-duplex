@@ -1,0 +1,60 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "bias_tremolo_60s",
+  "name": "Bias Tremolo 60s",
+  "category": "modulation",
+  "description": "Bias-style tremolo with a pulsing, slightly dirty swing.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "tremolo",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kTremolo",
+          "lfoShape": 0,
+          "lfoMinHz": 1.5,
+          "lfoMaxHz": 10.0,
+          "fixedWet": 1,
+          "tremKind": "kTremBias",
+          "tremBias": 0.35
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Speed",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Depth",
+      "param": "depth",
+      "index": 1,
+      "default": 0.6
+    }
+  ],
+  "fixed_params": {
+    "mix": 0.5,
+    "tone": 0.7,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/bias_tremolo_60s.svg",
+  "palette": {
+    "body": "#7f4f24",
+    "accent": "#ede0d4"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "pedal-library/modulation/1",
+  "id": "ensemble_chorus_76",
+  "name": "Ensemble Chorus 76",
+  "category": "modulation",
+  "description": "The original lush, slightly dark compact chorus ensemble, with vibrato switch.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "modulation",
+    "kind": "chorus",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 2,
+      "voices": [
+        {
+          "type": "kChorus",
+          "lfoShape": 0,
+          "lfoMinHz": 0.3,
+          "lfoMaxHz": 6.0,
+          "centerMs": 6.5,
+          "depthMs": 2.6,
+          "bwHz": 7000,
+          "satDrive": 1.2,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000
+        },
+        {
+          "type": "kVibrato",
+          "lfoShape": 0,
+          "lfoMinHz": 0.3,
+          "lfoMaxHz": 6.0,
+          "centerMs": 6.5,
+          "depthMs": 1.6,
+          "bwHz": 7000,
+          "satDrive": 1.2,
+          "toneMinHz": 3000,
+          "toneMaxHz": 16000,
+          "fixedWet": 1
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Rate",
+      "param": "rate",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Depth",
+      "param": "depth",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Mode",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "mix": 0.5,
+    "tone": 0.7,
+    "aux3": 0.5
+  },
+  "art": "art/ensemble_chorus_76.svg",
+  "palette": {
+    "body": "#1d4e89",
+    "accent": "#e3f2fd"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}
