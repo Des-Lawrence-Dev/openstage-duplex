@@ -1,0 +1,112 @@
+{
+  "schema": "pedal-library/reverb/1",
+  "id": "holy_spring",
+  "name": "Holy Spring",
+  "category": "reverb",
+  "description": "Spring, hall and a reverb-plus-flanger mode.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "reverb",
+    "kind": "pedal",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 3,
+      "voices": [
+        {
+          "type": "kSpring",
+          "spring1Ms": 33,
+          "spring2Ms": 41,
+          "dispN": 70,
+          "dispA": -0.62,
+          "loopFbMin": 0.5,
+          "loopFbMax": 0.88,
+          "springLpHz": 4200,
+          "dwell": 1.6,
+          "hpHz": 90,
+          "wetGain": 1.0
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 48,
+          "t60Min": 0.8,
+          "t60Max": 7.0,
+          "hfRatio": 0.35,
+          "diffusion": 0.75,
+          "erTaps": 8,
+          "erGain": 0.5,
+          "erSpreadMs": 85,
+          "modDepth": 1.8,
+          "modRate": 0.3,
+          "hpHz": 100,
+          "lpMinHz": 2500,
+          "lpMaxHz": 14000,
+          "preMaxMs": 150
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 48,
+          "t60Min": 0.8,
+          "t60Max": 5.0,
+          "hfRatio": 0.35,
+          "diffusion": 0.75,
+          "erTaps": 8,
+          "erGain": 0.5,
+          "erSpreadMs": 85,
+          "modDepth": 1.8,
+          "modRate": 0.3,
+          "hpHz": 100,
+          "lpMinHz": 2500,
+          "lpMaxHz": 14000,
+          "preMaxMs": 150,
+          "flerb": 3.5
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Decay",
+      "param": "decay",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.3
+    },
+    {
+      "label": "Mode",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "predelay": 0.1,
+    "aux3": 0.5
+  },
+  "art": "art/holy_spring.svg",
+  "palette": {
+    "body": "#6a040f",
+    "accent": "#ffba08"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

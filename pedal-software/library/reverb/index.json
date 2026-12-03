@@ -1,0 +1,161 @@
+{
+  "family": "reverb",
+  "count": 22,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "tank_spring_classic",
+      "name": "Tank Spring Classic",
+      "category": "reverb",
+      "manifest": "reverb/tank_spring_classic.json",
+      "art": "art/tank_spring_classic.svg"
+    },
+    {
+      "id": "surf_outboard_spring",
+      "name": "Surf Outboard Spring",
+      "category": "reverb",
+      "manifest": "reverb/surf_outboard_spring.json",
+      "art": "art/surf_outboard_spring.svg"
+    },
+    {
+      "id": "blackface_amp_spring",
+      "name": "Blackface Amp Spring",
+      "category": "reverb",
+      "manifest": "reverb/blackface_amp_spring.json",
+      "art": "art/blackface_amp_spring.svg"
+    },
+    {
+      "id": "chimey_spring",
+      "name": "Chimey Spring",
+      "category": "reverb",
+      "manifest": "reverb/chimey_spring.json",
+      "art": "art/chimey_spring.svg"
+    },
+    {
+      "id": "retro_tank_63",
+      "name": "Retro Tank 63",
+      "category": "reverb",
+      "manifest": "reverb/retro_tank_63.json",
+      "art": "art/retro_tank_63.svg"
+    },
+    {
+      "id": "foil_plate_57",
+      "name": "Foil Plate 57",
+      "category": "reverb",
+      "manifest": "reverb/foil_plate_57.json",
+      "art": "art/foil_plate_57.svg"
+    },
+    {
+      "id": "gold_plate_compact",
+      "name": "Gold Plate Compact",
+      "category": "reverb",
+      "manifest": "reverb/gold_plate_compact.json",
+      "art": "art/gold_plate_compact.svg"
+    },
+    {
+      "id": "concert_hall_80",
+      "name": "Concert Hall 80",
+      "category": "reverb",
+      "manifest": "reverb/concert_hall_80.json",
+      "art": "art/concert_hall_80.svg"
+    },
+    {
+      "id": "chorus_room_84",
+      "name": "Chorus Room 84",
+      "category": "reverb",
+      "manifest": "reverb/chorus_room_84.json",
+      "art": "art/chorus_room_84.svg"
+    },
+    {
+      "id": "studio_room_82",
+      "name": "Studio Room 82",
+      "category": "reverb",
+      "manifest": "reverb/studio_room_82.json",
+      "art": "art/studio_room_82.svg"
+    },
+    {
+      "id": "gated_verb_81",
+      "name": "Gated Verb 81",
+      "category": "reverb",
+      "manifest": "reverb/gated_verb_81.json",
+      "art": "art/gated_verb_81.svg"
+    },
+    {
+      "id": "studio_verb_85",
+      "name": "Studio Verb 85",
+      "category": "reverb",
+      "manifest": "reverb/studio_verb_85.json",
+      "art": "art/studio_verb_85.svg"
+    },
+    {
+      "id": "grainy_verb_85",
+      "name": "Grainy Verb 85",
+      "category": "reverb",
+      "manifest": "reverb/grainy_verb_85.json",
+      "art": "art/grainy_verb_85.svg"
+    },
+    {
+      "id": "verb_delay_3",
+      "name": "Verb Delay 3",
+      "category": "reverb",
+      "manifest": "reverb/verb_delay_3.json",
+      "art": "art/verb_delay_3.svg"
+    },
+    {
+      "id": "space_verb",
+      "name": "Space Verb",
+      "category": "reverb",
+      "manifest": "reverb/space_verb.json",
+      "art": "art/space_verb.svg"
+    },
+    {
+      "id": "holy_spring",
+      "name": "Holy Spring",
+      "category": "reverb",
+      "manifest": "reverb/holy_spring.json",
+      "art": "art/holy_spring.svg"
+    },
+    {
+      "id": "hall_gallery",
+      "name": "Hall Gallery",
+      "category": "reverb",
+      "manifest": "reverb/hall_gallery.json",
+      "art": "art/hall_gallery.svg"
+    },
+    {
+      "id": "wide_sky",
+      "name": "Wide Sky",
+      "category": "reverb",
+      "manifest": "reverb/wide_sky.json",
+      "art": "art/wide_sky.svg"
+    },
+    {
+      "id": "little_sky",
+      "name": "Little Sky",
+      "category": "reverb",
+      "manifest": "reverb/little_sky.json",
+      "art": "art/little_sky.svg"
+    },
+    {
+      "id": "digital_plate_250",
+      "name": "Digital Plate 250",
+      "category": "reverb",
+      "manifest": "reverb/digital_plate_250.json",
+      "art": "art/digital_plate_250.svg"
+    },
+    {
+      "id": "ambience_hall_m7",
+      "name": "Ambience Hall M7",
+      "category": "reverb",
+      "manifest": "reverb/ambience_hall_m7.json",
+      "art": "art/ambience_hall_m7.svg"
+    },
+    {
+      "id": "studio_reverb_2000",
+      "name": "Studio Reverb 2000",
+      "category": "reverb",
+      "manifest": "reverb/studio_reverb_2000.json",
+      "art": "art/studio_reverb_2000.svg"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "pedal-library/reverb/1",
+  "id": "studio_reverb_2000",
+  "name": "Studio Reverb 2000",
+  "category": "reverb",
+  "description": "Four-program studio reverb: hall, room, plate and tight gated-style room.",
+  "era_style": "1980s rack style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "reverb",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 4,
+      "voices": [
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 48,
+          "t60Min": 0.8,
+          "t60Max": 7.0,
+          "hfRatio": 0.35,
+          "diffusion": 0.75,
+          "erTaps": 8,
+          "erGain": 0.5,
+          "erSpreadMs": 85,
+          "modDepth": 1.8,
+          "modRate": 0.3,
+          "hpHz": 100,
+          "lpMinHz": 2500,
+          "lpMaxHz": 14000,
+          "preMaxMs": 150
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 17,
+          "t60Min": 0.2,
+          "t60Max": 2.2,
+          "hfRatio": 0.45,
+          "diffusion": 0.6,
+          "erTaps": 10,
+          "erGain": 0.7,
+          "erSpreadMs": 38,
+          "modDepth": 0.8,
+          "modRate": 0.4,
+          "hpHz": 120,
+          "lpMinHz": 3000,
+          "lpMaxHz": 15000,
+          "preMaxMs": 60
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 21,
+          "t60Min": 0.5,
+          "t60Max": 5.0,
+          "hfRatio": 0.7,
+          "diffusion": 0.9,
+          "erTaps": 0,
+          "erGain": 0,
+          "modDepth": 1.2,
+          "modRate": 0.5,
+          "hpHz": 140,
+          "lpMinHz": 3500,
+          "lpMaxHz": 18000,
+          "preMaxMs": 80
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 14,
+          "t60Min": 0.2,
+          "t60Max": 1.0,
+          "hfRatio": 0.45,
+          "diffusion": 0.6,
+          "erTaps": 10,
+          "erGain": 1.0,
+          "erSpreadMs": 60,
+          "modDepth": 0.8,
+          "modRate": 0.4,
+          "hpHz": 120,
+          "lpMinHz": 3000,
+          "lpMaxHz": 15000,
+          "preMaxMs": 60
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Decay",
+      "param": "decay",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.3
+    },
+    {
+      "label": "Pre-delay",
+      "param": "predelay",
+      "index": 3,
+      "default": 0.1
+    },
+    {
+      "label": "Program",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "aux3": 0.5
+  },
+  "art": "art/studio_reverb_2000.svg",
+  "palette": {
+    "body": "#343a40",
+    "accent": "#ffd60a"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

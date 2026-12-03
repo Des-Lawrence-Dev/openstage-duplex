@@ -1,0 +1,120 @@
+{
+  "schema": "pedal-library/reverb/1",
+  "id": "ambience_hall_m7",
+  "name": "Ambience Hall M7",
+  "category": "reverb",
+  "description": "Lush studio hall with deep slow modulation, long tails and a tight ambience program.",
+  "era_style": "1980s rack style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "reverb",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "numVoices": 3,
+      "voices": [
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 55,
+          "t60Min": 0.8,
+          "t60Max": 9.0,
+          "hfRatio": 0.4,
+          "diffusion": 0.88,
+          "erTaps": 8,
+          "erGain": 0.5,
+          "erSpreadMs": 85,
+          "modDepth": 2.8,
+          "modRate": 0.25,
+          "hpHz": 100,
+          "lpMinHz": 2500,
+          "lpMaxHz": 14000,
+          "preMaxMs": 150
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 17,
+          "t60Min": 0.2,
+          "t60Max": 2.0,
+          "hfRatio": 0.45,
+          "diffusion": 0.6,
+          "erTaps": 10,
+          "erGain": 0.9,
+          "erSpreadMs": 38,
+          "modDepth": 1.4,
+          "modRate": 0.4,
+          "hpHz": 120,
+          "lpMinHz": 3000,
+          "lpMaxHz": 15000,
+          "preMaxMs": 60
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 21,
+          "t60Min": 0.5,
+          "t60Max": 5.0,
+          "hfRatio": 0.7,
+          "diffusion": 0.9,
+          "erTaps": 0,
+          "erGain": 0,
+          "modDepth": 1.8,
+          "modRate": 0.5,
+          "hpHz": 140,
+          "lpMinHz": 3500,
+          "lpMaxHz": 18000,
+          "preMaxMs": 80
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Decay",
+      "param": "decay",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.3
+    },
+    {
+      "label": "Pre-delay",
+      "param": "predelay",
+      "index": 3,
+      "default": 0.1
+    },
+    {
+      "label": "Program",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "aux3": 0.5
+  },
+  "art": "art/ambience_hall_m7.svg",
+  "palette": {
+    "body": "#2d6a4f",
+    "accent": "#d8f3dc"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

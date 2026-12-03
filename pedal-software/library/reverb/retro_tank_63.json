@@ -1,0 +1,75 @@
+{
+  "schema": "pedal-library/reverb/1",
+  "id": "retro_tank_63",
+  "name": "Retro Tank 63",
+  "category": "reverb",
+  "description": "Pedal take on a classic outboard spring tank.",
+  "era_style": "2010s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "reverb",
+    "kind": "spring",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux3Role": 4,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kSpring",
+          "spring1Ms": 35,
+          "spring2Ms": 45,
+          "dispN": 78,
+          "dispA": -0.62,
+          "loopFbMin": 0.5,
+          "loopFbMax": 0.9,
+          "springLpHz": 4800,
+          "dwell": 1.6,
+          "hpHz": 90,
+          "wetGain": 1.15
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Dwell",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Decay",
+      "param": "decay",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "predelay": 0.1,
+    "aux2": 0.5
+  },
+  "art": "art/retro_tank_63.svg",
+  "palette": {
+    "body": "#005f73",
+    "accent": "#e9d8a6"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

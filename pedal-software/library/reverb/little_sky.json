@@ -1,0 +1,116 @@
+{
+  "schema": "pedal-library/reverb/1",
+  "id": "little_sky",
+  "name": "Little Sky",
+  "category": "reverb",
+  "description": "Plate, spring and shimmer in a small box.",
+  "era_style": "2010s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "reverb",
+    "kind": "pedal",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "aux3Role": 1,
+      "numVoices": 3,
+      "voices": [
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 21,
+          "t60Min": 0.5,
+          "t60Max": 5.0,
+          "hfRatio": 0.7,
+          "diffusion": 0.9,
+          "erTaps": 0,
+          "erGain": 0,
+          "modDepth": 1.2,
+          "modRate": 0.5,
+          "hpHz": 140,
+          "lpMinHz": 3500,
+          "lpMaxHz": 18000,
+          "preMaxMs": 80
+        },
+        {
+          "type": "kSpring",
+          "spring1Ms": 33,
+          "spring2Ms": 41,
+          "dispN": 70,
+          "dispA": -0.62,
+          "loopFbMin": 0.5,
+          "loopFbMax": 0.88,
+          "springLpHz": 4200,
+          "dwell": 1.6,
+          "hpHz": 90,
+          "wetGain": 1.0
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 21,
+          "t60Min": 2.0,
+          "t60Max": 9.0,
+          "hfRatio": 0.5,
+          "diffusion": 0.9,
+          "erTaps": 0,
+          "erGain": 0,
+          "modDepth": 1.2,
+          "modRate": 0.5,
+          "hpHz": 140,
+          "lpMinHz": 3500,
+          "lpMaxHz": 18000,
+          "preMaxMs": 80,
+          "shimmer": 0.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Decay",
+      "param": "decay",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.3
+    },
+    {
+      "label": "Type",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    },
+    {
+      "label": "Shimmer",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "predelay": 0.1
+  },
+  "art": "art/little_sky.svg",
+  "palette": {
+    "body": "#4361ee",
+    "accent": "#f8f9fa"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

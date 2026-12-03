@@ -1,0 +1,126 @@
+{
+  "schema": "pedal-library/reverb/1",
+  "id": "chorus_room_84",
+  "name": "Chorus Room 84",
+  "category": "reverb",
+  "description": "Rooms, halls and chorused reverbs from a mid-80s unit.",
+  "era_style": "mid 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "reverb",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux2Role": 1,
+      "aux3Role": 2,
+      "numVoices": 3,
+      "voices": [
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 17,
+          "t60Min": 0.2,
+          "t60Max": 2.2,
+          "hfRatio": 0.45,
+          "diffusion": 0.6,
+          "erTaps": 10,
+          "erGain": 0.7,
+          "erSpreadMs": 38,
+          "modDepth": 0.8,
+          "modRate": 0.4,
+          "hpHz": 120,
+          "lpMinHz": 3000,
+          "lpMaxHz": 15000,
+          "preMaxMs": 60
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 48,
+          "t60Min": 0.8,
+          "t60Max": 5.0,
+          "hfRatio": 0.35,
+          "diffusion": 0.75,
+          "erTaps": 8,
+          "erGain": 0.5,
+          "erSpreadMs": 85,
+          "modDepth": 1.8,
+          "modRate": 0.3,
+          "hpHz": 100,
+          "lpMinHz": 2500,
+          "lpMaxHz": 14000,
+          "preMaxMs": 150
+        },
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 48,
+          "t60Min": 0.8,
+          "t60Max": 4.0,
+          "hfRatio": 0.5,
+          "diffusion": 0.75,
+          "erTaps": 8,
+          "erGain": 0.5,
+          "erSpreadMs": 85,
+          "modDepth": 7,
+          "modRate": 0.7,
+          "hpHz": 100,
+          "lpMinHz": 2500,
+          "lpMaxHz": 14000,
+          "preMaxMs": 150
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Decay",
+      "param": "decay",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.3
+    },
+    {
+      "label": "Pre-delay",
+      "param": "predelay",
+      "index": 3,
+      "default": 0.1
+    },
+    {
+      "label": "Program",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    },
+    {
+      "label": "Mod",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {},
+  "art": "art/chorus_room_84.svg",
+  "palette": {
+    "body": "#2b2d42",
+    "accent": "#8d99ae"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

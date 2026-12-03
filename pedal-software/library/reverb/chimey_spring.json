@@ -1,0 +1,75 @@
+{
+  "schema": "pedal-library/reverb/1",
+  "id": "chimey_spring",
+  "name": "Chimey Spring",
+  "category": "reverb",
+  "description": "Brighter, chimey British-style spring.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "reverb",
+    "kind": "spring",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux3Role": 4,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kSpring",
+          "spring1Ms": 30,
+          "spring2Ms": 37,
+          "dispN": 55,
+          "dispA": -0.55,
+          "loopFbMin": 0.5,
+          "loopFbMax": 0.85,
+          "springLpHz": 6500,
+          "dwell": 1.6,
+          "hpHz": 140,
+          "wetGain": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Dwell",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    },
+    {
+      "label": "Decay",
+      "param": "decay",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.7
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.3
+    }
+  ],
+  "fixed_params": {
+    "predelay": 0.1,
+    "aux2": 0.5
+  },
+  "art": "art/chimey_spring.svg",
+  "palette": {
+    "body": "#582f0e",
+    "accent": "#ffe8d6"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

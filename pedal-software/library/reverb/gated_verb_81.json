@@ -1,0 +1,87 @@
+{
+  "schema": "pedal-library/reverb/1",
+  "id": "gated_verb_81",
+  "name": "Gated Verb 81",
+  "category": "reverb",
+  "description": "Non-linear gated reverb: huge drum-room burst that snaps shut.",
+  "era_style": "early 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "reverb",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "aux3Role": 3,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kFDN",
+          "lines": 8,
+          "baseMs": 22,
+          "t60Min": 0.6,
+          "t60Max": 2.8,
+          "hfRatio": 0.6,
+          "diffusion": 0.85,
+          "erTaps": 12,
+          "erGain": 0.9,
+          "erSpreadMs": 38,
+          "modDepth": 0.8,
+          "modRate": 0.4,
+          "hpHz": 120,
+          "lpMinHz": 3000,
+          "lpMaxHz": 15000,
+          "preMaxMs": 60,
+          "gateHoldMinMs": 70,
+          "gateHoldMaxMs": 450
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Decay",
+      "param": "decay",
+      "index": 0,
+      "default": 0.7
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.4
+    },
+    {
+      "label": "Pre-delay",
+      "param": "predelay",
+      "index": 3,
+      "default": 0.1
+    },
+    {
+      "label": "Gate",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5
+  },
+  "art": "art/gated_verb_81.svg",
+  "palette": {
+    "body": "#7f0000",
+    "accent": "#ffd6a5"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}
