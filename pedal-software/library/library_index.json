@@ -1,0 +1,1679 @@
+{
+  "library": "modular-pedal-library",
+  "version": "0.9.6",
+  "generated": "2026-12-03",
+  "families": {
+    "drive": 42,
+    "delay": 22,
+    "reverb": 22,
+    "modulation": 19,
+    "dynamics_filter": 18,
+    "rack": 16,
+    "amps": 51,
+    "cabinets": 26,
+    "speakers": 11,
+    "mics": 10
+  },
+  "count": 237,
+  "items": [
+    {
+      "id": "blue_crunch_breaker",
+      "name": "Blue Crunch Breaker",
+      "category": "overdrive",
+      "manifest": "drive/blue_crunch_breaker.json",
+      "art": "art/blue_crunch_breaker.svg"
+    },
+    {
+      "id": "blue_rider_driver",
+      "name": "Blue Rider",
+      "category": "overdrive",
+      "manifest": "drive/blue_rider_driver.json",
+      "art": "art/blue_rider_driver.svg"
+    },
+    {
+      "id": "buzzsaw_hm",
+      "name": "Buzzsaw HM",
+      "category": "distortion",
+      "manifest": "drive/buzzsaw_hm.json",
+      "art": "art/buzzsaw_hm.svg"
+    },
+    {
+      "id": "chief_tone_fuzz",
+      "name": "Chief Tone Fuzz",
+      "category": "fuzz",
+      "manifest": "drive/chief_tone_fuzz.json",
+      "art": "art/chief_tone_fuzz.svg"
+    },
+    {
+      "id": "citrus_box_distortion",
+      "name": "Citrus Box",
+      "category": "distortion",
+      "manifest": "drive/citrus_box_distortion.json",
+      "art": "art/citrus_box_distortion.svg"
+    },
+    {
+      "id": "clear_mind_drive",
+      "name": "Clear Mind Drive",
+      "category": "overdrive",
+      "manifest": "drive/clear_mind_drive.json",
+      "art": "art/clear_mind_drive.svg"
+    },
+    {
+      "id": "comfort_food_drive",
+      "name": "Comfort Food Drive",
+      "category": "overdrive",
+      "manifest": "drive/comfort_food_drive.json",
+      "art": "art/comfort_food_drive.svg"
+    },
+    {
+      "id": "dawn_bloom_drive",
+      "name": "Dawn Bloom Drive",
+      "category": "overdrive",
+      "manifest": "drive/dawn_bloom_drive.json",
+      "art": "art/dawn_bloom_drive.svg"
+    },
+    {
+      "id": "direct_amp_emulator",
+      "name": "Direct Amp Emulator",
+      "category": "distortion",
+      "manifest": "drive/direct_amp_emulator.json",
+      "art": "art/direct_amp_emulator.svg"
+    },
+    {
+      "id": "emerald_scream_808",
+      "name": "Emerald Scream 808",
+      "category": "overdrive",
+      "manifest": "drive/emerald_scream_808.json",
+      "art": "art/emerald_scream_808.svg"
+    },
+    {
+      "id": "emerald_scream_9",
+      "name": "Emerald Scream 9",
+      "category": "overdrive",
+      "manifest": "drive/emerald_scream_9.json",
+      "art": "art/emerald_scream_9.svg"
+    },
+    {
+      "id": "first_drive_overdrive",
+      "name": "First Drive",
+      "category": "overdrive",
+      "manifest": "drive/first_drive_overdrive.json",
+      "art": "art/first_drive_overdrive.svg"
+    },
+    {
+      "id": "first_fuzz_tone",
+      "name": "First Fuzz",
+      "category": "fuzz",
+      "manifest": "drive/first_fuzz_tone.json",
+      "art": "art/first_fuzz_tone.svg"
+    },
+    {
+      "id": "fixation_drive",
+      "name": "Fixation Drive",
+      "category": "overdrive",
+      "manifest": "drive/fixation_drive.json",
+      "art": "art/fixation_drive.svg"
+    },
+    {
+      "id": "full_range_drive",
+      "name": "Full Range Drive",
+      "category": "overdrive",
+      "manifest": "drive/full_range_drive.json",
+      "art": "art/full_range_drive.svg"
+    },
+    {
+      "id": "full_throttle_drive",
+      "name": "Full Throttle Drive",
+      "category": "overdrive",
+      "manifest": "drive/full_throttle_drive.json",
+      "art": "art/full_throttle_drive.svg"
+    },
+    {
+      "id": "gilded_steed_overdrive",
+      "name": "Gilded Steed",
+      "category": "boost",
+      "manifest": "drive/gilded_steed_overdrive.json",
+      "art": "art/gilded_steed_overdrive.svg"
+    },
+    {
+      "id": "grey_box_preamp",
+      "name": "Grey Box Preamp",
+      "category": "distortion",
+      "manifest": "drive/grey_box_preamp.json",
+      "art": "art/grey_box_preamp.svg"
+    },
+    {
+      "id": "gutter_rodent_distortion",
+      "name": "Gutter Rodent",
+      "category": "distortion",
+      "manifest": "drive/gutter_rodent_distortion.json",
+      "art": "art/gutter_rodent_distortion.svg"
+    },
+    {
+      "id": "line_pusher_booster",
+      "name": "Line Pusher",
+      "category": "boost",
+      "manifest": "drive/line_pusher_booster.json",
+      "art": "art/line_pusher_booster.svg"
+    },
+    {
+      "id": "mad_fuzz_works",
+      "name": "Mad Fuzz Works",
+      "category": "fuzz",
+      "manifest": "drive/mad_fuzz_works.json",
+      "art": "art/mad_fuzz_works.svg"
+    },
+    {
+      "id": "mantra_drive",
+      "name": "Mantra Drive",
+      "category": "overdrive",
+      "manifest": "drive/mantra_drive.json",
+      "art": "art/mantra_drive.svg"
+    },
+    {
+      "id": "mega_fuzz_octave",
+      "name": "Mega Fuzz Octave",
+      "category": "fuzz",
+      "manifest": "drive/mega_fuzz_octave.json",
+      "art": "art/mega_fuzz_octave.svg"
+    },
+    {
+      "id": "metal_sector",
+      "name": "Metal Sector",
+      "category": "distortion",
+      "manifest": "drive/metal_sector.json",
+      "art": "art/metal_sector.svg"
+    },
+    {
+      "id": "micro_lift_clean_boost",
+      "name": "Micro Lift",
+      "category": "boost",
+      "manifest": "drive/micro_lift_clean_boost.json",
+      "art": "art/micro_lift_clean_boost.svg"
+    },
+    {
+      "id": "pluspoint_distortion",
+      "name": "Pluspoint Distortion",
+      "category": "distortion",
+      "manifest": "drive/pluspoint_distortion.json",
+      "art": "art/pluspoint_distortion.svg"
+    },
+    {
+      "id": "rangefinder_treble_boost",
+      "name": "Rangefinder Treble Boost",
+      "category": "boost",
+      "manifest": "drive/rangefinder_treble_boost.json",
+      "art": "art/rangefinder_treble_boost.svg"
+    },
+    {
+      "id": "regent_distortion",
+      "name": "Regent Distortion",
+      "category": "distortion",
+      "manifest": "drive/regent_distortion.json",
+      "art": "art/regent_distortion.svg"
+    },
+    {
+      "id": "round_face_fuzz_ge",
+      "name": "Round Face Fuzz (Ge)",
+      "category": "fuzz",
+      "manifest": "drive/round_face_fuzz_ge.json",
+      "art": "art/round_face_fuzz_ge.svg"
+    },
+    {
+      "id": "round_face_fuzz_si",
+      "name": "Round Face Fuzz (Si)",
+      "category": "fuzz",
+      "manifest": "drive/round_face_fuzz_si.json",
+      "art": "art/round_face_fuzz_si.svg"
+    },
+    {
+      "id": "saturator_driver",
+      "name": "Saturator Driver",
+      "category": "distortion",
+      "manifest": "drive/saturator_driver.json",
+      "art": "art/saturator_driver.svg"
+    },
+    {
+      "id": "shredlord_distortion",
+      "name": "Shredlord",
+      "category": "distortion",
+      "manifest": "drive/shredlord_distortion.json",
+      "art": "art/shredlord_distortion.svg"
+    },
+    {
+      "id": "smoothie_fuzz_octave",
+      "name": "Smoothie Fuzz-Octave",
+      "category": "fuzz",
+      "manifest": "drive/smoothie_fuzz_octave.json",
+      "art": "art/smoothie_fuzz_octave.svg"
+    },
+    {
+      "id": "spitfire_fuzz",
+      "name": "Spitfire Fuzz",
+      "category": "fuzz",
+      "manifest": "drive/spitfire_fuzz.json",
+      "art": "art/spitfire_fuzz.svg"
+    },
+    {
+      "id": "sunny_super_drive",
+      "name": "Sunny Super Drive",
+      "category": "overdrive",
+      "manifest": "drive/sunny_super_drive.json",
+      "art": "art/sunny_super_drive.svg"
+    },
+    {
+      "id": "tape_pre_booster",
+      "name": "Tape Pre Booster",
+      "category": "boost",
+      "manifest": "drive/tape_pre_booster.json",
+      "art": "art/tape_pre_booster.svg"
+    },
+    {
+      "id": "tone_twister_fuzz",
+      "name": "Tone Twister Fuzz",
+      "category": "fuzz",
+      "manifest": "drive/tone_twister_fuzz.json",
+      "art": "art/tone_twister_fuzz.svg"
+    },
+    {
+      "id": "turbo_fuzz_metal",
+      "name": "Turbo Fuzz Metal",
+      "category": "fuzz",
+      "manifest": "drive/turbo_fuzz_metal.json",
+      "art": "art/turbo_fuzz_metal.svg"
+    },
+    {
+      "id": "twin_monarch_drive",
+      "name": "Twin Monarch Drive",
+      "category": "overdrive",
+      "manifest": "drive/twin_monarch_drive.json",
+      "art": "art/twin_monarch_drive.svg"
+    },
+    {
+      "id": "wooly_sustain_ny",
+      "name": "Wooly Sustain (NY)",
+      "category": "fuzz",
+      "manifest": "drive/wooly_sustain_ny.json",
+      "art": "art/wooly_sustain_ny.svg"
+    },
+    {
+      "id": "wooly_sustain_ram",
+      "name": "Wooly Sustain (Ram)",
+      "category": "fuzz",
+      "manifest": "drive/wooly_sustain_ram.json",
+      "art": "art/wooly_sustain_ram.svg"
+    },
+    {
+      "id": "wooly_sustain_tri",
+      "name": "Wooly Sustain (Tri)",
+      "category": "fuzz",
+      "manifest": "drive/wooly_sustain_tri.json",
+      "art": "art/wooly_sustain_tri.svg"
+    },
+    {
+      "id": "reel_echo_60",
+      "name": "Reel Echo 60",
+      "category": "delay",
+      "manifest": "delay/reel_echo_60.json",
+      "art": "art/reel_echo_60.svg"
+    },
+    {
+      "id": "reel_echo_70",
+      "name": "Reel Echo 70",
+      "category": "delay",
+      "manifest": "delay/reel_echo_70.json",
+      "art": "art/reel_echo_70.svg"
+    },
+    {
+      "id": "multihead_space_echo",
+      "name": "Multihead Space Echo",
+      "category": "delay",
+      "manifest": "delay/multihead_space_echo.json",
+      "art": "art/multihead_space_echo.svg"
+    },
+    {
+      "id": "drum_echo",
+      "name": "Drum Echo",
+      "category": "delay",
+      "manifest": "delay/drum_echo.json",
+      "art": "art/drum_echo.svg"
+    },
+    {
+      "id": "british_tape_copier",
+      "name": "British Tape Copier",
+      "category": "delay",
+      "manifest": "delay/british_tape_copier.json",
+      "art": "art/british_tape_copier.svg"
+    },
+    {
+      "id": "boutique_tube_tape",
+      "name": "Boutique Tube Tape",
+      "category": "delay",
+      "manifest": "delay/boutique_tube_tape.json",
+      "art": "art/boutique_tube_tape.svg"
+    },
+    {
+      "id": "memory_lane",
+      "name": "Memory Lane",
+      "category": "delay",
+      "manifest": "delay/memory_lane.json",
+      "art": "art/memory_lane.svg"
+    },
+    {
+      "id": "memory_lane_deluxe",
+      "name": "Memory Lane Deluxe",
+      "category": "delay",
+      "manifest": "delay/memory_lane_deluxe.json",
+      "art": "art/memory_lane_deluxe.svg"
+    },
+    {
+      "id": "warm_analog_81",
+      "name": "Warm Analog 81",
+      "category": "delay",
+      "manifest": "delay/warm_analog_81.json",
+      "art": "art/warm_analog_81.svg"
+    },
+    {
+      "id": "warm_analog_84",
+      "name": "Warm Analog 84",
+      "category": "delay",
+      "manifest": "delay/warm_analog_84.json",
+      "art": "art/warm_analog_84.svg"
+    },
+    {
+      "id": "analog_82_compact",
+      "name": "Analog 82 Compact",
+      "category": "delay",
+      "manifest": "delay/analog_82_compact.json",
+      "art": "art/analog_82_compact.svg"
+    },
+    {
+      "id": "carbon_delay",
+      "name": "Carbon Delay",
+      "category": "delay",
+      "manifest": "delay/carbon_delay.json",
+      "art": "art/carbon_delay.svg"
+    },
+    {
+      "id": "digital_83_compact",
+      "name": "Digital 83 Compact",
+      "category": "delay",
+      "manifest": "delay/digital_83_compact.json",
+      "art": "art/digital_83_compact.svg"
+    },
+    {
+      "id": "digital_86_compact",
+      "name": "Digital 86 Compact",
+      "category": "delay",
+      "manifest": "delay/digital_86_compact.json",
+      "art": "art/digital_86_compact.svg"
+    },
+    {
+      "id": "multimode_delay_99",
+      "name": "Multimode Delay 99",
+      "category": "delay",
+      "manifest": "delay/multimode_delay_99.json",
+      "art": "art/multimode_delay_99.svg"
+    },
+    {
+      "id": "studio_delay_85",
+      "name": "Studio Delay 85",
+      "category": "delay",
+      "manifest": "delay/studio_delay_85.json",
+      "art": "art/studio_delay_85.svg"
+    },
+    {
+      "id": "flash_delay",
+      "name": "Flash Delay",
+      "category": "delay",
+      "manifest": "delay/flash_delay.json",
+      "art": "art/flash_delay.svg"
+    },
+    {
+      "id": "time_warp_delay",
+      "name": "Time Warp Delay",
+      "category": "delay",
+      "manifest": "delay/time_warp_delay.json",
+      "art": "art/time_warp_delay.svg"
+    },
+    {
+      "id": "timeline_delay",
+      "name": "Timeline Delay",
+      "category": "delay",
+      "manifest": "delay/timeline_delay.json",
+      "art": "art/timeline_delay.svg"
+    },
+    {
+      "id": "stereo_delay_sd3",
+      "name": "Stereo Delay SD-3",
+      "category": "delay",
+      "manifest": "delay/stereo_delay_sd3.json",
+      "art": "art/stereo_delay_sd3.svg"
+    },
+    {
+      "id": "pitch_delay_42",
+      "name": "Pitch Delay 42",
+      "category": "delay",
+      "manifest": "delay/pitch_delay_42.json",
+      "art": "art/pitch_delay_42.svg"
+    },
+    {
+      "id": "sampling_delay_dmx",
+      "name": "Sampling Delay DMX",
+      "category": "delay",
+      "manifest": "delay/sampling_delay_dmx.json",
+      "art": "art/sampling_delay_dmx.svg"
+    },
+    {
+      "id": "tank_spring_classic",
+      "name": "Tank Spring Classic",
+      "category": "reverb",
+      "manifest": "reverb/tank_spring_classic.json",
+      "art": "art/tank_spring_classic.svg"
+    },
+    {
+      "id": "surf_outboard_spring",
+      "name": "Surf Outboard Spring",
+      "category": "reverb",
+      "manifest": "reverb/surf_outboard_spring.json",
+      "art": "art/surf_outboard_spring.svg"
+    },
+    {
+      "id": "blackface_amp_spring",
+      "name": "Blackface Amp Spring",
+      "category": "reverb",
+      "manifest": "reverb/blackface_amp_spring.json",
+      "art": "art/blackface_amp_spring.svg"
+    },
+    {
+      "id": "chimey_spring",
+      "name": "Chimey Spring",
+      "category": "reverb",
+      "manifest": "reverb/chimey_spring.json",
+      "art": "art/chimey_spring.svg"
+    },
+    {
+      "id": "retro_tank_63",
+      "name": "Retro Tank 63",
+      "category": "reverb",
+      "manifest": "reverb/retro_tank_63.json",
+      "art": "art/retro_tank_63.svg"
+    },
+    {
+      "id": "foil_plate_57",
+      "name": "Foil Plate 57",
+      "category": "reverb",
+      "manifest": "reverb/foil_plate_57.json",
+      "art": "art/foil_plate_57.svg"
+    },
+    {
+      "id": "gold_plate_compact",
+      "name": "Gold Plate Compact",
+      "category": "reverb",
+      "manifest": "reverb/gold_plate_compact.json",
+      "art": "art/gold_plate_compact.svg"
+    },
+    {
+      "id": "concert_hall_80",
+      "name": "Concert Hall 80",
+      "category": "reverb",
+      "manifest": "reverb/concert_hall_80.json",
+      "art": "art/concert_hall_80.svg"
+    },
+    {
+      "id": "chorus_room_84",
+      "name": "Chorus Room 84",
+      "category": "reverb",
+      "manifest": "reverb/chorus_room_84.json",
+      "art": "art/chorus_room_84.svg"
+    },
+    {
+      "id": "studio_room_82",
+      "name": "Studio Room 82",
+      "category": "reverb",
+      "manifest": "reverb/studio_room_82.json",
+      "art": "art/studio_room_82.svg"
+    },
+    {
+      "id": "gated_verb_81",
+      "name": "Gated Verb 81",
+      "category": "reverb",
+      "manifest": "reverb/gated_verb_81.json",
+      "art": "art/gated_verb_81.svg"
+    },
+    {
+      "id": "studio_verb_85",
+      "name": "Studio Verb 85",
+      "category": "reverb",
+      "manifest": "reverb/studio_verb_85.json",
+      "art": "art/studio_verb_85.svg"
+    },
+    {
+      "id": "grainy_verb_85",
+      "name": "Grainy Verb 85",
+      "category": "reverb",
+      "manifest": "reverb/grainy_verb_85.json",
+      "art": "art/grainy_verb_85.svg"
+    },
+    {
+      "id": "verb_delay_3",
+      "name": "Verb Delay 3",
+      "category": "reverb",
+      "manifest": "reverb/verb_delay_3.json",
+      "art": "art/verb_delay_3.svg"
+    },
+    {
+      "id": "space_verb",
+      "name": "Space Verb",
+      "category": "reverb",
+      "manifest": "reverb/space_verb.json",
+      "art": "art/space_verb.svg"
+    },
+    {
+      "id": "holy_spring",
+      "name": "Holy Spring",
+      "category": "reverb",
+      "manifest": "reverb/holy_spring.json",
+      "art": "art/holy_spring.svg"
+    },
+    {
+      "id": "hall_gallery",
+      "name": "Hall Gallery",
+      "category": "reverb",
+      "manifest": "reverb/hall_gallery.json",
+      "art": "art/hall_gallery.svg"
+    },
+    {
+      "id": "wide_sky",
+      "name": "Wide Sky",
+      "category": "reverb",
+      "manifest": "reverb/wide_sky.json",
+      "art": "art/wide_sky.svg"
+    },
+    {
+      "id": "little_sky",
+      "name": "Little Sky",
+      "category": "reverb",
+      "manifest": "reverb/little_sky.json",
+      "art": "art/little_sky.svg"
+    },
+    {
+      "id": "digital_plate_250",
+      "name": "Digital Plate 250",
+      "category": "reverb",
+      "manifest": "reverb/digital_plate_250.json",
+      "art": "art/digital_plate_250.svg"
+    },
+    {
+      "id": "ambience_hall_m7",
+      "name": "Ambience Hall M7",
+      "category": "reverb",
+      "manifest": "reverb/ambience_hall_m7.json",
+      "art": "art/ambience_hall_m7.svg"
+    },
+    {
+      "id": "studio_reverb_2000",
+      "name": "Studio Reverb 2000",
+      "category": "reverb",
+      "manifest": "reverb/studio_reverb_2000.json",
+      "art": "art/studio_reverb_2000.svg"
+    },
+    {
+      "id": "ensemble_chorus_76",
+      "name": "Ensemble Chorus 76",
+      "category": "modulation",
+      "manifest": "modulation/ensemble_chorus_76.json",
+      "art": "art/ensemble_chorus_76.svg"
+    },
+    {
+      "id": "compact_chorus_79",
+      "name": "Compact Chorus 79",
+      "category": "modulation",
+      "manifest": "modulation/compact_chorus_79.json",
+      "art": "art/compact_chorus_79.svg"
+    },
+    {
+      "id": "stereo_chorus_82",
+      "name": "Stereo Chorus 82",
+      "category": "modulation",
+      "manifest": "modulation/stereo_chorus_82.json",
+      "art": "art/stereo_chorus_82.svg"
+    },
+    {
+      "id": "mini_clone_chorus",
+      "name": "Mini Clone Chorus",
+      "category": "modulation",
+      "manifest": "modulation/mini_clone_chorus.json",
+      "art": "art/mini_clone_chorus.svg"
+    },
+    {
+      "id": "dimension_wide_chorus",
+      "name": "Dimension Wide Chorus",
+      "category": "modulation",
+      "manifest": "modulation/dimension_wide_chorus.json",
+      "art": "art/dimension_wide_chorus.svg"
+    },
+    {
+      "id": "poly_synth_chorus",
+      "name": "Poly Synth Chorus",
+      "category": "modulation",
+      "manifest": "modulation/poly_synth_chorus.json",
+      "art": "art/poly_synth_chorus.svg"
+    },
+    {
+      "id": "jet_flanger_76",
+      "name": "Jet Flanger 76",
+      "category": "modulation",
+      "manifest": "modulation/jet_flanger_76.json",
+      "art": "art/jet_flanger_76.svg"
+    },
+    {
+      "id": "deep_mistress_flanger",
+      "name": "Deep Mistress Flanger",
+      "category": "modulation",
+      "manifest": "modulation/deep_mistress_flanger.json",
+      "art": "art/deep_mistress_flanger.svg"
+    },
+    {
+      "id": "compact_flanger_80",
+      "name": "Compact Flanger 80",
+      "category": "modulation",
+      "manifest": "modulation/compact_flanger_80.json",
+      "art": "art/compact_flanger_80.svg"
+    },
+    {
+      "id": "phase_four_74",
+      "name": "Phase Four 74",
+      "category": "modulation",
+      "manifest": "modulation/phase_four_74.json",
+      "art": "art/phase_four_74.svg"
+    },
+    {
+      "id": "phase_two_74",
+      "name": "Phase Two 74",
+      "category": "modulation",
+      "manifest": "modulation/phase_two_74.json",
+      "art": "art/phase_two_74.svg"
+    },
+    {
+      "id": "little_pebble_phaser",
+      "name": "Little Pebble Phaser",
+      "category": "modulation",
+      "manifest": "modulation/little_pebble_phaser.json",
+      "art": "art/little_pebble_phaser.svg"
+    },
+    {
+      "id": "compact_phaser_80",
+      "name": "Compact Phaser 80",
+      "category": "modulation",
+      "manifest": "modulation/compact_phaser_80.json",
+      "art": "art/compact_phaser_80.svg"
+    },
+    {
+      "id": "throb_vibe_68",
+      "name": "Throb Vibe 68",
+      "category": "modulation",
+      "manifest": "modulation/throb_vibe_68.json",
+      "art": "art/throb_vibe_68.svg"
+    },
+    {
+      "id": "tube_vibrato_50s",
+      "name": "Tube Vibrato 50s",
+      "category": "modulation",
+      "manifest": "modulation/tube_vibrato_50s.json",
+      "art": "art/tube_vibrato_50s.svg"
+    },
+    {
+      "id": "photocell_tremolo_60s",
+      "name": "Photocell Tremolo 60s",
+      "category": "modulation",
+      "manifest": "modulation/photocell_tremolo_60s.json",
+      "art": "art/photocell_tremolo_60s.svg"
+    },
+    {
+      "id": "bias_tremolo_60s",
+      "name": "Bias Tremolo 60s",
+      "category": "modulation",
+      "manifest": "modulation/bias_tremolo_60s.json",
+      "art": "art/bias_tremolo_60s.svg"
+    },
+    {
+      "id": "stomp_tremolo_80s",
+      "name": "Stomp Tremolo 80s",
+      "category": "modulation",
+      "manifest": "modulation/stomp_tremolo_80s.json",
+      "art": "art/stomp_tremolo_80s.svg"
+    },
+    {
+      "id": "rotary_cabinet_122",
+      "name": "Rotary Cabinet 122",
+      "category": "modulation",
+      "manifest": "modulation/rotary_cabinet_122.json",
+      "art": "art/rotary_cabinet_122.svg"
+    },
+    {
+      "id": "opto_squash_comp",
+      "name": "Squash Comp 76",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/opto_squash_comp.json",
+      "art": "art/opto_squash_comp.svg"
+    },
+    {
+      "id": "sustain_comp_cs",
+      "name": "Sustain Comp CS",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/sustain_comp_cs.json",
+      "art": "art/sustain_comp_cs.svg"
+    },
+    {
+      "id": "ota_comp_ross",
+      "name": "OTA Comp Ross",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/ota_comp_ross.json",
+      "art": "art/ota_comp_ross.svg"
+    },
+    {
+      "id": "orange_squeeze_comp",
+      "name": "Citrus Squeeze Comp",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/orange_squeeze_comp.json",
+      "art": "art/orange_squeeze_comp.svg"
+    },
+    {
+      "id": "hush_gate_ns",
+      "name": "Hush Gate NS",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/hush_gate_ns.json",
+      "art": "art/hush_gate_ns.svg"
+    },
+    {
+      "id": "croaker_wah",
+      "name": "Croaker Wah",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/croaker_wah.json",
+      "art": "art/croaker_wah.svg"
+    },
+    {
+      "id": "vintage_italian_wah",
+      "name": "Vintage Italian Wah",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/vintage_italian_wah.json",
+      "art": "art/vintage_italian_wah.svg"
+    },
+    {
+      "id": "mutant_envelope_filter",
+      "name": "Mutant Envelope Filter",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/mutant_envelope_filter.json",
+      "art": "art/mutant_envelope_filter.svg"
+    },
+    {
+      "id": "q_envelope_filter",
+      "name": "Q Envelope Filter",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/q_envelope_filter.json",
+      "art": "art/q_envelope_filter.svg"
+    },
+    {
+      "id": "ten_band_graphic_eq",
+      "name": "Ten Band Graphic EQ",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/ten_band_graphic_eq.json",
+      "art": "art/ten_band_graphic_eq.svg"
+    },
+    {
+      "id": "seven_band_eq_ge",
+      "name": "Seven Band EQ GE",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/seven_band_eq_ge.json",
+      "art": "art/seven_band_eq_ge.svg"
+    },
+    {
+      "id": "octave_fuzz_octavia",
+      "name": "Octave Fuzz Octavia",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/octave_fuzz_octavia.json",
+      "art": "art/octave_fuzz_octavia.svg"
+    },
+    {
+      "id": "octave_divider_oc",
+      "name": "Octave Divider OC",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/octave_divider_oc.json",
+      "art": "art/octave_divider_oc.svg"
+    },
+    {
+      "id": "micro_poly_octave",
+      "name": "Micro Poly Octave",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/micro_poly_octave.json",
+      "art": "art/micro_poly_octave.svg"
+    },
+    {
+      "id": "expression_whammy",
+      "name": "Expression Whammy",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/expression_whammy.json",
+      "art": "art/expression_whammy.svg"
+    },
+    {
+      "id": "harmony_shifter_ps",
+      "name": "Harmony Shifter PS",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/harmony_shifter_ps.json",
+      "art": "art/harmony_shifter_ps.svg"
+    },
+    {
+      "id": "infinite_freeze",
+      "name": "Infinite Freeze",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/infinite_freeze.json",
+      "art": "art/infinite_freeze.svg"
+    },
+    {
+      "id": "guitar_synth_sy",
+      "name": "Guitar Synth SY",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/guitar_synth_sy.json",
+      "art": "art/guitar_synth_sy.svg"
+    },
+    {
+      "id": "fet_limiter_1186",
+      "name": "FET Limiter 1186",
+      "category": "rack",
+      "manifest": "rack/fet_limiter_1186.json",
+      "art": "art/fet_limiter_1186.svg"
+    },
+    {
+      "id": "opto_leveler_2b",
+      "name": "Opto Leveler 2B",
+      "category": "rack",
+      "manifest": "rack/opto_leveler_2b.json",
+      "art": "art/opto_leveler_2b.svg"
+    },
+    {
+      "id": "vari_mu_stereo_670",
+      "name": "Vari-Mu Bus 670",
+      "category": "rack",
+      "manifest": "rack/vari_mu_stereo_670.json",
+      "art": "art/vari_mu_stereo_670.svg"
+    },
+    {
+      "id": "vca_comp_160",
+      "name": "VCA Comp 160",
+      "category": "rack",
+      "manifest": "rack/vca_comp_160.json",
+      "art": "art/vca_comp_160.svg"
+    },
+    {
+      "id": "diode_bridge_comp_3609",
+      "name": "Diode-Bridge Comp 3609",
+      "category": "rack",
+      "manifest": "rack/diode_bridge_comp_3609.json",
+      "art": "art/diode_bridge_comp_3609.svg"
+    },
+    {
+      "id": "glue_bus_comp_sl",
+      "name": "Glue Bus Comp SL",
+      "category": "rack",
+      "manifest": "rack/glue_bus_comp_sl.json",
+      "art": "art/glue_bus_comp_sl.svg"
+    },
+    {
+      "id": "distress_comp_dr1",
+      "name": "Distress Comp DR-1",
+      "category": "rack",
+      "manifest": "rack/distress_comp_dr1.json",
+      "art": "art/distress_comp_dr1.svg"
+    },
+    {
+      "id": "drawn_gate_ds2",
+      "name": "Drawn Gate DS-2",
+      "category": "rack",
+      "manifest": "rack/drawn_gate_ds2.json",
+      "art": "art/drawn_gate_ds2.svg"
+    },
+    {
+      "id": "passive_tube_eq_p1",
+      "name": "Passive Tube EQ P1",
+      "category": "rack",
+      "manifest": "rack/passive_tube_eq_p1.json",
+      "art": "art/passive_tube_eq_p1.svg"
+    },
+    {
+      "id": "prop_q_eq_550",
+      "name": "Proportional-Q EQ 550",
+      "category": "rack",
+      "manifest": "rack/prop_q_eq_550.json",
+      "art": "art/prop_q_eq_550.svg"
+    },
+    {
+      "id": "console_strip_1074",
+      "name": "Console Strip 1074",
+      "category": "rack",
+      "manifest": "rack/console_strip_1074.json",
+      "art": "art/console_strip_1074.svg"
+    },
+    {
+      "id": "harmonic_exciter_ax",
+      "name": "Harmonic Exciter AX",
+      "category": "rack",
+      "manifest": "rack/harmonic_exciter_ax.json",
+      "art": "art/harmonic_exciter_ax.svg"
+    },
+    {
+      "id": "sonic_lift_482",
+      "name": "Sonic Lift 482",
+      "category": "rack",
+      "manifest": "rack/sonic_lift_482.json",
+      "art": "art/sonic_lift_482.svg"
+    },
+    {
+      "id": "harmonizer_910",
+      "name": "Harmonizer 910",
+      "category": "rack",
+      "manifest": "rack/harmonizer_910.json",
+      "art": "art/harmonizer_910.svg"
+    },
+    {
+      "id": "harmonizer_949_dual",
+      "name": "Harmonizer 949 Dual",
+      "category": "rack",
+      "manifest": "rack/harmonizer_949_dual.json",
+      "art": "art/harmonizer_949_dual.svg"
+    },
+    {
+      "id": "multi_harmonizer_3k",
+      "name": "Multi Harmonizer 3K",
+      "category": "rack",
+      "manifest": "rack/multi_harmonizer_3k.json",
+      "art": "art/multi_harmonizer_3k.svg"
+    },
+    {
+      "id": "showtime_85_head",
+      "name": "Showtime 85 Head",
+      "category": "amp_head",
+      "manifest": "amps/showtime_85_head.json",
+      "art": "art/showtime_85_head.svg"
+    },
+    {
+      "id": "duo_showtime_100_head",
+      "name": "Duo Showtime 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/duo_showtime_100_head.json",
+      "art": "art/duo_showtime_100_head.svg"
+    },
+    {
+      "id": "tweed_bass_head_59",
+      "name": "Tweed Bass Head 59",
+      "category": "amp_head",
+      "manifest": "amps/tweed_bass_head_59.json",
+      "art": "art/tweed_bass_head_59.svg"
+    },
+    {
+      "id": "valve_titan_300_head",
+      "name": "Valve Titan 300 Head",
+      "category": "amp_head",
+      "manifest": "amps/valve_titan_300_head.json",
+      "art": "art/valve_titan_300_head.svg"
+    },
+    {
+      "id": "brit_stack_45_head",
+      "name": "Brit Stack 45 Head",
+      "category": "amp_head",
+      "manifest": "amps/brit_stack_45_head.json",
+      "art": "art/brit_stack_45_head.svg"
+    },
+    {
+      "id": "perspex_lead_100_head",
+      "name": "Perspex Lead 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/perspex_lead_100_head.json",
+      "art": "art/perspex_lead_100_head.svg"
+    },
+    {
+      "id": "perspex_lead_50_head",
+      "name": "Perspex Lead 50 Head",
+      "category": "amp_head",
+      "manifest": "amps/perspex_lead_50_head.json",
+      "art": "art/perspex_lead_50_head.svg"
+    },
+    {
+      "id": "crunch_master_800_head",
+      "name": "Crunch Master 800 Head",
+      "category": "amp_head",
+      "manifest": "amps/crunch_master_800_head.json",
+      "art": "art/crunch_master_800_head.svg"
+    },
+    {
+      "id": "silver_jubilant_100_head",
+      "name": "Silver Jubilant 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/silver_jubilant_100_head.json",
+      "art": "art/silver_jubilant_100_head.svg"
+    },
+    {
+      "id": "twin_channel_900_head",
+      "name": "Twin Channel 900 Head",
+      "category": "amp_head",
+      "manifest": "amps/twin_channel_900_head.json",
+      "art": "art/twin_channel_900_head.svg"
+    },
+    {
+      "id": "quad_channel_410_head",
+      "name": "Quad Channel 410 Head",
+      "category": "amp_head",
+      "manifest": "amps/quad_channel_410_head.json",
+      "art": "art/quad_channel_410_head.svg"
+    },
+    {
+      "id": "deep_brit_100_head",
+      "name": "Deep Brit 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/deep_brit_100_head.json",
+      "art": "art/deep_brit_100_head.svg"
+    },
+    {
+      "id": "chime_100_head",
+      "name": "Chime 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/chime_100_head.json",
+      "art": "art/chime_100_head.svg"
+    },
+    {
+      "id": "highwatt_custom_100_head",
+      "name": "Highwatt Custom 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/highwatt_custom_100_head.json",
+      "art": "art/highwatt_custom_100_head.svg"
+    },
+    {
+      "id": "mark_lead_2c_head",
+      "name": "Mark Lead 2C Head",
+      "category": "amp_head",
+      "manifest": "amps/mark_lead_2c_head.json",
+      "art": "art/mark_lead_2c_head.svg"
+    },
+    {
+      "id": "dual_rectify_100_head",
+      "name": "Dual Rectify 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/dual_rectify_100_head.json",
+      "art": "art/dual_rectify_100_head.svg"
+    },
+    {
+      "id": "triple_rectify_150_head",
+      "name": "Triple Rectify 150 Head",
+      "category": "amp_head",
+      "manifest": "amps/triple_rectify_150_head.json",
+      "art": "art/triple_rectify_150_head.svg"
+    },
+    {
+      "id": "mark_five_head",
+      "name": "Mark Five Head",
+      "category": "amp_head",
+      "manifest": "amps/mark_five_head.json",
+      "art": "art/mark_five_head.svg"
+    },
+    {
+      "id": "solo_lead_100_head",
+      "name": "Solo Lead 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/solo_lead_100_head.json",
+      "art": "art/solo_lead_100_head.svg"
+    },
+    {
+      "id": "fifty_one_fifty_120_head",
+      "name": "Fifty One Fifty 120 Head",
+      "category": "amp_head",
+      "manifest": "amps/fifty_one_fifty_120_head.json",
+      "art": "art/fifty_one_fifty_120_head.svg"
+    },
+    {
+      "id": "rapture_100_head",
+      "name": "Rapture 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/rapture_100_head.json",
+      "art": "art/rapture_100_head.svg"
+    },
+    {
+      "id": "vee_four_100_head",
+      "name": "Vee Four 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/vee_four_100_head.json",
+      "art": "art/vee_four_100_head.svg"
+    },
+    {
+      "id": "rocker_verb_100_head",
+      "name": "Rocker Verb 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/rocker_verb_100_head.json",
+      "art": "art/rocker_verb_100_head.svg"
+    },
+    {
+      "id": "tangerine_120_head",
+      "name": "Tangerine 120 Head",
+      "category": "amp_head",
+      "manifest": "amps/tangerine_120_head.json",
+      "art": "art/tangerine_120_head.svg"
+    },
+    {
+      "id": "brown_eye_100_head",
+      "name": "Brown Eye 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/brown_eye_100_head.json",
+      "art": "art/brown_eye_100_head.svg"
+    },
+    {
+      "id": "boutique_ods_100_head",
+      "name": "Boutique ODS 100 Head",
+      "category": "amp_head",
+      "manifest": "amps/boutique_ods_100_head.json",
+      "art": "art/boutique_ods_100_head.svg"
+    },
+    {
+      "id": "deluxe_verb_22_combo",
+      "name": "Deluxe Verb 22",
+      "category": "amp_combo",
+      "manifest": "amps/deluxe_verb_22_combo.json",
+      "art": "art/deluxe_verb_22_combo.svg"
+    },
+    {
+      "id": "twin_verb_85_combo",
+      "name": "Twin Verb 85",
+      "category": "amp_combo",
+      "manifest": "amps/twin_verb_85_combo.json",
+      "art": "art/twin_verb_85_combo.svg"
+    },
+    {
+      "id": "prince_verb_12_combo",
+      "name": "Prince Verb 12",
+      "category": "amp_combo",
+      "manifest": "amps/prince_verb_12_combo.json",
+      "art": "art/prince_verb_12_combo.svg"
+    },
+    {
+      "id": "champ_5_tweed_combo",
+      "name": "Champ 5 Tweed",
+      "category": "amp_combo",
+      "manifest": "amps/champ_5_tweed_combo.json",
+      "art": "art/champ_5_tweed_combo.svg"
+    },
+    {
+      "id": "tweed_deluxe_15_combo",
+      "name": "Tweed Deluxe 15",
+      "category": "amp_combo",
+      "manifest": "amps/tweed_deluxe_15_combo.json",
+      "art": "art/tweed_deluxe_15_combo.svg"
+    },
+    {
+      "id": "tweed_bass_4x10_combo",
+      "name": "Tweed Bass 4x10",
+      "category": "amp_combo",
+      "manifest": "amps/tweed_bass_4x10_combo.json",
+      "art": "art/tweed_bass_4x10_combo.svg"
+    },
+    {
+      "id": "super_verb_40_combo",
+      "name": "Super Verb 40",
+      "category": "amp_combo",
+      "manifest": "amps/super_verb_40_combo.json",
+      "art": "art/super_verb_40_combo.svg"
+    },
+    {
+      "id": "vibro_lux_verb_35_combo",
+      "name": "Vibro Lux Verb 35",
+      "category": "amp_combo",
+      "manifest": "amps/vibro_lux_verb_35_combo.json",
+      "art": "art/vibro_lux_verb_35_combo.svg"
+    },
+    {
+      "id": "break_bass_15_combo",
+      "name": "Break Bass 15",
+      "category": "amp_combo",
+      "manifest": "amps/break_bass_15_combo.json",
+      "art": "art/break_bass_15_combo.svg"
+    },
+    {
+      "id": "chime_15_combo",
+      "name": "Chime 15 Combo",
+      "category": "amp_combo",
+      "manifest": "amps/chime_15_combo.json",
+      "art": "art/chime_15_combo.svg"
+    },
+    {
+      "id": "chime_30_top_boost_combo",
+      "name": "Chime 30 Top Boost",
+      "category": "amp_combo",
+      "manifest": "amps/chime_30_top_boost_combo.json",
+      "art": "art/chime_30_top_boost_combo.svg"
+    },
+    {
+      "id": "crunch_master_800_combo",
+      "name": "Crunch Master 800 Combo",
+      "category": "amp_combo",
+      "manifest": "amps/crunch_master_800_combo.json",
+      "art": "art/crunch_master_800_combo.svg"
+    },
+    {
+      "id": "mark_lead_2c_combo",
+      "name": "Mark Lead 2C Combo",
+      "category": "amp_combo",
+      "manifest": "amps/mark_lead_2c_combo.json",
+      "art": "art/mark_lead_2c_combo.svg"
+    },
+    {
+      "id": "mark_five_combo",
+      "name": "Mark Five Combo",
+      "category": "amp_combo",
+      "manifest": "amps/mark_five_combo.json",
+      "art": "art/mark_five_combo.svg"
+    },
+    {
+      "id": "boutique_chime_dc30_combo",
+      "name": "Boutique Chime DC30",
+      "category": "amp_combo",
+      "manifest": "amps/boutique_chime_dc30_combo.json",
+      "art": "art/boutique_chime_dc30_combo.svg"
+    },
+    {
+      "id": "boutique_chime_hc30_combo",
+      "name": "Boutique Chime HC30",
+      "category": "amp_combo",
+      "manifest": "amps/boutique_chime_hc30_combo.json",
+      "art": "art/boutique_chime_hc30_combo.svg"
+    },
+    {
+      "id": "jazz_clean_120_combo",
+      "name": "Jazz Clean 120",
+      "category": "amp_combo",
+      "manifest": "amps/jazz_clean_120_combo.json",
+      "art": "art/jazz_clean_120_combo.svg"
+    },
+    {
+      "id": "express_wreck_30_combo",
+      "name": "Express Wreck 30",
+      "category": "amp_combo",
+      "manifest": "amps/express_wreck_30_combo.json",
+      "art": "art/express_wreck_30_combo.svg"
+    },
+    {
+      "id": "mac_18_boutique_combo",
+      "name": "Mac 18 Boutique",
+      "category": "amp_combo",
+      "manifest": "amps/mac_18_boutique_combo.json",
+      "art": "art/mac_18_boutique_combo.svg"
+    },
+    {
+      "id": "classic_30_valve_combo",
+      "name": "Classic 30 Valve",
+      "category": "amp_combo",
+      "manifest": "amps/classic_30_valve_combo.json",
+      "art": "art/classic_30_valve_combo.svg"
+    },
+    {
+      "id": "studio_preamp_x100",
+      "name": "Studio Preamp X-100",
+      "category": "amp_rack",
+      "manifest": "amps/studio_preamp_x100.json",
+      "art": "art/studio_preamp_x100.svg"
+    },
+    {
+      "id": "triple_lead_preamp_3x",
+      "name": "Triple Lead Preamp 3X",
+      "category": "amp_rack",
+      "manifest": "amps/triple_lead_preamp_3x.json",
+      "art": "art/triple_lead_preamp_3x.svg"
+    },
+    {
+      "id": "tube_preamp_mp1",
+      "name": "Tube Preamp MP-1",
+      "category": "amp_rack",
+      "manifest": "amps/tube_preamp_mp1.json",
+      "art": "art/tube_preamp_mp1.svg"
+    },
+    {
+      "id": "dual_mode_preamp_jm1",
+      "name": "Dual Mode Preamp JM-1",
+      "category": "amp_rack",
+      "manifest": "amps/dual_mode_preamp_jm1.json",
+      "art": "art/dual_mode_preamp_jm1.svg"
+    },
+    {
+      "id": "rack_lead_preamp_88",
+      "name": "Rack Lead Preamp 88",
+      "category": "amp_rack",
+      "manifest": "amps/rack_lead_preamp_88.json",
+      "art": "art/rack_lead_preamp_88.svg"
+    },
+    {
+      "id": "brit_stack_4x12",
+      "name": "Brit Stack 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/brit_stack_4x12.json",
+      "art": "art/brit_stack_4x12.svg"
+    },
+    {
+      "id": "brit_compact_2x12",
+      "name": "Brit Compact 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/brit_compact_2x12.json",
+      "art": "art/brit_compact_2x12.svg"
+    },
+    {
+      "id": "brit_small_1x12",
+      "name": "Brit Small 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/brit_small_1x12.json",
+      "art": "art/brit_small_1x12.svg"
+    },
+    {
+      "id": "rect_stack_4x12",
+      "name": "Rect Stack 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/rect_stack_4x12.json",
+      "art": "art/rect_stack_4x12.svg"
+    },
+    {
+      "id": "rect_compact_2x12",
+      "name": "Rect Compact 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/rect_compact_2x12.json",
+      "art": "art/rect_compact_2x12.svg"
+    },
+    {
+      "id": "tang_slant_4x12",
+      "name": "Tang Slant 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/tang_slant_4x12.json",
+      "art": "art/tang_slant_4x12.svg"
+    },
+    {
+      "id": "tang_open_2x12",
+      "name": "Tang Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/tang_open_2x12.json",
+      "art": "art/tang_open_2x12.svg"
+    },
+    {
+      "id": "chime_open_2x12",
+      "name": "Chime Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/chime_open_2x12.json",
+      "art": "art/chime_open_2x12.svg"
+    },
+    {
+      "id": "blackface_open_2x12",
+      "name": "Blackface Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_open_2x12.json",
+      "art": "art/blackface_open_2x12.svg"
+    },
+    {
+      "id": "tweed_4x10",
+      "name": "Tweed 4x10",
+      "category": "cabinet",
+      "manifest": "cabinets/tweed_4x10.json",
+      "art": "art/tweed_4x10.svg"
+    },
+    {
+      "id": "blackface_open_1x12",
+      "name": "Blackface Open 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_open_1x12.json",
+      "art": "art/blackface_open_1x12.svg"
+    },
+    {
+      "id": "highwatt_2x12",
+      "name": "Highwatt 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/highwatt_2x12.json",
+      "art": "art/highwatt_2x12.svg"
+    },
+    {
+      "id": "valve_titan_8x10",
+      "name": "Valve Titan 8x10",
+      "category": "cabinet",
+      "manifest": "cabinets/valve_titan_8x10.json",
+      "art": "art/valve_titan_8x10.svg"
+    },
+    {
+      "id": "solo_stack_4x12",
+      "name": "Solo Stack 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/solo_stack_4x12.json",
+      "art": "art/solo_stack_4x12.svg"
+    },
+    {
+      "id": "rapture_stack_4x12",
+      "name": "Rapture Stack 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/rapture_stack_4x12.json",
+      "art": "art/rapture_stack_4x12.svg"
+    },
+    {
+      "id": "blackface_1x10",
+      "name": "Blackface Open 1x10",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_1x10.json",
+      "art": "art/blackface_1x10.svg"
+    },
+    {
+      "id": "tweed_1x8",
+      "name": "Tweed 1x8",
+      "category": "cabinet",
+      "manifest": "cabinets/tweed_1x8.json",
+      "art": "art/tweed_1x8.svg"
+    },
+    {
+      "id": "tweed_1x12",
+      "name": "Tweed 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/tweed_1x12.json",
+      "art": "art/tweed_1x12.svg"
+    },
+    {
+      "id": "blackface_4x10",
+      "name": "Blackface Open 4x10",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_4x10.json",
+      "art": "art/blackface_4x10.svg"
+    },
+    {
+      "id": "blackface_2x10",
+      "name": "Blackface Open 2x10",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_2x10.json",
+      "art": "art/blackface_2x10.svg"
+    },
+    {
+      "id": "modern_1x12",
+      "name": "Modern Open 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/modern_1x12.json",
+      "art": "art/modern_1x12.svg"
+    },
+    {
+      "id": "chime_1x12",
+      "name": "Chime Open 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/chime_1x12.json",
+      "art": "art/chime_1x12.svg"
+    },
+    {
+      "id": "mesa_1x12",
+      "name": "Lead 1x12 Closed",
+      "category": "cabinet",
+      "manifest": "cabinets/mesa_1x12.json",
+      "art": "art/mesa_1x12.svg"
+    },
+    {
+      "id": "boutique_2x12",
+      "name": "Boutique Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/boutique_2x12.json",
+      "art": "art/boutique_2x12.svg"
+    },
+    {
+      "id": "boutique_1x12",
+      "name": "Boutique Open 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/boutique_1x12.json",
+      "art": "art/boutique_1x12.svg"
+    },
+    {
+      "id": "ss_2x12",
+      "name": "Clean Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/ss_2x12.json",
+      "art": "art/ss_2x12.svg"
+    },
+    {
+      "id": "green_cone_25",
+      "name": "Green Cone 25",
+      "category": "speaker",
+      "manifest": "speakers/green_cone_25.json",
+      "art": "art/green_cone_25.svg"
+    },
+    {
+      "id": "heavy_thirty",
+      "name": "Heavy Thirty",
+      "category": "speaker",
+      "manifest": "speakers/heavy_thirty.json",
+      "art": "art/heavy_thirty.svg"
+    },
+    {
+      "id": "veteran_30",
+      "name": "Veteran 30",
+      "category": "speaker",
+      "manifest": "speakers/veteran_30.json",
+      "art": "art/veteran_30.svg"
+    },
+    {
+      "id": "alnico_azure",
+      "name": "Alnico Azure",
+      "category": "speaker",
+      "manifest": "speakers/alnico_azure.json",
+      "art": "art/alnico_azure.svg"
+    },
+    {
+      "id": "alnico_amber",
+      "name": "Alnico Amber",
+      "category": "speaker",
+      "manifest": "speakers/alnico_amber.json",
+      "art": "art/alnico_amber.svg"
+    },
+    {
+      "id": "sixty_five_brit",
+      "name": "Sixty-Five Brit",
+      "category": "speaker",
+      "manifest": "speakers/sixty_five_brit.json",
+      "art": "art/sixty_five_brit.svg"
+    },
+    {
+      "id": "american_twelve_k",
+      "name": "American Twelve K",
+      "category": "speaker",
+      "manifest": "speakers/american_twelve_k.json",
+      "art": "art/american_twelve_k.svg"
+    },
+    {
+      "id": "bright_ceramic_12",
+      "name": "Bright Ceramic 12",
+      "category": "speaker",
+      "manifest": "speakers/bright_ceramic_12.json",
+      "art": "art/bright_ceramic_12.svg"
+    },
+    {
+      "id": "pro_twelve_l",
+      "name": "Pro Twelve L",
+      "category": "speaker",
+      "manifest": "speakers/pro_twelve_l.json",
+      "art": "art/pro_twelve_l.svg"
+    },
+    {
+      "id": "heritage_12",
+      "name": "Heritage 12",
+      "category": "speaker",
+      "manifest": "speakers/heritage_12.json",
+      "art": "art/heritage_12.svg"
+    },
+    {
+      "id": "budget_100",
+      "name": "Budget 100",
+      "category": "speaker",
+      "manifest": "speakers/budget_100.json",
+      "art": "art/budget_100.svg"
+    },
+    {
+      "id": "dyno_57",
+      "name": "Dyno 57",
+      "category": "microphone",
+      "manifest": "mics/dyno_57.json",
+      "art": "art/dyno_57.svg"
+    },
+    {
+      "id": "big_dyno_42",
+      "name": "Big Dyno 42",
+      "category": "microphone",
+      "manifest": "mics/big_dyno_42.json",
+      "art": "art/big_dyno_42.svg"
+    },
+    {
+      "id": "flat_dyno_60",
+      "name": "Flat Dyno 60",
+      "category": "microphone",
+      "manifest": "mics/flat_dyno_60.json",
+      "art": "art/flat_dyno_60.svg"
+    },
+    {
+      "id": "ribbon_r12",
+      "name": "Ribbon R12",
+      "category": "microphone",
+      "manifest": "mics/ribbon_r12.json",
+      "art": "art/ribbon_r12.svg"
+    },
+    {
+      "id": "double_ribbon_16",
+      "name": "Double Ribbon 16",
+      "category": "microphone",
+      "manifest": "mics/double_ribbon_16.json",
+      "art": "art/double_ribbon_16.svg"
+    },
+    {
+      "id": "british_ribbon_38",
+      "name": "British Ribbon 38",
+      "category": "microphone",
+      "manifest": "mics/british_ribbon_38.json",
+      "art": "art/british_ribbon_38.svg"
+    },
+    {
+      "id": "large_condenser_87",
+      "name": "Large Condenser 87",
+      "category": "microphone",
+      "manifest": "mics/large_condenser_87.json",
+      "art": "art/large_condenser_87.svg"
+    },
+    {
+      "id": "open_condenser_414",
+      "name": "Open Condenser 414",
+      "category": "microphone",
+      "manifest": "mics/open_condenser_414.json",
+      "art": "art/open_condenser_414.svg"
+    },
+    {
+      "id": "tube_condenser_67",
+      "name": "Tube Condenser 67",
+      "category": "microphone",
+      "manifest": "mics/tube_condenser_67.json",
+      "art": "art/tube_condenser_67.svg"
+    },
+    {
+      "id": "broadcast_dynamic_7b",
+      "name": "Broadcast Dynamic 7B",
+      "category": "microphone",
+      "manifest": "mics/broadcast_dynamic_7b.json",
+      "art": "art/broadcast_dynamic_7b.svg"
+    }
+  ]
+}
