@@ -1,0 +1,78 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "sustain_comp_cs",
+  "name": "Sustain Comp CS",
+  "category": "dynamics_filter",
+  "description": "Smooth, slightly coloured compact sustainer with attack and tone.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "compressor",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kComp",
+          "ratio": 6,
+          "attackMs": 4.0,
+          "releaseMs": 220,
+          "kneeDb": 8,
+          "thrMinDb": -10,
+          "thrMaxDb": -42,
+          "makeupAuto": 0.6,
+          "satK": 0.8
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Level",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Attack",
+      "param": "p2",
+      "index": 2,
+      "default": 0.4
+    },
+    {
+      "label": "Sustain",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "p3",
+      "index": 3,
+      "default": 0.7
+    }
+  ],
+  "fixed_params": {
+    "p4": 1.0,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/sustain_comp_cs.svg",
+  "palette": {
+    "body": "#4361ee",
+    "accent": "#f8f9fa"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

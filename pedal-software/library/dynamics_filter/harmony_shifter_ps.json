@@ -1,0 +1,75 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "harmony_shifter_ps",
+  "name": "Harmony Shifter PS",
+  "category": "dynamics_filter",
+  "description": "Pitch shifter with fixed interval, detune and shifted-feedback delay.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "pitch",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kPitch",
+          "semiLo": -12,
+          "semiHi": 12,
+          "glideMs": 30,
+          "grainMs": 50,
+          "delayMaxMs": 700
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Shift",
+      "param": "p0",
+      "index": 0,
+      "default": 0.75
+    },
+    {
+      "label": "Mix",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Feedback",
+      "param": "p2",
+      "index": 2,
+      "default": 0.2
+    },
+    {
+      "label": "Delay",
+      "param": "p3",
+      "index": 3,
+      "default": 0.2
+    }
+  ],
+  "fixed_params": {
+    "p4": 0.5,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/harmony_shifter_ps.svg",
+  "palette": {
+    "body": "#118ab2",
+    "accent": "#ffffff"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

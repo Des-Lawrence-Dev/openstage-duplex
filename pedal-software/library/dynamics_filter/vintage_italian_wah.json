@@ -1,0 +1,71 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "vintage_italian_wah",
+  "name": "Vintage Italian Wah",
+  "category": "dynamics_filter",
+  "description": "Lower, creamier sweep with a deeper, more resonant heel position.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "wah",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kWah",
+          "fMinHz": 330,
+          "fMaxHz": 1850,
+          "qMin": 7.0,
+          "qMax": 10.0,
+          "wahGainDb": 7,
+          "satDrive": 1.8
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Pedal",
+      "param": "p0",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Volume",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Q",
+      "param": "p2",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "p3": 0.5,
+    "p4": 0.5,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/vintage_italian_wah.svg",
+  "palette": {
+    "body": "#9d0208",
+    "accent": "#f8edeb"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "q_envelope_filter",
+  "name": "Q Envelope Filter",
+  "category": "dynamics_filter",
+  "description": "Compact envelope filter with LP/BP/HP modes, direction and range.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "envelope_filter",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "voiceCtl": 6,
+      "numVoices": 3,
+      "voices": [
+        {
+          "type": "kEnvFilter",
+          "fMinHz": 160,
+          "fMaxHz": 3200,
+          "qMin": 1.0,
+          "qMax": 8.0,
+          "fmode": 0
+        },
+        {
+          "type": "kEnvFilter",
+          "fMinHz": 160,
+          "fMaxHz": 3200,
+          "qMin": 1.0,
+          "qMax": 8.0,
+          "fmode": 1
+        },
+        {
+          "type": "kEnvFilter",
+          "fMinHz": 160,
+          "fMaxHz": 3200,
+          "qMin": 1.0,
+          "qMax": 8.0,
+          "fmode": 2
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Sens",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Peak",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Range",
+      "param": "p2",
+      "index": 2,
+      "default": 0.4
+    },
+    {
+      "label": "Mode",
+      "param": "p6",
+      "index": 6,
+      "default": 0.5
+    },
+    {
+      "label": "Dir",
+      "param": "p4",
+      "index": 4,
+      "default": 0.8
+    },
+    {
+      "label": "Decay",
+      "param": "p5",
+      "index": 5,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "p3": 1.0,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/q_envelope_filter.svg",
+  "palette": {
+    "body": "#2d6a4f",
+    "accent": "#d8f3dc"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "ota_comp_ross",
+  "name": "OTA Comp Ross",
+  "category": "dynamics_filter",
+  "description": "Clean OTA-style grey-box compressor with a tight, studio feel.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "compressor",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kComp",
+          "ratio": 8,
+          "attackMs": 1.8,
+          "releaseMs": 90,
+          "kneeDb": 2,
+          "thrMinDb": -8,
+          "thrMaxDb": -40,
+          "makeupAuto": 0.5,
+          "satK": 0.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Sustain",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Output",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "p2": 0.5,
+    "p3": 1.0,
+    "p4": 1.0,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/ota_comp_ross.svg",
+  "palette": {
+    "body": "#6c757d",
+    "accent": "#f1f3f5"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

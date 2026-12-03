@@ -1,0 +1,105 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "expression_whammy",
+  "name": "Expression Whammy",
+  "category": "dynamics_filter",
+  "description": "Expression-pedal pitch bend with octave, 2nd and dive modes.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "pitch",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "voiceCtl": 4,
+      "numVoices": 6,
+      "voices": [
+        {
+          "type": "kPitch",
+          "semiLo": 0,
+          "semiHi": 12,
+          "glideMs": 20,
+          "grainMs": 45
+        },
+        {
+          "type": "kPitch",
+          "semiLo": 0,
+          "semiHi": 24,
+          "glideMs": 20,
+          "grainMs": 40
+        },
+        {
+          "type": "kPitch",
+          "semiLo": 0,
+          "semiHi": -12,
+          "glideMs": 20,
+          "grainMs": 60
+        },
+        {
+          "type": "kPitch",
+          "semiLo": 0,
+          "semiHi": -24,
+          "glideMs": 20,
+          "grainMs": 70
+        },
+        {
+          "type": "kPitch",
+          "semiLo": 0,
+          "semiHi": 2,
+          "glideMs": 20,
+          "grainMs": 45
+        },
+        {
+          "type": "kPitch",
+          "semiLo": 0,
+          "semiHi": -36,
+          "glideMs": 20,
+          "grainMs": 80
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Pedal",
+      "param": "p0",
+      "index": 0,
+      "default": 0.0
+    },
+    {
+      "label": "Mix",
+      "param": "p1",
+      "index": 1,
+      "default": 1.0
+    },
+    {
+      "label": "Mode",
+      "param": "p4",
+      "index": 4,
+      "default": 0.05
+    }
+  ],
+  "fixed_params": {
+    "p2": 0.5,
+    "p3": 0.5,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/expression_whammy.svg",
+  "palette": {
+    "body": "#d00000",
+    "accent": "#ffba08"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

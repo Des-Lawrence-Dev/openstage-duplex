@@ -1,0 +1,84 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "micro_poly_octave",
+  "name": "Micro Poly Octave",
+  "category": "dynamics_filter",
+  "description": "Octave up / down pitch blend from a grain shifter (monophonic approximation of a poly octaver).",
+  "era_style": "2010s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "pitch",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "voiceCtl": 4,
+      "numVoices": 3,
+      "voices": [
+        {
+          "type": "kPitch",
+          "semiLo": 12,
+          "semiHi": 12,
+          "glideMs": 2,
+          "grainMs": 40
+        },
+        {
+          "type": "kPitch",
+          "semiLo": -12,
+          "semiHi": -12,
+          "glideMs": 2,
+          "grainMs": 60
+        },
+        {
+          "type": "kPitch",
+          "semiLo": 24,
+          "semiHi": 24,
+          "glideMs": 2,
+          "grainMs": 30
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Dry",
+      "param": "p5",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Wet",
+      "param": "p1",
+      "index": 1,
+      "default": 0.6
+    },
+    {
+      "label": "Mode",
+      "param": "p4",
+      "index": 4,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "p0": 0.0,
+    "p2": 0.5,
+    "p3": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/micro_poly_octave.svg",
+  "palette": {
+    "body": "#8d99ae",
+    "accent": "#2b2d42"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

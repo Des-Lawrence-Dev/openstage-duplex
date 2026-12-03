@@ -1,0 +1,133 @@
+{
+  "family": "dynamics_filter",
+  "count": 18,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "opto_squash_comp",
+      "name": "Squash Comp 76",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/opto_squash_comp.json",
+      "art": "art/opto_squash_comp.svg"
+    },
+    {
+      "id": "sustain_comp_cs",
+      "name": "Sustain Comp CS",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/sustain_comp_cs.json",
+      "art": "art/sustain_comp_cs.svg"
+    },
+    {
+      "id": "ota_comp_ross",
+      "name": "OTA Comp Ross",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/ota_comp_ross.json",
+      "art": "art/ota_comp_ross.svg"
+    },
+    {
+      "id": "orange_squeeze_comp",
+      "name": "Citrus Squeeze Comp",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/orange_squeeze_comp.json",
+      "art": "art/orange_squeeze_comp.svg"
+    },
+    {
+      "id": "hush_gate_ns",
+      "name": "Hush Gate NS",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/hush_gate_ns.json",
+      "art": "art/hush_gate_ns.svg"
+    },
+    {
+      "id": "croaker_wah",
+      "name": "Croaker Wah",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/croaker_wah.json",
+      "art": "art/croaker_wah.svg"
+    },
+    {
+      "id": "vintage_italian_wah",
+      "name": "Vintage Italian Wah",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/vintage_italian_wah.json",
+      "art": "art/vintage_italian_wah.svg"
+    },
+    {
+      "id": "mutant_envelope_filter",
+      "name": "Mutant Envelope Filter",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/mutant_envelope_filter.json",
+      "art": "art/mutant_envelope_filter.svg"
+    },
+    {
+      "id": "q_envelope_filter",
+      "name": "Q Envelope Filter",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/q_envelope_filter.json",
+      "art": "art/q_envelope_filter.svg"
+    },
+    {
+      "id": "ten_band_graphic_eq",
+      "name": "Ten Band Graphic EQ",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/ten_band_graphic_eq.json",
+      "art": "art/ten_band_graphic_eq.svg"
+    },
+    {
+      "id": "seven_band_eq_ge",
+      "name": "Seven Band EQ GE",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/seven_band_eq_ge.json",
+      "art": "art/seven_band_eq_ge.svg"
+    },
+    {
+      "id": "octave_fuzz_octavia",
+      "name": "Octave Fuzz Octavia",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/octave_fuzz_octavia.json",
+      "art": "art/octave_fuzz_octavia.svg"
+    },
+    {
+      "id": "octave_divider_oc",
+      "name": "Octave Divider OC",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/octave_divider_oc.json",
+      "art": "art/octave_divider_oc.svg"
+    },
+    {
+      "id": "micro_poly_octave",
+      "name": "Micro Poly Octave",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/micro_poly_octave.json",
+      "art": "art/micro_poly_octave.svg"
+    },
+    {
+      "id": "expression_whammy",
+      "name": "Expression Whammy",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/expression_whammy.json",
+      "art": "art/expression_whammy.svg"
+    },
+    {
+      "id": "harmony_shifter_ps",
+      "name": "Harmony Shifter PS",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/harmony_shifter_ps.json",
+      "art": "art/harmony_shifter_ps.svg"
+    },
+    {
+      "id": "infinite_freeze",
+      "name": "Infinite Freeze",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/infinite_freeze.json",
+      "art": "art/infinite_freeze.svg"
+    },
+    {
+      "id": "guitar_synth_sy",
+      "name": "Guitar Synth SY",
+      "category": "dynamics_filter",
+      "manifest": "dynamics_filter/guitar_synth_sy.json",
+      "art": "art/guitar_synth_sy.svg"
+    }
+  ]
+}

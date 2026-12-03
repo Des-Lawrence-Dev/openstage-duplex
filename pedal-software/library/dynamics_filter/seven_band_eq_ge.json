@@ -1,0 +1,90 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "seven_band_eq_ge",
+  "name": "Seven Band EQ GE",
+  "category": "dynamics_filter",
+  "description": "Seven-band stomp EQ, +/-15 dB per band, tuned for guitar.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "eq",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kGraphicEq7"
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "100",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "200",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "400",
+      "param": "p2",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "800",
+      "param": "p3",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "1.6k",
+      "param": "p4",
+      "index": 4,
+      "default": 0.5
+    },
+    {
+      "label": "3.2k",
+      "param": "p5",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "6.4k",
+      "param": "p6",
+      "index": 6,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "p7",
+      "index": 7,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/seven_band_eq_ge.svg",
+  "palette": {
+    "body": "#ffb703",
+    "accent": "#023047"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

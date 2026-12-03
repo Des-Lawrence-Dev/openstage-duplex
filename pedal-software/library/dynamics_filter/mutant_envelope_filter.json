@@ -1,0 +1,77 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "mutant_envelope_filter",
+  "name": "Mutant Envelope Filter",
+  "category": "dynamics_filter",
+  "description": "Funky autowah with up/down sweep and range control.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "envelope_filter",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kEnvFilter",
+          "fMinHz": 140,
+          "fMaxHz": 2400,
+          "qMin": 1.2,
+          "qMax": 7.0,
+          "fmode": 1,
+          "envAttackMs": 4,
+          "satDrive": 1.1
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "p0",
+      "index": 0,
+      "default": 0.55
+    },
+    {
+      "label": "Peak",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Range",
+      "param": "p2",
+      "index": 2,
+      "default": 0.4
+    },
+    {
+      "label": "Drive",
+      "param": "p4",
+      "index": 4,
+      "default": 0.8
+    }
+  ],
+  "fixed_params": {
+    "p3": 1.0,
+    "p5": 0.4,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/mutant_envelope_filter.svg",
+  "palette": {
+    "body": "#7b2cbf",
+    "accent": "#e0aaff"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "orange_squeeze_comp",
+  "name": "Citrus Squeeze Comp",
+  "category": "dynamics_filter",
+  "description": "Bright, clucky country compressor with a blend control.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "compressor",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kComp",
+          "ratio": 12,
+          "attackMs": 0.6,
+          "releaseMs": 70,
+          "kneeDb": 1.5,
+          "thrMinDb": -12,
+          "thrMaxDb": -50,
+          "makeupAuto": 0.8,
+          "satK": 1.6
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Volume",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Compression",
+      "param": "p0",
+      "index": 0,
+      "default": 0.6
+    },
+    {
+      "label": "Blend",
+      "param": "p4",
+      "index": 4,
+      "default": 0.8
+    }
+  ],
+  "fixed_params": {
+    "p2": 0.2,
+    "p3": 1.0,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/orange_squeeze_comp.svg",
+  "palette": {
+    "body": "#fb8500",
+    "accent": "#023047"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}

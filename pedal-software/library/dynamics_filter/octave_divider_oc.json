@@ -1,0 +1,65 @@
+{
+  "schema": "pedal-library/dynamics_filter/1",
+  "id": "octave_divider_oc",
+  "name": "Octave Divider OC",
+  "category": "dynamics_filter",
+  "description": "Analogue-style sub-octave divider: one and two octaves down.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "octave",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kOctDiv"
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Oct 1",
+      "param": "p0",
+      "index": 0,
+      "default": 0.6
+    },
+    {
+      "label": "Oct 2",
+      "param": "p1",
+      "index": 1,
+      "default": 0.4
+    },
+    {
+      "label": "Direct",
+      "param": "p2",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "p3": 0.5,
+    "p4": 0.5,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "art": "art/octave_divider_oc.svg",
+  "palette": {
+    "body": "#e63946",
+    "accent": "#fff3b0"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the dynamics/filter/pitch technology; not a capture or sample of any product"
+}
