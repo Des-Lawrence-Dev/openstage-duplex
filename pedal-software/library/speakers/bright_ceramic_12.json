@@ -1,0 +1,54 @@
+{
+  "schema": "pedal-library/speaker/1",
+  "id": "bright_ceramic_12",
+  "name": "Bright Ceramic 12",
+  "category": "speaker",
+  "description": "Brighter, more detailed American voice.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "speaker",
+    "latency_samples": 0,
+    "config": {
+      "fres": 100,
+      "q": 0.85,
+      "lpHz": 6500,
+      "lpQ": 0.8,
+      "pk": [
+        {
+          "f": 3000,
+          "g": 4,
+          "q": 1.3
+        },
+        {
+          "f": 5000,
+          "g": 3,
+          "q": 1.8
+        },
+        {
+          "f": 700,
+          "g": -1,
+          "q": 0.8
+        }
+      ],
+      "sensDb": -0.4,
+      "xmax": 0.7
+    }
+  },
+  "art": "art/bright_ceramic_12.svg",
+  "palette": {
+    "body": "#9a8c98",
+    "accent": "#22223b"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "resonance",
+      "break-up peaks",
+      "roll-off from the general character of published response plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture or sample of any product"
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "pedal-library/speaker/1",
+  "id": "alnico_amber",
+  "name": "Alnico Amber",
+  "category": "speaker",
+  "description": "Alnico, slightly sweeter and smoother than the Azure.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "speaker",
+    "latency_samples": 0,
+    "config": {
+      "fres": 76,
+      "q": 0.9,
+      "lpHz": 5600,
+      "lpQ": 0.8,
+      "pk": [
+        {
+          "f": 2300,
+          "g": 3,
+          "q": 1.2
+        },
+        {
+          "f": 3600,
+          "g": 2,
+          "q": 2.0
+        },
+        {
+          "f": 900,
+          "g": -0.5,
+          "q": 0.8
+        }
+      ],
+      "sensDb": 0.0,
+      "xmax": 0.8
+    }
+  },
+  "art": "art/alnico_amber.svg",
+  "palette": {
+    "body": "#b8860b",
+    "accent": "#fff4cf"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "resonance",
+      "break-up peaks",
+      "roll-off from the general character of published response plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture or sample of any product"
+}

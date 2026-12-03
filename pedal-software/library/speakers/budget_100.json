@@ -1,0 +1,54 @@
+{
+  "schema": "pedal-library/speaker/1",
+  "id": "budget_100",
+  "name": "Budget 100",
+  "category": "speaker",
+  "description": "Low-cost, clean-ish speaker with a flat, polite response.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "speaker",
+    "latency_samples": 0,
+    "config": {
+      "fres": 80,
+      "q": 0.9,
+      "lpHz": 5600,
+      "lpQ": 0.8,
+      "pk": [
+        {
+          "f": 2000,
+          "g": 1.5,
+          "q": 1.0
+        },
+        {
+          "f": 4000,
+          "g": 1.5,
+          "q": 1.5
+        },
+        {
+          "f": 900,
+          "g": -0.5,
+          "q": 0.8
+        }
+      ],
+      "sensDb": -0.8,
+      "xmax": 0.7
+    }
+  },
+  "art": "art/budget_100.svg",
+  "palette": {
+    "body": "#6c757d",
+    "accent": "#f1f3f5"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "resonance",
+      "break-up peaks",
+      "roll-off from the general character of published response plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture or sample of any product"
+}

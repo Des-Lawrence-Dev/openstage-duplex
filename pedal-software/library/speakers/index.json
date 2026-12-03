@@ -1,0 +1,84 @@
+{
+  "family": "speakers",
+  "count": 11,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "green_cone_25",
+      "name": "Green Cone 25",
+      "category": "speaker",
+      "manifest": "speakers/green_cone_25.json",
+      "art": "art/green_cone_25.svg"
+    },
+    {
+      "id": "heavy_thirty",
+      "name": "Heavy Thirty",
+      "category": "speaker",
+      "manifest": "speakers/heavy_thirty.json",
+      "art": "art/heavy_thirty.svg"
+    },
+    {
+      "id": "veteran_30",
+      "name": "Veteran 30",
+      "category": "speaker",
+      "manifest": "speakers/veteran_30.json",
+      "art": "art/veteran_30.svg"
+    },
+    {
+      "id": "alnico_azure",
+      "name": "Alnico Azure",
+      "category": "speaker",
+      "manifest": "speakers/alnico_azure.json",
+      "art": "art/alnico_azure.svg"
+    },
+    {
+      "id": "alnico_amber",
+      "name": "Alnico Amber",
+      "category": "speaker",
+      "manifest": "speakers/alnico_amber.json",
+      "art": "art/alnico_amber.svg"
+    },
+    {
+      "id": "sixty_five_brit",
+      "name": "Sixty-Five Brit",
+      "category": "speaker",
+      "manifest": "speakers/sixty_five_brit.json",
+      "art": "art/sixty_five_brit.svg"
+    },
+    {
+      "id": "american_twelve_k",
+      "name": "American Twelve K",
+      "category": "speaker",
+      "manifest": "speakers/american_twelve_k.json",
+      "art": "art/american_twelve_k.svg"
+    },
+    {
+      "id": "bright_ceramic_12",
+      "name": "Bright Ceramic 12",
+      "category": "speaker",
+      "manifest": "speakers/bright_ceramic_12.json",
+      "art": "art/bright_ceramic_12.svg"
+    },
+    {
+      "id": "pro_twelve_l",
+      "name": "Pro Twelve L",
+      "category": "speaker",
+      "manifest": "speakers/pro_twelve_l.json",
+      "art": "art/pro_twelve_l.svg"
+    },
+    {
+      "id": "heritage_12",
+      "name": "Heritage 12",
+      "category": "speaker",
+      "manifest": "speakers/heritage_12.json",
+      "art": "art/heritage_12.svg"
+    },
+    {
+      "id": "budget_100",
+      "name": "Budget 100",
+      "category": "speaker",
+      "manifest": "speakers/budget_100.json",
+      "art": "art/budget_100.svg"
+    }
+  ]
+}

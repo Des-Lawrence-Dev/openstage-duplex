@@ -1,0 +1,54 @@
+{
+  "schema": "pedal-library/speaker/1",
+  "id": "alnico_azure",
+  "name": "Alnico Azure",
+  "category": "speaker",
+  "description": "Chimey, glassy alnico; the sparkling British clean sound.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "speaker",
+    "latency_samples": 0,
+    "config": {
+      "fres": 78,
+      "q": 0.9,
+      "lpHz": 5800,
+      "lpQ": 0.8,
+      "pk": [
+        {
+          "f": 2600,
+          "g": 4,
+          "q": 1.4
+        },
+        {
+          "f": 4000,
+          "g": 2,
+          "q": 2.0
+        },
+        {
+          "f": 800,
+          "g": -1,
+          "q": 0.8
+        }
+      ],
+      "sensDb": 0.0,
+      "xmax": 0.8
+    }
+  },
+  "art": "art/alnico_azure.svg",
+  "palette": {
+    "body": "#1d4e89",
+    "accent": "#d6e6ff"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "resonance",
+      "break-up peaks",
+      "roll-off from the general character of published response plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture or sample of any product"
+}

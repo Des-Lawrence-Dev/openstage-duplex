@@ -1,0 +1,54 @@
+{
+  "schema": "pedal-library/speaker/1",
+  "id": "veteran_30",
+  "name": "Veteran 30",
+  "category": "speaker",
+  "description": "Thick, aggressive mids; the modern high-gain standard.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "speaker",
+    "latency_samples": 0,
+    "config": {
+      "fres": 70,
+      "q": 0.95,
+      "lpHz": 6000,
+      "lpQ": 0.8,
+      "pk": [
+        {
+          "f": 1800,
+          "g": 3.5,
+          "q": 1.1
+        },
+        {
+          "f": 4500,
+          "g": 4.5,
+          "q": 2.2
+        },
+        {
+          "f": 900,
+          "g": -1.5,
+          "q": 0.8
+        }
+      ],
+      "sensDb": 0.4,
+      "xmax": 0.85
+    }
+  },
+  "art": "art/veteran_30.svg",
+  "palette": {
+    "body": "#2b2d42",
+    "accent": "#edf2f4"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "resonance",
+      "break-up peaks",
+      "roll-off from the general character of published response plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture or sample of any product"
+}

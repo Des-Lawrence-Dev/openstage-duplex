@@ -1,0 +1,54 @@
+{
+  "schema": "pedal-library/speaker/1",
+  "id": "pro_twelve_l",
+  "name": "Pro Twelve L",
+  "category": "speaker",
+  "description": "Tight low end, extended and even; a pro favourite.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "speaker",
+    "latency_samples": 0,
+    "config": {
+      "fres": 58,
+      "q": 1.0,
+      "lpHz": 7500,
+      "lpQ": 0.8,
+      "pk": [
+        {
+          "f": 2500,
+          "g": 2,
+          "q": 1.0
+        },
+        {
+          "f": 5500,
+          "g": 2,
+          "q": 2.0
+        },
+        {
+          "f": 500,
+          "g": -0.5,
+          "q": 0.8
+        }
+      ],
+      "sensDb": 0.5,
+      "xmax": 1.1
+    }
+  },
+  "art": "art/pro_twelve_l.svg",
+  "palette": {
+    "body": "#c1121f",
+    "accent": "#ffe5e5"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "resonance",
+      "break-up peaks",
+      "roll-off from the general character of published response plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture or sample of any product"
+}

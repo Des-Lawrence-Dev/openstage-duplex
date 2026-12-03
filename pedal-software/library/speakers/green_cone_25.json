@@ -1,0 +1,54 @@
+{
+  "schema": "pedal-library/speaker/1",
+  "id": "green_cone_25",
+  "name": "Green Cone 25",
+  "category": "speaker",
+  "description": "Warm, creamy break-up; the classic rock speaker.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "speaker",
+    "latency_samples": 0,
+    "config": {
+      "fres": 75,
+      "q": 0.9,
+      "lpHz": 5500,
+      "lpQ": 0.8,
+      "pk": [
+        {
+          "f": 2200,
+          "g": 3,
+          "q": 1.0
+        },
+        {
+          "f": 3300,
+          "g": 4.5,
+          "q": 2.0
+        },
+        {
+          "f": 1000,
+          "g": -1.5,
+          "q": 0.8
+        }
+      ],
+      "sensDb": 0.0,
+      "xmax": 0.8
+    }
+  },
+  "art": "art/green_cone_25.svg",
+  "palette": {
+    "body": "#4c6b3c",
+    "accent": "#e8f0d8"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "resonance",
+      "break-up peaks",
+      "roll-off from the general character of published response plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture or sample of any product"
+}

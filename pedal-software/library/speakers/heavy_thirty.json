@@ -1,0 +1,54 @@
+{
+  "schema": "pedal-library/speaker/1",
+  "id": "heavy_thirty",
+  "name": "Heavy Thirty",
+  "category": "speaker",
+  "description": "Heavier cone, tight bass, bright and cutting.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "cab",
+    "stage": "speaker",
+    "latency_samples": 0,
+    "config": {
+      "fres": 62,
+      "q": 0.95,
+      "lpHz": 6200,
+      "lpQ": 0.8,
+      "pk": [
+        {
+          "f": 2500,
+          "g": 3,
+          "q": 1.2
+        },
+        {
+          "f": 4000,
+          "g": 4,
+          "q": 2.0
+        },
+        {
+          "f": 800,
+          "g": -1,
+          "q": 0.8
+        }
+      ],
+      "sensDb": 0.3,
+      "xmax": 0.9
+    }
+  },
+  "art": "art/heavy_thirty.svg",
+  "palette": {
+    "body": "#3a3a3a",
+    "accent": "#cfcfcf"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": [
+      "resonance",
+      "break-up peaks",
+      "roll-off from the general character of published response plots"
+    ]
+  },
+  "model_status": "behavioural model; not a capture or sample of any product"
+}
