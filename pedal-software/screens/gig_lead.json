@@ -1,0 +1,30 @@
+{
+  "version": 1, "name": "Gig - lead player", "size": [1024, 600],
+  "pages": [
+    { "id": "perform", "grid": { "cols": 12, "rows": 6, "gap": 8 }, "widgets": [
+      { "type": "status", "at": [0,0,12,1] },
+      { "type": "label",  "at": [0,1,5,1], "text": "{scene.name}", "size": "xl" },
+      { "type": "meter",  "at": [5,1,4,1], "bind": ["meter.out.main_l","meter.out.main_r"], "label": "OUT" },
+      { "type": "button", "at": [9,1,3,1], "label": "Backing", "on_tap": { "action": "page", "target": "backing" } },
+
+      { "type": "knob", "at": [0,2,3,3], "bind": "param.amp.in_db",     "label": "Gain",  "unit": " dB", "color": "orange" },
+      { "type": "knob", "at": [3,2,3,3], "bind": "param.drive.drive",   "label": "Drive", "decimals": 2, "color": "amber" },
+      { "type": "knob", "at": [6,2,3,3], "bind": "param.delay.mix",     "label": "Delay", "decimals": 2, "color": "teal" },
+      { "type": "knob", "at": [9,2,3,3], "bind": "param.reverb.mix",    "label": "Reverb","decimals": 2, "color": "purple" },
+
+      { "type": "button", "at": [0,5,2,1], "label": "Drive", "lit": "!node.drive.bypass", "color": "amber",
+        "on_tap": { "action": "toggle_bypass", "target": "drive" } },
+      { "type": "button", "at": [2,5,2,1], "label": "Delay", "lit": "!node.delay.bypass", "color": "teal",
+        "on_tap": { "action": "toggle_bypass", "target": "delay" } },
+      { "type": "button", "at": [5,5,2,1], "label": "Clean",  "lit": "scene.name == 'Clean'",  "on_tap": { "action": "scene", "target": "Clean" } },
+      { "type": "button", "at": [7,5,2,1], "label": "Crunch", "lit": "scene.name == 'Crunch'", "on_tap": { "action": "scene", "target": "Crunch" } },
+      { "type": "button", "at": [9,5,3,1], "label": "Lead",   "lit": "scene.name == 'Lead'",   "color": "purple", "on_tap": { "action": "scene", "target": "Lead" } }
+    ] },
+    { "id": "backing", "grid": { "cols": 12, "rows": 6, "gap": 8 }, "widgets": [
+      { "type": "status", "at": [0,0,12,1] },
+      { "type": "button", "at": [9,1,3,1], "label": "Back", "on_tap": { "action": "page", "target": "perform" } },
+      { "type": "transport", "at": [0,1,9,1] },
+      { "type": "tracks", "at": [0,2,12,4] }
+    ] }
+  ]
+}

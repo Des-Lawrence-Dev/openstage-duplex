@@ -1,0 +1,2092 @@
+{
+ "version": 1,
+ "name": "Main",
+ "size": [
+  1024,
+  600
+ ],
+ "pages": [
+  {
+   "id": "perform",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      1,
+      6,
+      1
+     ],
+     "text": "{scene.name}",
+     "size": "xl"
+    },
+    {
+     "type": "button",
+     "at": [
+      6,
+      1,
+      2,
+      1
+     ],
+     "label": "Tuner",
+     "size": "md",
+     "on_tap": {
+      "action": "tuner",
+      "target": "on"
+     },
+     "color": "amber"
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      2,
+      6,
+      1
+     ],
+     "text": "{setlist.item}   song {setlist.index} of {setlist.count}",
+     "size": "md",
+     "color": "grey",
+     "visible": "setlist.count > 0"
+    },
+    {
+     "type": "label",
+     "at": [
+      6,
+      2,
+      2,
+      1
+     ],
+     "text": "{= round(tempo.bpm) } BPM",
+     "size": "md",
+     "color": "teal",
+     "align": "right",
+     "visible": "tempo.bpm > 0"
+    },
+    {
+     "type": "meter",
+     "at": [
+      8,
+      1,
+      2,
+      2
+     ],
+     "bind": [
+      "meter.out.main_l",
+      "meter.out.main_r"
+     ],
+     "label": "OUT",
+     "range": [
+      -60,
+      0
+     ]
+    },
+    {
+     "type": "button",
+     "at": [
+      10,
+      1,
+      2,
+      1
+     ],
+     "label": "< Song",
+     "size": "md",
+     "on_tap": {
+      "action": "prev_preset"
+     },
+     "visible": "setlist.count > 1"
+    },
+    {
+     "type": "button",
+     "at": [
+      10,
+      2,
+      2,
+      1
+     ],
+     "label": "Song >",
+     "size": "md",
+     "on_tap": {
+      "action": "next_preset"
+     },
+     "visible": "setlist.count > 1"
+    },
+    {
+     "type": "strips",
+     "at": [
+      0,
+      3,
+      12,
+      4
+     ],
+     "switches": 10
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      1,
+      8,
+      1
+     ],
+     "text": "{setlist.name}",
+     "size": "lg"
+    },
+    {
+     "type": "list",
+     "at": [
+      0,
+      2,
+      8,
+      5
+     ],
+     "id": "lib",
+     "bind": "setlist.items",
+     "row": "{n}.  {item}",
+     "current_key": "setlist.index",
+     "current_base": 1,
+     "on_select": {
+      "action": "goto_preset",
+      "target": "{n}"
+     },
+     "row_h": 52,
+     "empty": "No set-list loaded"
+    },
+    {
+     "type": "info",
+     "at": [
+      8,
+      1,
+      4,
+      3
+     ],
+     "rows": [
+      [
+       "Song",
+       "{setlist.index} of {setlist.count}"
+      ],
+      [
+       "Preset",
+       "{preset.name}"
+      ],
+      [
+       "Compute",
+       "{preset.cost_pct|0}% of budget"
+      ],
+      [
+       "Latency",
+       "{preset.latency_ms|1} ms"
+      ]
+     ]
+    },
+    {
+     "type": "button",
+     "at": [
+      8,
+      4,
+      2,
+      1
+     ],
+     "label": "< Prev",
+     "size": "md",
+     "on_tap": {
+      "action": "prev_preset"
+     }
+    },
+    {
+     "type": "button",
+     "at": [
+      10,
+      4,
+      2,
+      1
+     ],
+     "label": "Next >",
+     "size": "md",
+     "on_tap": {
+      "action": "next_preset"
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      8,
+      5,
+      4,
+      2
+     ],
+     "text": "{setlist.error}",
+     "size": "md",
+     "color": "amber",
+     "visible": "len(setlist.error) > 0"
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scenes",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      1,
+      8,
+      1
+     ],
+     "text": "{preset.name}",
+     "size": "lg"
+    },
+    {
+     "type": "list",
+     "at": [
+      0,
+      2,
+      8,
+      5
+     ],
+     "id": "scn",
+     "bind": "preset.scenes",
+     "row": "{n}.  {item}",
+     "current_key": "scene.index",
+     "current_base": 0,
+     "on_select": {
+      "action": "scene",
+      "target": "{item}"
+     },
+     "row_h": 56,
+     "empty": "This preset has no scenes"
+    },
+    {
+     "type": "info",
+     "at": [
+      8,
+      1,
+      4,
+      2
+     ],
+     "rows": [
+      [
+       "Scene",
+       "{scene.index} of {scene.count}"
+      ],
+      [
+       "Name",
+       "{scene.name}"
+      ]
+     ]
+    },
+    {
+     "type": "button",
+     "at": [
+      8,
+      3,
+      2,
+      1
+     ],
+     "label": "< Prev",
+     "size": "md",
+     "on_tap": {
+      "action": "prev_scene"
+     }
+    },
+    {
+     "type": "button",
+     "at": [
+      10,
+      3,
+      2,
+      1
+     ],
+     "label": "Next >",
+     "size": "md",
+     "on_tap": {
+      "action": "next_scene"
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      8,
+      4,
+      4,
+      1
+     ],
+     "text": "Tap a scene to recall it.",
+     "size": "md",
+     "color": "grey"
+    },
+    {
+     "type": "label",
+     "at": [
+      8,
+      5,
+      4,
+      2
+     ],
+     "text": "{budget.refused}",
+     "size": "md",
+     "color": "amber",
+     "visible": "len(budget.refused) > 0"
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chain",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      1,
+      8,
+      1
+     ],
+     "text": "Signal chain - tap a block to select, tap ON/BYP to switch",
+     "size": "md",
+     "color": "grey"
+    },
+    {
+     "type": "list",
+     "at": [
+      0,
+      2,
+      8,
+      5
+     ],
+     "id": "chain",
+     "bind": "chain.nodes",
+     "row": "{item.id}",
+     "sub": "{item.type}   {item.cost|1}%",
+     "current_key": "ui.node",
+     "current_field": "id",
+     "on_select": {
+      "action": "ui_set",
+      "key": "ui.node",
+      "value": "{item.id}"
+     },
+     "on_toggle": {
+      "action": "toggle_bypass",
+      "target": "{item.id}"
+     },
+     "toggle_field": "on",
+     "row_h": 52,
+     "empty": "No blocks"
+    },
+    {
+     "type": "info",
+     "at": [
+      8,
+      1,
+      4,
+      3
+     ],
+     "rows": [
+      [
+       "Block",
+       "{ui.node}"
+      ],
+      [
+       "Type",
+       "{node.{ui.node}.type}"
+      ],
+      [
+       "State",
+       "{= if(`node.{ui.node}.bypass`,'bypassed','active')}"
+      ],
+      [
+       "Blocks",
+       "{chain.count}"
+      ]
+     ]
+    },
+    {
+     "type": "button",
+     "at": [
+      8,
+      4,
+      4,
+      1
+     ],
+     "label": "Edit this block",
+     "size": "md",
+     "on_tap": {
+      "action": "page",
+      "target": "edit"
+     },
+     "color": "teal"
+    },
+    {
+     "type": "button",
+     "at": [
+      8,
+      5,
+      4,
+      1
+     ],
+     "label": "{= if(`node.{ui.node}.bypass`,'Enable','Bypass')}",
+     "size": "md",
+     "on_tap": {
+      "action": "toggle_bypass",
+      "target": "{ui.node}"
+     },
+     "lit": "!`node.{ui.node}.bypass`",
+     "color": "green"
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edit",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      1,
+      6,
+      1
+     ],
+     "text": "{ui.node}",
+     "size": "lg"
+    },
+    {
+     "type": "label",
+     "at": [
+      6,
+      1,
+      3,
+      1
+     ],
+     "text": "{node.{ui.node}.type}",
+     "size": "md",
+     "color": "grey",
+     "align": "right"
+    },
+    {
+     "type": "button",
+     "at": [
+      9,
+      1,
+      3,
+      1
+     ],
+     "label": "{= if(`node.{ui.node}.bypass`,'Enable','Bypass')}",
+     "size": "md",
+     "on_tap": {
+      "action": "toggle_bypass",
+      "target": "{ui.node}"
+     },
+     "lit": "!`node.{ui.node}.bypass`",
+     "color": "green"
+    },
+    {
+     "type": "param_grid",
+     "at": [
+      0,
+      2,
+      12,
+      5
+     ],
+     "node_key": "ui.node",
+     "cols": 4
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "controls",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      1,
+      12,
+      1
+     ],
+     "text": "Controls in this preset",
+     "size": "md",
+     "color": "grey"
+    },
+    {
+     "type": "list",
+     "at": [
+      0,
+      2,
+      12,
+      5
+     ],
+     "id": "ctl",
+     "bind": "controls.list",
+     "row": "{item.src}  -  {item.what}",
+     "sub": "{item.on}   {item.label}",
+     "row_h": 44,
+     "empty": "This preset has no controls"
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "io",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "info",
+     "at": [
+      0,
+      1,
+      6,
+      4
+     ],
+     "rows": [
+      [
+       "Backend",
+       "{io.backend}"
+      ],
+      [
+       "Device",
+       "{io.device}"
+      ],
+      [
+       "Sample rate",
+       "{io.rate|0} Hz"
+      ],
+      [
+       "Buffer",
+       "{io.buffer} frames"
+      ],
+      [
+       "Channels",
+       "{io.channels}"
+      ],
+      [
+       "Round trip",
+       "{io.latency_ms|1} ms"
+      ]
+     ]
+    },
+    {
+     "type": "meter",
+     "at": [
+      6,
+      1,
+      6,
+      1
+     ],
+     "bind": [
+      "meter.in.in1",
+      "meter.in.in2"
+     ],
+     "label": "IN",
+     "range": [
+      -60,
+      0
+     ]
+    },
+    {
+     "type": "meter",
+     "at": [
+      6,
+      2,
+      6,
+      1
+     ],
+     "bind": [
+      "meter.out.main_l",
+      "meter.out.main_r"
+     ],
+     "label": "OUT",
+     "range": [
+      -60,
+      0
+     ]
+    },
+    {
+     "type": "info",
+     "at": [
+      6,
+      3,
+      6,
+      2
+     ],
+     "rows": [
+      [
+       "Driver xruns",
+       "{io.xruns|0}"
+      ],
+      [
+       "Late callbacks",
+       "{io.late|0}"
+      ],
+      [
+       "Host underruns",
+       "{host.underruns|0}"
+      ]
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      5,
+      3,
+      1
+     ],
+     "text": "Mode",
+     "size": "md",
+     "color": "grey"
+    },
+    {
+     "type": "button",
+     "at": [
+      0,
+      6,
+      3,
+      1
+     ],
+     "label": "Standalone",
+     "size": "md",
+     "on_tap": {
+      "action": "mode",
+      "target": "standalone"
+     },
+     "lit": "mode == 'standalone'"
+    },
+    {
+     "type": "button",
+     "at": [
+      3,
+      6,
+      3,
+      1
+     ],
+     "label": "Interface",
+     "size": "md",
+     "on_tap": {
+      "action": "mode",
+      "target": "interface"
+     },
+     "lit": "mode == 'interface'"
+    },
+    {
+     "type": "button",
+     "at": [
+      6,
+      6,
+      3,
+      1
+     ],
+     "label": "Hybrid",
+     "size": "md",
+     "on_tap": {
+      "action": "mode",
+      "target": "hybrid"
+     },
+     "lit": "mode == 'hybrid'"
+    },
+    {
+     "type": "button",
+     "at": [
+      9,
+      6,
+      3,
+      1
+     ],
+     "label": "Monitor",
+     "size": "md",
+     "on_tap": {
+      "action": "setting",
+      "target": "monitor",
+      "value": "toggle"
+     },
+     "lit": "monitor",
+     "color": "green"
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "host",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "info",
+     "at": [
+      0,
+      1,
+      6,
+      2
+     ],
+     "rows": [
+      [
+       "Host",
+       "{= if(host.connected, host.app, 'not connected')}"
+      ],
+      [
+       "Protocol",
+       "{= if(host.connected, str(host.protocol), '-')}"
+      ],
+      [
+       "Underruns",
+       "{host.underruns|0}"
+      ]
+     ]
+    },
+    {
+     "type": "transport",
+     "at": [
+      6,
+      1,
+      6,
+      2
+     ]
+    },
+    {
+     "type": "tracks",
+     "at": [
+      0,
+      3,
+      7,
+      4
+     ]
+    },
+    {
+     "type": "info",
+     "at": [
+      7,
+      3,
+      5,
+      4
+     ],
+     "rows": [
+      [
+       "Marker",
+       "{= if(host.connected, host.marker.name, '-')}"
+      ],
+      [
+       "Marker bar",
+       "{= if(host.connected, str(host.marker.bar), '-')}"
+      ],
+      [
+       "Program",
+       "{= if(host.connected, host.program.name, '-')}"
+      ],
+      [
+       "Tempo",
+       "{= if(host.connected, str(round(host.transport.bpm)) + ' bpm', '-')}"
+      ],
+      [
+       "Position",
+       "{= if(host.connected, str(host.transport.bar) + '.' + str(host.transport.beat), '-')}"
+      ]
+     ]
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "settings",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      1,
+      4,
+      1
+     ],
+     "text": "Panel brightness",
+     "size": "md"
+    },
+    {
+     "type": "button",
+     "at": [
+      4,
+      1,
+      1,
+      1
+     ],
+     "label": "-",
+     "size": "lg",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "brightness",
+      "delta": -10
+     }
+    },
+    {
+     "type": "bar",
+     "at": [
+      5,
+      1,
+      5,
+      1
+     ],
+     "bind": "settings.brightness",
+     "range": [
+      0,
+      100
+     ],
+     "unit": "%",
+     "label": ""
+    },
+    {
+     "type": "button",
+     "at": [
+      10,
+      1,
+      1,
+      1
+     ],
+     "label": "+",
+     "size": "lg",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "brightness",
+      "delta": 10
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      2,
+      4,
+      1
+     ],
+     "text": "MIDI input channel",
+     "size": "md"
+    },
+    {
+     "type": "button",
+     "at": [
+      4,
+      2,
+      1,
+      1
+     ],
+     "label": "-",
+     "size": "lg",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "midi_channel",
+      "delta": -1
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      5,
+      2,
+      5,
+      1
+     ],
+     "text": "{settings.midi_label}",
+     "size": "lg",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "at": [
+      10,
+      2,
+      1,
+      1
+     ],
+     "label": "+",
+     "size": "lg",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "midi_channel",
+      "delta": 1
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      3,
+      3,
+      1
+     ],
+     "text": "Expression 1",
+     "size": "md"
+    },
+    {
+     "type": "label",
+     "at": [
+      3,
+      3,
+      5,
+      1
+     ],
+     "text": "{= if(surface.connected, 'raw ' + settings.exp1.range + '   now ' + str(settings.exp1.raw), 'no panel connected')}",
+     "size": "md",
+     "color": "grey"
+    },
+    {
+     "type": "button",
+     "at": [
+      8,
+      3,
+      2,
+      1
+     ],
+     "label": "Learn",
+     "size": "md",
+     "on_tap": {
+      "action": "setting",
+      "target": "exp1_learn",
+      "value": true
+     },
+     "lit": "settings.exp1.learning",
+     "color": "amber"
+    },
+    {
+     "type": "button",
+     "at": [
+      10,
+      3,
+      2,
+      1
+     ],
+     "label": "Done",
+     "size": "md",
+     "on_tap": {
+      "action": "setting",
+      "target": "exp1_done",
+      "value": true
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      4,
+      3,
+      1
+     ],
+     "text": "Expression 2",
+     "size": "md"
+    },
+    {
+     "type": "label",
+     "at": [
+      3,
+      4,
+      5,
+      1
+     ],
+     "text": "{= if(surface.connected, 'raw ' + settings.exp2.range + '   now ' + str(settings.exp2.raw), 'no panel connected')}",
+     "size": "md",
+     "color": "grey"
+    },
+    {
+     "type": "button",
+     "at": [
+      8,
+      4,
+      2,
+      1
+     ],
+     "label": "Learn",
+     "size": "md",
+     "on_tap": {
+      "action": "setting",
+      "target": "exp2_learn",
+      "value": true
+     },
+     "lit": "settings.exp2.learning",
+     "color": "amber"
+    },
+    {
+     "type": "button",
+     "at": [
+      10,
+      4,
+      2,
+      1
+     ],
+     "label": "Done",
+     "size": "md",
+     "on_tap": {
+      "action": "setting",
+      "target": "exp2_done",
+      "value": true
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      5,
+      12,
+      1
+     ],
+     "text": "Learn: press Learn, rock the pedal heel to toe, then Done.",
+     "size": "sm",
+     "color": "grey"
+    },
+    {
+     "type": "button",
+     "at": [
+      0,
+      6,
+      4,
+      1
+     ],
+     "label": "Safe mode (hold)",
+     "size": "md",
+     "on_hold": {
+      "action": "setting",
+      "target": "safe_mode",
+      "value": "toggle"
+     },
+     "lit": "safe_mode",
+     "color": "red"
+    },
+    {
+     "type": "label",
+     "at": [
+      4,
+      6,
+      8,
+      1
+     ],
+     "text": "Saved to: {system.settings_file}",
+     "size": "md",
+     "color": "grey",
+     "align": "right"
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "system",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "bar",
+     "at": [
+      0,
+      1,
+      4,
+      1
+     ],
+     "bind": "cpu.load_pct",
+     "range": [
+      0,
+      100
+     ],
+     "unit": "%",
+     "label": "CPU",
+     "warn": 65,
+     "crit": 85
+    },
+    {
+     "type": "bar",
+     "at": [
+      4,
+      1,
+      4,
+      1
+     ],
+     "bind": "cpu.max_pct",
+     "range": [
+      0,
+      100
+     ],
+     "unit": "%",
+     "label": "CPU peak",
+     "warn": 65,
+     "crit": 85
+    },
+    {
+     "type": "bar",
+     "at": [
+      8,
+      1,
+      4,
+      1
+     ],
+     "bind": "budget.live_pct",
+     "range": [
+      0,
+      100
+     ],
+     "unit": "%",
+     "label": "Compute budget",
+     "warn": 70,
+     "crit": 90
+    },
+    {
+     "type": "bar",
+     "at": [
+      0,
+      2,
+      4,
+      1
+     ],
+     "bind": "budget.ram_pct",
+     "range": [
+      0,
+      100
+     ],
+     "unit": "%",
+     "label": "Memory budget",
+     "decimals": 1,
+     "warn": 70,
+     "crit": 90
+    },
+    {
+     "type": "bar",
+     "at": [
+      4,
+      2,
+      4,
+      1
+     ],
+     "bind": "thermal.temp_c",
+     "range": [
+      20,
+      100
+     ],
+     "unit": " C",
+     "label": "Temperature",
+     "warn": 70,
+     "crit": 85,
+     "visible": "thermal.temp_c > 0"
+    },
+    {
+     "type": "bar",
+     "at": [
+      8,
+      2,
+      4,
+      1
+     ],
+     "bind": "thermal.derate_pct",
+     "range": [
+      0,
+      100
+     ],
+     "unit": "%",
+     "label": "Thermal headroom"
+    },
+    {
+     "type": "info",
+     "at": [
+      0,
+      3,
+      6,
+      4
+     ],
+     "rows": [
+      [
+       "Cartridge profile",
+       "{budget.profile}"
+      ],
+      [
+       "Budget policy",
+       "{budget.policy}"
+      ],
+      [
+       "Thermal",
+       "{thermal.state}"
+      ],
+      [
+       "Preset memory",
+       "{budget.ram_mb|1} MB"
+      ],
+      [
+       "Latency",
+       "{preset.latency_ms|1} ms"
+      ]
+     ]
+    },
+    {
+     "type": "info",
+     "at": [
+      6,
+      3,
+      6,
+      4
+     ],
+     "rows": [
+      [
+       "Software",
+       "{system.version}"
+      ],
+      [
+       "Uptime",
+       "{system.uptime}"
+      ],
+      [
+       "Panel",
+       "{system.surface}"
+      ],
+      [
+       "Host link",
+       "{= if(host.connected, host.app, 'none')}"
+      ],
+      [
+       "Safe mode",
+       "{= if(safe_mode, 'ON', 'off')}"
+      ]
+     ]
+    },
+    {
+     "type": "nav",
+     "at": [
+      0,
+      7,
+      12,
+      1
+     ],
+     "items": [
+      {
+       "label": "Perform",
+       "page": "perform"
+      },
+      {
+       "label": "Library",
+       "page": "library"
+      },
+      {
+       "label": "Scenes",
+       "page": "scenes"
+      },
+      {
+       "label": "Chain",
+       "page": "chain"
+      },
+      {
+       "label": "Edit",
+       "page": "edit"
+      },
+      {
+       "label": "Controls",
+       "page": "controls"
+      },
+      {
+       "label": "I/O",
+       "page": "io"
+      },
+      {
+       "label": "Host",
+       "page": "host"
+      },
+      {
+       "label": "Settings",
+       "page": "settings"
+      },
+      {
+       "label": "System",
+       "page": "system"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tuner",
+   "grid": {
+    "cols": 12,
+    "rows": 8,
+    "gap": 8
+   },
+   "widgets": [
+    {
+     "type": "status",
+     "at": [
+      0,
+      0,
+      12,
+      1
+     ]
+    },
+    {
+     "type": "tuner",
+     "at": [
+      0,
+      1,
+      12,
+      4
+     ]
+    },
+    {
+     "type": "label",
+     "at": [
+      0,
+      5,
+      3,
+      1
+     ],
+     "text": "Mode",
+     "size": "md",
+     "color": "grey"
+    },
+    {
+     "type": "button",
+     "at": [
+      3,
+      5,
+      1,
+      1
+     ],
+     "label": "<",
+     "size": "lg",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "tuner_mode",
+      "delta": -1
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      4,
+      5,
+      3,
+      1
+     ],
+     "text": "{tuner.mode_label}",
+     "size": "lg",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "at": [
+      7,
+      5,
+      1,
+      1
+     ],
+     "label": ">",
+     "size": "lg",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "tuner_mode",
+      "delta": 1
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      8,
+      5,
+      1,
+      1
+     ],
+     "text": "A =",
+     "size": "md",
+     "color": "grey",
+     "align": "right"
+    },
+    {
+     "type": "button",
+     "at": [
+      9,
+      5,
+      1,
+      1
+     ],
+     "label": "-",
+     "size": "lg",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "tuner_ref",
+      "delta": -1
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      10,
+      5,
+      1,
+      1
+     ],
+     "text": "{= round(tuner.ref)}",
+     "size": "lg",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "at": [
+      11,
+      5,
+      1,
+      1
+     ],
+     "label": "+",
+     "size": "lg",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "tuner_ref",
+      "delta": 1
+     }
+    },
+    {
+     "type": "button",
+     "at": [
+      0,
+      6,
+      3,
+      1
+     ],
+     "label": "Mute out",
+     "size": "md",
+     "on_tap": {
+      "action": "setting",
+      "target": "tuner_mute",
+      "value": "toggle"
+     },
+     "lit": "tuner.mute",
+     "color": "red"
+    },
+    {
+     "type": "button",
+     "at": [
+      3,
+      6,
+      3,
+      1
+     ],
+     "label": "Input {= tuner.input + 1}",
+     "size": "md",
+     "on_tap": {
+      "action": "setting_step",
+      "target": "tuner_input",
+      "delta": 1
+     }
+    },
+    {
+     "type": "label",
+     "at": [
+      6,
+      6,
+      3,
+      1
+     ],
+     "text": "{= if(tuner.live, 'listening', 'play a note')}",
+     "size": "md",
+     "color": "grey",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "at": [
+      9,
+      6,
+      3,
+      1
+     ],
+     "label": "Done",
+     "size": "md",
+     "on_tap": {
+      "action": "tuner",
+      "target": "off"
+     },
+     "color": "green"
+    }
+   ],
+   "takeover": "tuner.on"
+  }
+ ]
+}
