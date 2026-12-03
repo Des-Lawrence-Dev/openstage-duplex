@@ -1,0 +1,84 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "full_range_drive",
+  "name": "Full Range Drive",
+  "category": "overdrive",
+  "description": "Fuller low end and more output than the early boxes, still dynamic.",
+  "era_style": "late 1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kMetal",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kMetal",
+      "clipLoc": "kFeedback",
+      "rg1": 2200,
+      "cg1": 1e-07,
+      "rfMin": 15000.0,
+      "rfMax": 381000.0,
+      "cf": 5.1e-11,
+      "taper": 2.0,
+      "gbwHz": 3000000.0,
+      "rail": 4.5,
+      "nPos": 1,
+      "nNeg": 1,
+      "toneType": "kToneLP",
+      "toneLoHz": 900,
+      "toneHiHz": 7000,
+      "inHpHz": 88,
+      "inZ": 1000000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "s2Rg": 10000.0,
+      "s2Cg": 4.7e-06,
+      "s2Rf": 25500.0,
+      "s2Cf": 1.18e-09,
+      "stage2Hp": 20,
+      "outTrim": 0.16602
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/full_range_drive.svg",
+  "palette": {
+    "body": "#f4a261",
+    "accent": "#264653"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted (partial)",
+    "fitted": [
+      "stage 1 gain 16 to 43 dB at 1 kHz with 720 Hz corner",
+      "stage 2 ~11 dB with diode feedback and 5.3 kHz roll-off",
+      "symmetric feedback clipping in both stages",
+      "88 Hz input high-pass, 1M input"
+    ]
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

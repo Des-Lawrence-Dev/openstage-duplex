@@ -1,0 +1,67 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "gilded_steed_overdrive",
+  "name": "Gilded Steed",
+  "category": "boost",
+  "description": "Transparent, amp-friendly 'gold' overdrive with a clean-blend feel.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kBoost",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kBoost",
+      "toneType": "kToneTilt",
+      "toneHiHz": 408,
+      "tiltDb": 13,
+      "gainMinDb": 3,
+      "gainMaxDb": 22,
+      "satK": 0.55,
+      "satBias": 0.05,
+      "lpHz": 12000,
+      "inHpHz": 30,
+      "outHpHz": 20,
+      "inZ": 1000000.0,
+      "outTrim": 0.27677
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/gilded_steed_overdrive.svg",
+  "palette": {
+    "body": "#c9a227",
+    "accent": "#2b2d42"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

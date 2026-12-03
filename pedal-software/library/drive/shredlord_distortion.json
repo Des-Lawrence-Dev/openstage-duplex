@@ -1,0 +1,84 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "shredlord_distortion",
+  "name": "Shredlord",
+  "category": "distortion",
+  "description": "High-gain tube-ish crunch with a contour control for modern lead tones.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kShunt",
+      "rs": 1000,
+      "rg1": 1000,
+      "cg1": 4.7e-08,
+      "rfMin": 500,
+      "rfMax": 470000.0,
+      "cf": 4.7e-11,
+      "taper": 2.5,
+      "gbwHz": 2000000.0,
+      "toneType": "kToneAmp",
+      "eqBassHz": 110,
+      "eqTrebleHz": 3500,
+      "eqMidLoHz": 800,
+      "eqRangeDb": 12,
+      "nPos": 1,
+      "nNeg": 1,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.28195
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.6
+    },
+    {
+      "label": "Treble",
+      "param": "tone",
+      "index": 1,
+      "default": 0.55
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "aux1",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Contour",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "aux3": 0.5
+  },
+  "art": "art/shredlord_distortion.svg",
+  "palette": {
+    "body": "#2f3e46",
+    "accent": "#e63946"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

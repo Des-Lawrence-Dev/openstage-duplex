@@ -1,0 +1,67 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "wooly_sustain_ny",
+  "name": "Wooly Sustain (NY)",
+  "category": "fuzz",
+  "description": "Modern reissue-style sustainer: tighter, brighter and punchier.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kFuzzCascade",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kFuzzCascade",
+      "rs": 100000.0,
+      "cascadeCoupleHz": 90,
+      "cascadeLpHz": 11000,
+      "cascadeSecondGain": 5.5,
+      "cascadeRecover": 3.5,
+      "cascadeToneLoHz": 1200,
+      "cascadeToneHiHz": 1700,
+      "cascadeScoopDb": -2,
+      "inZ": 39000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.915
+    }
+  },
+  "controls": [
+    {
+      "label": "Sustain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.65
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Volume",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/wooly_sustain_ny.svg",
+  "palette": {
+    "body": "#34a0a4",
+    "accent": "#d9ed92"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 39000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

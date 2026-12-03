@@ -1,0 +1,74 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "mantra_drive",
+  "name": "Mantra Drive",
+  "category": "overdrive",
+  "description": "Touch-sensitive, tube-like overdrive with a rounded, expressive top end.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kFeedback",
+      "rg1": 6800,
+      "cg1": 1e-07,
+      "rfMin": 51000.0,
+      "rfMax": 700000.0,
+      "cf": 3.3e-11,
+      "taper": 2.0,
+      "gbwHz": 3000000.0,
+      "rail": 4.5,
+      "nPos": 1,
+      "nNeg": 2,
+      "toneType": "kToneLP",
+      "toneLoHz": 1500,
+      "toneHiHz": 8000,
+      "inHpHz": 20,
+      "inZ": 446000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.2135
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/mantra_drive.svg",
+  "palette": {
+    "body": "#8d5524",
+    "accent": "#f1e3d3"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 446000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

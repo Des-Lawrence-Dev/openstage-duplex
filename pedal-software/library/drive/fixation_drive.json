@@ -1,0 +1,75 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "fixation_drive",
+  "name": "Fixation Drive",
+  "category": "overdrive",
+  "description": "Amp-like high-gain overdrive with a thick, focused midrange.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kShunt",
+      "rg1": 2200,
+      "cg1": 4.7e-08,
+      "rfMin": 51000.0,
+      "rfMax": 500000.0,
+      "cf": 5.1e-11,
+      "taper": 2.0,
+      "gbwHz": 2000000.0,
+      "rail": 4.5,
+      "nPos": 1,
+      "nNeg": 1,
+      "toneType": "kToneLP",
+      "toneLoHz": 900,
+      "toneHiHz": 7000,
+      "inHpHz": 20,
+      "inZ": 446000.0,
+      "isat": 1e-07,
+      "ideality": 3.0,
+      "rs": 2200,
+      "outTrim": 0.22034
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/fixation_drive.svg",
+  "palette": {
+    "body": "#111827",
+    "accent": "#f97316"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 446000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "blue_rider_driver",
+  "name": "Blue Rider",
+  "category": "overdrive",
+  "description": "Wide-range amp-like crunch that cleans up with the guitar volume.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kFeedback",
+      "rg1": 3300,
+      "cg1": 6.8e-08,
+      "rfMin": 51000.0,
+      "rfMax": 800000.0,
+      "cf": 5.1e-11,
+      "taper": 2.0,
+      "gbwHz": 1500000.0,
+      "rail": 4.5,
+      "nPos": 1,
+      "nNeg": 2,
+      "toneType": "kToneLP",
+      "toneLoHz": 723,
+      "toneHiHz": 7500,
+      "inHpHz": 20,
+      "inZ": 446000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.22138
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/blue_rider_driver.svg",
+  "palette": {
+    "body": "#1d4e89",
+    "accent": "#f1faee"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 446000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

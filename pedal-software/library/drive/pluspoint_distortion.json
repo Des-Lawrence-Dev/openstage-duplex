@@ -1,0 +1,72 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "pluspoint_distortion",
+  "name": "Pluspoint Distortion",
+  "category": "distortion",
+  "description": "Raw, bright germanium-diode distortion in a bare-bones box.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kShunt",
+      "rs": 10000,
+      "rg1": 4700,
+      "cg1": 4.7e-08,
+      "rfMin": 2400.0,
+      "rfMax": 1000000.0,
+      "cf": 1e-12,
+      "taper": 2.5,
+      "gbwHz": 1000000.0,
+      "toneType": "kToneNone",
+      "nPos": 1,
+      "nNeg": 1,
+      "inHpHz": 23.5,
+      "inZ": 676000.0,
+      "isat": 2e-07,
+      "ideality": 1.3,
+      "outTrim": 0.62779
+    }
+  },
+  "controls": [
+    {
+      "label": "Distortion",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Output",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.5,
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/pluspoint_distortion.svg",
+  "palette": {
+    "body": "#ffd60a",
+    "accent": "#003566"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted",
+    "fitted": [
+      "gain range 1.5x to 213x",
+      "47 nF / 4.7k gain-leg corner (720 Hz at max)",
+      "germanium pair via 10k",
+      "input high-pass 23.5 Hz"
+    ]
+  },
+  "input_impedance_ohms": 676000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

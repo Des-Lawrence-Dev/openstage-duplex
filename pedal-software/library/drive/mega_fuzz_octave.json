@@ -1,0 +1,70 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "mega_fuzz_octave",
+  "name": "Mega Fuzz Octave",
+  "category": "fuzz",
+  "description": "Buzzy fuzz with a built-in octave-up edge and a mid contour.",
+  "era_style": "late 1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kFuzzOctave",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kFuzzOctave",
+      "g1Min": 10,
+      "g1Max": 90,
+      "bias1": 0.15,
+      "hp1Hz": 80,
+      "lpHz": 7500,
+      "toneType": "kToneTilt",
+      "toneHiHz": 1500,
+      "tiltDb": 8,
+      "octMax": 0.9,
+      "outTrim": 0.24081
+    }
+  },
+  "controls": [
+    {
+      "label": "Sustain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.7
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Octave",
+      "param": "aux1",
+      "index": 3,
+      "default": 0.6
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/mega_fuzz_octave.svg",
+  "palette": {
+    "body": "#e5383b",
+    "accent": "#f5f3f4"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

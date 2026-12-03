@@ -1,0 +1,84 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "gutter_rodent_distortion",
+  "name": "Gutter Rodent",
+  "category": "distortion",
+  "description": "Gritty op-amp distortion: slew-limited fuzz-to-distortion range, killer filter knob.",
+  "era_style": "late 1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kShunt",
+      "rs": 1000,
+      "rg1": 560,
+      "cg1": 4.7e-06,
+      "rg2": 47,
+      "cg2": 2.2e-06,
+      "rfMin": 100,
+      "rfMax": 100000.0,
+      "cf": 1e-10,
+      "taper": 3.0,
+      "gbwHz": 1000000.0,
+      "rail": 4.5,
+      "nPos": 1,
+      "nNeg": 1,
+      "toneType": "kToneLP",
+      "toneLoHz": 475,
+      "toneHiHz": 32000,
+      "inHpHz": 7.2,
+      "inZ": 494000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.23447
+    }
+  },
+  "controls": [
+    {
+      "label": "Distortion",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Filter",
+      "param": "tone",
+      "index": 1,
+      "default": 0.4
+    },
+    {
+      "label": "Volume",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/gutter_rodent_distortion.svg",
+  "palette": {
+    "body": "#212529",
+    "accent": "#adb5bd"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted",
+    "fitted": [
+      "gain legs 47R+2.2u and 560R+4.7u",
+      "100k pot, 100 pF feedback",
+      "1N914 hard clipping via 1k",
+      "tone low-pass 475 Hz to 32 kHz",
+      "494k input impedance",
+      "7.2 Hz input high-pass"
+    ]
+  },
+  "input_impedance_ohms": 494000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

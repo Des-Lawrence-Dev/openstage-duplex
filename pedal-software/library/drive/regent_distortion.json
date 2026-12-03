@@ -1,0 +1,97 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "regent_distortion",
+  "name": "Regent Distortion",
+  "category": "distortion",
+  "description": "British stack-in-a-box crunch with a three-band tone stack.",
+  "era_style": "late 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kMetal",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kMetal",
+      "clipLoc": "kShunt",
+      "rs": 1000,
+      "rg1": 2200,
+      "cg1": 1e-07,
+      "rfMin": 100,
+      "rfMax": 100000.0,
+      "cf": 1.2e-10,
+      "taper": 2.3,
+      "gbwHz": 3000000.0,
+      "s1Clip": 0,
+      "s2Rg": 10000.0,
+      "s2Cg": 1e-07,
+      "s2Rf": 670000.0,
+      "s2Cf": 0,
+      "stage2Hp": 20,
+      "inHpHz": 16,
+      "inZ": 690000.0,
+      "toneType": "kToneAmp",
+      "eqBassHz": 120,
+      "eqTrebleHz": 3000,
+      "eqMidLoHz": 700,
+      "eqRangeDb": 12,
+      "nPos": 1,
+      "nNeg": 1,
+      "isat": 2e-12,
+      "ideality": 2.0,
+      "outTrim": 0.12965
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Treble",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "aux1",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Middle",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux3": 0.5
+  },
+  "art": "art/regent_distortion.svg",
+  "palette": {
+    "body": "#1b1b1b",
+    "accent": "#c9b037"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted (partial)",
+    "fitted": [
+      "stage 1 gain 1x to 46x, 723 Hz corner, 120 pF roll-off (13.2 kHz at max)",
+      "stage 2 gain 68x (36 dB)",
+      "red-LED hard clipping via 1k",
+      "690k input impedance"
+    ]
+  },
+  "input_impedance_ohms": 690000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

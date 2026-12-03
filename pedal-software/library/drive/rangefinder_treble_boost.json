@@ -1,0 +1,72 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "rangefinder_treble_boost",
+  "name": "Rangefinder Treble Boost",
+  "category": "boost",
+  "description": "Vintage germanium treble booster; focus control sweeps the low-cut.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kBoost",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kBoost",
+      "toneType": "kToneTrebleFocus",
+      "toneLoHz": 2300,
+      "toneHiHz": 2900,
+      "gainMinDb": 0,
+      "gainMaxDb": 38,
+      "satK": 0.9,
+      "satBias": 0.38,
+      "lpHz": 9000,
+      "inHpHz": 40,
+      "outHpHz": 15,
+      "inZ": 11000.0,
+      "outTrim": 0.29561
+    }
+  },
+  "controls": [
+    {
+      "label": "Boost",
+      "param": "drive",
+      "index": 0,
+      "default": 0.7
+    },
+    {
+      "label": "Bias",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/rangefinder_treble_boost.svg",
+  "palette": {
+    "body": "#3b2a1a",
+    "accent": "#e9c46a"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted",
+    "fitted": [
+      "fixed ~2.6 kHz input high-pass (5 nF into ~12k)",
+      "38 dB maximum gain (gm x Rc)",
+      "11k input impedance (loads the guitar)",
+      "volume pot as gain"
+    ]
+  },
+  "input_impedance_ohms": 11000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

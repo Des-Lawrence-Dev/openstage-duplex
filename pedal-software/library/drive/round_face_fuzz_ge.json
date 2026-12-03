@@ -1,0 +1,71 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "round_face_fuzz_ge",
+  "name": "Round Face Fuzz (Ge)",
+  "category": "fuzz",
+  "description": "Round-case germanium fuzz: woolly, volume-knob responsive, cleans up beautifully.",
+  "era_style": "mid 1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kFuzzPair",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kFuzzPair",
+      "stages": 2,
+      "g1Min": 8.5,
+      "g1Max": 60,
+      "g2": 8.2,
+      "g2Max": 60,
+      "bias1": 0.35,
+      "bias2": 0.2,
+      "fbMax": 0.5,
+      "fbHz": 2500,
+      "hp1Hz": 45,
+      "hp2Hz": 18,
+      "lpHz": 9000,
+      "toneType": "kToneNone",
+      "interAtt": 1.0,
+      "inZ": 6500,
+      "fuzzOnStage2": 1,
+      "outTrim": 0.14456
+    }
+  },
+  "controls": [
+    {
+      "label": "Fuzz",
+      "param": "drive",
+      "index": 0,
+      "default": 0.7
+    },
+    {
+      "label": "Volume",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.5,
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/round_face_fuzz_ge.svg",
+  "palette": {
+    "body": "#8d99ae",
+    "accent": "#2b2d42"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted",
+    "fitted": [
+      "stage gains and fuzz-control mapping",
+      "feedback network",
+      "input impedance"
+    ]
+  },
+  "input_impedance_ohms": 6500,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

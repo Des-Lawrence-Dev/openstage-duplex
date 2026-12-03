@@ -1,0 +1,63 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "micro_lift_clean_boost",
+  "name": "Micro Lift",
+  "category": "boost",
+  "description": "Tiny transparent clean boost. Adds level, nothing else.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kBoost",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kBoost",
+      "toneType": "kToneNone",
+      "gainMinDb": 0.9,
+      "gainMaxDb": 26.7,
+      "satK": 0.04,
+      "satBias": 0.0,
+      "lpHz": 22000,
+      "inHpHz": 10,
+      "outHpHz": 10,
+      "inZ": 6900000.0,
+      "outTrim": 0.20441
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.5,
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/micro_lift_clean_boost.svg",
+  "palette": {
+    "body": "#9b2226",
+    "accent": "#f1faee"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted",
+    "fitted": [
+      "gain range 1.11x to 21.7x (1 + 56k/(2.7k + pot))",
+      "input impedance 22M || 10M"
+    ]
+  },
+  "input_impedance_ohms": 6900000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

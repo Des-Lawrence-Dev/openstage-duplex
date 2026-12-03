@@ -1,0 +1,84 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "saturator_driver",
+  "name": "Saturator Driver",
+  "category": "distortion",
+  "description": "Amp-style British distortion with an amp-like tone stack.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kShunt",
+      "rs": 2200,
+      "rg1": 1800,
+      "cg1": 5.6e-08,
+      "rfMin": 500,
+      "rfMax": 300000.0,
+      "cf": 4.7e-11,
+      "taper": 2.3,
+      "gbwHz": 2000000.0,
+      "toneType": "kToneAmp",
+      "eqBassHz": 130,
+      "eqTrebleHz": 3600,
+      "eqMidLoHz": 900,
+      "eqRangeDb": 10,
+      "nPos": 1,
+      "nNeg": 2,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.20284
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "aux1",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Mid",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux3": 0.5
+  },
+  "art": "art/saturator_driver.svg",
+  "palette": {
+    "body": "#7f5539",
+    "accent": "#f1dfc7"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

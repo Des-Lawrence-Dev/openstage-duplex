@@ -1,0 +1,61 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "line_pusher_booster",
+  "name": "Line Pusher",
+  "category": "boost",
+  "description": "Open, slightly forward linear booster for pushing an amp harder.",
+  "era_style": "late 1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kBoost",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kBoost",
+      "toneType": "kToneTilt",
+      "toneHiHz": 1800,
+      "tiltDb": 3,
+      "gainMinDb": 0,
+      "gainMaxDb": 24,
+      "satK": 0.3,
+      "satBias": 0.12,
+      "lpHz": 15000,
+      "inHpHz": 25,
+      "outHpHz": 20,
+      "outTrim": 0.27661
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.62,
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/line_pusher_booster.svg",
+  "palette": {
+    "body": "#6c757d",
+    "accent": "#f8f9fa"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

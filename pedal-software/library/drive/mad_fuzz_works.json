@@ -1,0 +1,80 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "mad_fuzz_works",
+  "name": "Mad Fuzz Works",
+  "category": "fuzz",
+  "description": "Unhinged gated fuzz with oscillating, sputtering settings and stability control.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kFuzzPair",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kFuzzPair",
+      "stages": 2,
+      "g1Min": 8,
+      "g1Max": 70,
+      "g2": 9,
+      "g2Max": 0,
+      "bias1": 0.32,
+      "bias2": 0.3,
+      "fbMax": 0.9,
+      "fbHz": 2000,
+      "hp1Hz": 45,
+      "hp2Hz": 18,
+      "lpHz": 9000,
+      "toneType": "kToneNone",
+      "interAtt": 1.0,
+      "inZ": 6500,
+      "fuzzOnStage2": 0,
+      "gate": 0.5,
+      "gateCtl": 1,
+      "stabCtl": 1,
+      "outTrim": 0.14427
+    }
+  },
+  "controls": [
+    {
+      "label": "Drive",
+      "param": "drive",
+      "index": 0,
+      "default": 0.55
+    },
+    {
+      "label": "Gate",
+      "param": "aux1",
+      "index": 3,
+      "default": 0.4
+    },
+    {
+      "label": "Stab",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.5
+    },
+    {
+      "label": "Volume",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.5,
+    "aux2": 0.5
+  },
+  "art": "art/mad_fuzz_works.svg",
+  "palette": {
+    "body": "#9d4edd",
+    "accent": "#ffd60a"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 6500,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

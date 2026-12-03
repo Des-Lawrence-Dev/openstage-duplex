@@ -1,0 +1,75 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "turbo_fuzz_metal",
+  "name": "Turbo Fuzz Metal",
+  "category": "fuzz",
+  "description": "Hard, buzzy high-gain fuzz bordering on distortion for modern leads.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kFuzzPair",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kFuzzPair",
+      "stages": 3,
+      "g1Min": 8,
+      "g1Max": 80,
+      "g2": 9,
+      "g2Max": 0,
+      "bias1": 0.05,
+      "bias2": 0.05,
+      "fbMax": 0.0,
+      "fbHz": 2500,
+      "hp1Hz": 80,
+      "hp2Hz": 18,
+      "lpHz": 7000,
+      "toneType": "kToneLP",
+      "interAtt": 1.0,
+      "inZ": 6500,
+      "fuzzOnStage2": 0,
+      "g3": 6,
+      "toneLoHz": 1000,
+      "toneHiHz": 9000,
+      "outTrim": 0.14898
+    }
+  },
+  "controls": [
+    {
+      "label": "Fuzz",
+      "param": "drive",
+      "index": 0,
+      "default": 0.65
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.55
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/turbo_fuzz_metal.svg",
+  "palette": {
+    "body": "#3a0ca3",
+    "accent": "#f1faee"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 6500,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

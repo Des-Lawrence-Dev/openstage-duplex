@@ -1,0 +1,76 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "wooly_sustain_tri",
+  "name": "Wooly Sustain (Tri)",
+  "category": "fuzz",
+  "description": "Triangle-era sustainer: smooth, singing and open, big sweet mids.",
+  "era_style": "1969 style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kFuzzCascade",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kFuzzCascade",
+      "rs": 100000.0,
+      "cascadeCoupleHz": 75,
+      "cascadeLpHz": 10000,
+      "cascadeSecondGain": 5.0,
+      "cascadeRecover": 3.5,
+      "cascadeToneLoHz": 408,
+      "cascadeToneHiHz": 1808,
+      "cascadeScoopDb": -3,
+      "cascadeInDb": 16.7,
+      "cascadeG1Min": 2,
+      "cascadeG1Max": 14,
+      "cascadeG2": 18,
+      "inZ": 39000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 1.33483
+    }
+  },
+  "controls": [
+    {
+      "label": "Sustain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.65
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.45
+    },
+    {
+      "label": "Volume",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/wooly_sustain_tri.svg",
+  "palette": {
+    "body": "#4d908e",
+    "accent": "#f1faee"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted",
+    "fitted": [
+      "input boost gain",
+      "clip-stage gains",
+      "tone-stack corners",
+      "input impedance"
+    ]
+  },
+  "input_impedance_ohms": 39000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

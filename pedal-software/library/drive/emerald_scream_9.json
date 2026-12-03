@@ -1,0 +1,74 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "emerald_scream_9",
+  "name": "Emerald Scream 9",
+  "category": "overdrive",
+  "description": "Slightly brighter, tighter take on the green screamer circuit.",
+  "era_style": "early 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kFeedback",
+      "rg1": 4700,
+      "cg1": 4.7e-08,
+      "rfMin": 51000.0,
+      "rfMax": 551000.0,
+      "cf": 4.7e-11,
+      "taper": 2.0,
+      "gbwHz": 3000000.0,
+      "rail": 4.3,
+      "nPos": 1,
+      "nNeg": 1,
+      "toneType": "kToneLP",
+      "toneLoHz": 723,
+      "toneHiHz": 7500,
+      "inHpHz": 20,
+      "inZ": 446000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.32095
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/emerald_scream_9.svg",
+  "palette": {
+    "body": "#4caf50",
+    "accent": "#f1faee"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 446000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

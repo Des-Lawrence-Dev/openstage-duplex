@@ -1,0 +1,70 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "smoothie_fuzz_octave",
+  "name": "Smoothie Fuzz-Octave",
+  "category": "fuzz",
+  "description": "Fuzz with a blended octave-up, smoother and more singing than a raw fuzz.",
+  "era_style": "late 1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kFuzzOctave",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kFuzzOctave",
+      "g1Min": 6,
+      "g1Max": 50,
+      "bias1": 0.1,
+      "hp1Hz": 60,
+      "lpHz": 8500,
+      "toneType": "kToneTilt",
+      "toneHiHz": 1800,
+      "tiltDb": 6,
+      "octMax": 0.7,
+      "outTrim": 0.19544
+    }
+  },
+  "controls": [
+    {
+      "label": "Sustain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.6
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Blend",
+      "param": "aux1",
+      "index": 3,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/smoothie_fuzz_octave.svg",
+  "palette": {
+    "body": "#264653",
+    "accent": "#e9c46a"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

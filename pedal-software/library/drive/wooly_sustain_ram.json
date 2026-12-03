@@ -1,0 +1,67 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "wooly_sustain_ram",
+  "name": "Wooly Sustain (Ram)",
+  "category": "fuzz",
+  "description": "Ram's-head era sustainer: scooped and gnarly with a thick fuzzy bottom.",
+  "era_style": "mid 1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kFuzzCascade",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kFuzzCascade",
+      "rs": 100000.0,
+      "cascadeCoupleHz": 60,
+      "cascadeLpHz": 8000,
+      "cascadeSecondGain": 6.0,
+      "cascadeRecover": 3.0,
+      "cascadeToneLoHz": 1000,
+      "cascadeToneHiHz": 1600,
+      "cascadeScoopDb": -5,
+      "inZ": 39000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 1.01036
+    }
+  },
+  "controls": [
+    {
+      "label": "Sustain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.65
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.45
+    },
+    {
+      "label": "Volume",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/wooly_sustain_ram.svg",
+  "palette": {
+    "body": "#bc6c25",
+    "accent": "#fefae0"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 39000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

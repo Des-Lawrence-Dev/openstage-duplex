@@ -1,0 +1,69 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "first_drive_overdrive",
+  "name": "First Drive",
+  "category": "overdrive",
+  "description": "Early asymmetric overdrive: gritty, honest, no tone control.",
+  "era_style": "late 1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kFeedback",
+      "rg1": 4700,
+      "cg1": 1e-07,
+      "rfMin": 51000.0,
+      "rfMax": 330000.0,
+      "cf": 5.1e-11,
+      "taper": 2.0,
+      "gbwHz": 3000000.0,
+      "rail": 4.5,
+      "nPos": 1,
+      "nNeg": 2,
+      "toneType": "kToneLP",
+      "toneLoHz": 5500,
+      "toneHiHz": 5500,
+      "inHpHz": 20,
+      "inZ": 446000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.21087
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.5,
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/first_drive_overdrive.svg",
+  "palette": {
+    "body": "#e76f51",
+    "accent": "#fff1e6"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 446000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

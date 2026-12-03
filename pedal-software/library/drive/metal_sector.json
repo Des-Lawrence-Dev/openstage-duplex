@@ -1,0 +1,92 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "metal_sector",
+  "name": "Metal Sector",
+  "category": "distortion",
+  "description": "Hard-clipped modern metal box with a sweepable mid.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kMetal",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kMetal",
+      "clipLoc": "kShunt",
+      "rs": 1000,
+      "rg1": 470,
+      "cg1": 4.7e-06,
+      "rg2": 33,
+      "cg2": 1e-06,
+      "rfMin": 470,
+      "rfMax": 150000.0,
+      "stage2RfMax": 100000.0,
+      "cf": 4.7e-11,
+      "taper": 2.8,
+      "gbwHz": 2000000.0,
+      "toneType": "kToneThreeBand",
+      "eqBassHz": 100,
+      "eqTrebleHz": 6400,
+      "eqMidLoHz": 200,
+      "eqMidHiHz": 5000,
+      "eqRangeDb": 15,
+      "nPos": 1,
+      "nNeg": 1,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.24483
+    }
+  },
+  "controls": [
+    {
+      "label": "Dist",
+      "param": "drive",
+      "index": 0,
+      "default": 0.55
+    },
+    {
+      "label": "Treble",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "aux1",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Mid Gain",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.4
+    },
+    {
+      "label": "Mid Freq",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {},
+  "art": "art/metal_sector.svg",
+  "palette": {
+    "body": "#222222",
+    "accent": "#ff6d00"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

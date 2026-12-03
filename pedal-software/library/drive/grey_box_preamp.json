@@ -1,0 +1,65 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "grey_box_preamp",
+  "name": "Grey Box Preamp",
+  "category": "distortion",
+  "description": "Fat, punchy overdrive-preamp with asymmetric clipping.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kShunt",
+      "rs": 4700,
+      "rg1": 2200,
+      "cg1": 4.7e-08,
+      "rfMin": 500,
+      "rfMax": 470000.0,
+      "cf": 4.7e-11,
+      "taper": 2.2,
+      "gbwHz": 1200000.0,
+      "toneType": "kToneNone",
+      "nPos": 1,
+      "nNeg": 2,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.1999
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.5,
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/grey_box_preamp.svg",
+  "palette": {
+    "body": "#6b705c",
+    "accent": "#ffe8d6"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "sunny_super_drive",
+  "name": "Sunny Super Drive",
+  "category": "overdrive",
+  "description": "Asymmetric, open-sounding yellow overdrive with a flat mid response.",
+  "era_style": "early 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kFeedback",
+      "rg1": 4700,
+      "cg1": 6.8e-08,
+      "rfMin": 51000.0,
+      "rfMax": 480000.0,
+      "cf": 5.1e-11,
+      "taper": 2.0,
+      "gbwHz": 3000000.0,
+      "rail": 4.5,
+      "nPos": 1,
+      "nNeg": 2,
+      "toneType": "kToneLP",
+      "toneLoHz": 1400,
+      "toneHiHz": 7000,
+      "inHpHz": 20,
+      "inZ": 446000.0,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.22185
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.4
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/sunny_super_drive.svg",
+  "palette": {
+    "body": "#f6c90e",
+    "accent": "#2b2d42"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 446000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

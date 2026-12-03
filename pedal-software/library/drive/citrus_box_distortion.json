@@ -1,0 +1,84 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "citrus_box_distortion",
+  "name": "Citrus Box",
+  "category": "distortion",
+  "description": "Bright, mid-focused orange-box distortion with a tilt tone control.",
+  "era_style": "late 1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kShunt",
+      "rs": 2200,
+      "rg1": 4700,
+      "cg1": 4.7e-07,
+      "rfMin": 100,
+      "rfMax": 100000.0,
+      "cf": 1e-10,
+      "taper": 2.5,
+      "gbwHz": 1500000.0,
+      "preGainDb": 35,
+      "preRail": 3.0,
+      "preHpHz": 33,
+      "inZ": 470000.0,
+      "inHpHz": 7,
+      "toneType": "kToneTilt",
+      "toneHiHz": 1063,
+      "tiltDb": 13,
+      "nPos": 1,
+      "nNeg": 1,
+      "isat": 2.52e-09,
+      "ideality": 1.752,
+      "outTrim": 0.2347
+    }
+  },
+  "controls": [
+    {
+      "label": "Dist",
+      "param": "drive",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/citrus_box_distortion.svg",
+  "palette": {
+    "body": "#fb8500",
+    "accent": "#1d3557"
+  },
+  "circuit_basis": {
+    "level": "schematic-fitted",
+    "fitted": [
+      "transistor boost stage",
+      "op-amp gain network",
+      "feedback RC",
+      "clip diodes + series R",
+      "tone corners (approx. as tilt)",
+      "input impedance"
+    ]
+  },
+  "input_impedance_ohms": 470000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

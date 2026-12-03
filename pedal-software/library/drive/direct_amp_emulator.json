@@ -1,0 +1,85 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "direct_amp_emulator",
+  "name": "Direct Amp Emulator",
+  "category": "distortion",
+  "description": "Analogue amp-and-cab emulator pedal: smooth saturation, direct recording friendly.",
+  "era_style": "late 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kOpAmp",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kOpAmp",
+      "clipLoc": "kShunt",
+      "rs": 4700,
+      "rg1": 2200,
+      "cg1": 4.7e-08,
+      "rfMin": 500,
+      "rfMax": 220000.0,
+      "cf": 4.7e-11,
+      "taper": 2.0,
+      "gbwHz": 3000000.0,
+      "toneType": "kToneAmp",
+      "eqBassHz": 140,
+      "eqTrebleHz": 3200,
+      "eqMidLoHz": 650,
+      "eqRangeDb": 10,
+      "nPos": 1,
+      "nNeg": 1,
+      "rail": 3.0,
+      "isat": 1e-07,
+      "ideality": 3.0,
+      "outTrim": 0.30703
+    }
+  },
+  "controls": [
+    {
+      "label": "Drive",
+      "param": "drive",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Treble",
+      "param": "tone",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    },
+    {
+      "label": "Bass",
+      "param": "aux1",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Middle",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "aux3": 0.5
+  },
+  "art": "art/direct_amp_emulator.svg",
+  "palette": {
+    "body": "#0d1b2a",
+    "accent": "#e0e1dd"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}

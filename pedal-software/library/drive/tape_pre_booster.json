@@ -1,0 +1,61 @@
+{
+  "schema": "pedal-library/drive/1",
+  "id": "tape_pre_booster",
+  "name": "Tape Pre Booster",
+  "category": "boost",
+  "description": "Warm preamp-style boost with a gentle tape-machine lift.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "drive",
+    "arch": "kBoost",
+    "oversampling": 4,
+    "latency_samples": 34.5,
+    "config": {
+      "arch": "kBoost",
+      "toneType": "kToneTilt",
+      "toneHiHz": 1500,
+      "tiltDb": 5,
+      "gainMinDb": 0,
+      "gainMaxDb": 20,
+      "satK": 0.25,
+      "satBias": 0.2,
+      "lpHz": 14000,
+      "inHpHz": 20,
+      "outHpHz": 20,
+      "outTrim": 0.35538
+    }
+  },
+  "controls": [
+    {
+      "label": "Gain",
+      "param": "drive",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Level",
+      "param": "level",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.6,
+    "aux1": 0.5,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/tape_pre_booster.svg",
+  "palette": {
+    "body": "#3d405b",
+    "accent": "#f2cc8f"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "input_impedance_ohms": 1000000.0,
+  "model_status": "behavioural model of circuit topology; not a capture or sample of any product"
+}
