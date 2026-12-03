@@ -1,0 +1,40 @@
+{
+  "profiles": [
+    {
+      "name": "dev-sim",
+      "description": "Development default for the simulator (not a real cartridge)",
+      "peak_gmacs": 4.0,
+      "usable_fraction": 0.5,
+      "ram_mb": 2048,
+      "reserved_mb": 512,
+      "illustrative": true
+    },
+    {
+      "name": "base",
+      "description": "ILLUSTRATIVE placeholder for the Base cartridge grade; replace with calibrated figures",
+      "peak_gmacs": 8.0,
+      "usable_fraction": 0.5,
+      "ram_mb": 4096,
+      "reserved_mb": 1024,
+      "illustrative": true
+    },
+    {
+      "name": "performance",
+      "description": "ILLUSTRATIVE placeholder for the Performance cartridge grade; replace with calibrated figures",
+      "peak_gmacs": 20.0,
+      "usable_fraction": 0.5,
+      "ram_mb": 8192,
+      "reserved_mb": 1536,
+      "illustrative": true
+    },
+    {
+      "name": "pro",
+      "description": "ILLUSTRATIVE placeholder for the Pro cartridge grade; replace with calibrated figures",
+      "peak_gmacs": 40.0,
+      "usable_fraction": 0.5,
+      "ram_mb": 16384,
+      "reserved_mb": 2048,
+      "illustrative": true
+    }
+  ]
+}
