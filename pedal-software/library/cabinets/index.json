@@ -1,0 +1,189 @@
+{
+  "family": "cabinets",
+  "count": 26,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "brit_stack_4x12",
+      "name": "Brit Stack 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/brit_stack_4x12.json",
+      "art": "art/brit_stack_4x12.svg"
+    },
+    {
+      "id": "brit_compact_2x12",
+      "name": "Brit Compact 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/brit_compact_2x12.json",
+      "art": "art/brit_compact_2x12.svg"
+    },
+    {
+      "id": "brit_small_1x12",
+      "name": "Brit Small 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/brit_small_1x12.json",
+      "art": "art/brit_small_1x12.svg"
+    },
+    {
+      "id": "rect_stack_4x12",
+      "name": "Rect Stack 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/rect_stack_4x12.json",
+      "art": "art/rect_stack_4x12.svg"
+    },
+    {
+      "id": "rect_compact_2x12",
+      "name": "Rect Compact 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/rect_compact_2x12.json",
+      "art": "art/rect_compact_2x12.svg"
+    },
+    {
+      "id": "tang_slant_4x12",
+      "name": "Tang Slant 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/tang_slant_4x12.json",
+      "art": "art/tang_slant_4x12.svg"
+    },
+    {
+      "id": "tang_open_2x12",
+      "name": "Tang Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/tang_open_2x12.json",
+      "art": "art/tang_open_2x12.svg"
+    },
+    {
+      "id": "chime_open_2x12",
+      "name": "Chime Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/chime_open_2x12.json",
+      "art": "art/chime_open_2x12.svg"
+    },
+    {
+      "id": "blackface_open_2x12",
+      "name": "Blackface Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_open_2x12.json",
+      "art": "art/blackface_open_2x12.svg"
+    },
+    {
+      "id": "tweed_4x10",
+      "name": "Tweed 4x10",
+      "category": "cabinet",
+      "manifest": "cabinets/tweed_4x10.json",
+      "art": "art/tweed_4x10.svg"
+    },
+    {
+      "id": "blackface_open_1x12",
+      "name": "Blackface Open 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_open_1x12.json",
+      "art": "art/blackface_open_1x12.svg"
+    },
+    {
+      "id": "highwatt_2x12",
+      "name": "Highwatt 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/highwatt_2x12.json",
+      "art": "art/highwatt_2x12.svg"
+    },
+    {
+      "id": "valve_titan_8x10",
+      "name": "Valve Titan 8x10",
+      "category": "cabinet",
+      "manifest": "cabinets/valve_titan_8x10.json",
+      "art": "art/valve_titan_8x10.svg"
+    },
+    {
+      "id": "solo_stack_4x12",
+      "name": "Solo Stack 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/solo_stack_4x12.json",
+      "art": "art/solo_stack_4x12.svg"
+    },
+    {
+      "id": "rapture_stack_4x12",
+      "name": "Rapture Stack 4x12",
+      "category": "cabinet",
+      "manifest": "cabinets/rapture_stack_4x12.json",
+      "art": "art/rapture_stack_4x12.svg"
+    },
+    {
+      "id": "blackface_1x10",
+      "name": "Blackface Open 1x10",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_1x10.json",
+      "art": "art/blackface_1x10.svg"
+    },
+    {
+      "id": "tweed_1x8",
+      "name": "Tweed 1x8",
+      "category": "cabinet",
+      "manifest": "cabinets/tweed_1x8.json",
+      "art": "art/tweed_1x8.svg"
+    },
+    {
+      "id": "tweed_1x12",
+      "name": "Tweed 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/tweed_1x12.json",
+      "art": "art/tweed_1x12.svg"
+    },
+    {
+      "id": "blackface_4x10",
+      "name": "Blackface Open 4x10",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_4x10.json",
+      "art": "art/blackface_4x10.svg"
+    },
+    {
+      "id": "blackface_2x10",
+      "name": "Blackface Open 2x10",
+      "category": "cabinet",
+      "manifest": "cabinets/blackface_2x10.json",
+      "art": "art/blackface_2x10.svg"
+    },
+    {
+      "id": "modern_1x12",
+      "name": "Modern Open 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/modern_1x12.json",
+      "art": "art/modern_1x12.svg"
+    },
+    {
+      "id": "chime_1x12",
+      "name": "Chime Open 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/chime_1x12.json",
+      "art": "art/chime_1x12.svg"
+    },
+    {
+      "id": "mesa_1x12",
+      "name": "Lead 1x12 Closed",
+      "category": "cabinet",
+      "manifest": "cabinets/mesa_1x12.json",
+      "art": "art/mesa_1x12.svg"
+    },
+    {
+      "id": "boutique_2x12",
+      "name": "Boutique Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/boutique_2x12.json",
+      "art": "art/boutique_2x12.svg"
+    },
+    {
+      "id": "boutique_1x12",
+      "name": "Boutique Open 1x12",
+      "category": "cabinet",
+      "manifest": "cabinets/boutique_1x12.json",
+      "art": "art/boutique_1x12.svg"
+    },
+    {
+      "id": "ss_2x12",
+      "name": "Clean Open 2x12",
+      "category": "cabinet",
+      "manifest": "cabinets/ss_2x12.json",
+      "art": "art/ss_2x12.svg"
+    }
+  ]
+}
