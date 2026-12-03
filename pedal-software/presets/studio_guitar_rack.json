@@ -1,0 +1,133 @@
+{
+ "version": 1,
+ "name": "Studio Guitar Rack",
+ "nodes": [
+  {
+   "id": "in",
+   "type": "input",
+   "config": {
+    "bus": "in1"
+   }
+  },
+  {
+   "id": "1_preamp",
+   "type": "lib",
+   "config": {
+    "model": "tube_preamp_mp1"
+   }
+  },
+  {
+   "id": "2_compressor",
+   "type": "lib",
+   "config": {
+    "model": "opto_leveler_2b"
+   }
+  },
+  {
+   "id": "3_eq",
+   "type": "lib",
+   "config": {
+    "model": "prop_q_eq_550"
+   }
+  },
+  {
+   "id": "4_delay",
+   "type": "lib",
+   "config": {
+    "model": "studio_delay_85"
+   }
+  },
+  {
+   "id": "5_reverb",
+   "type": "lib",
+   "config": {
+    "model": "digital_plate_250"
+   }
+  },
+  {
+   "id": "6_cabinet",
+   "type": "lib",
+   "config": {
+    "model": "tang_open_2x12"
+   }
+  },
+  {
+   "id": "7_microphone",
+   "type": "lib",
+   "config": {
+    "model": "ribbon_r12"
+   }
+  },
+  {
+   "id": "out",
+   "type": "output",
+   "config": {
+    "bus": "main_l"
+   }
+  }
+ ],
+ "chains": [
+  [
+   "in",
+   "1_preamp",
+   "2_compressor",
+   "3_eq",
+   "4_delay",
+   "5_reverb",
+   "6_cabinet",
+   "7_microphone",
+   "out"
+  ]
+ ],
+ "controls": [
+  {
+   "source": "fs1",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "1_preamp",
+   "label": "PREAMP"
+  },
+  {
+   "source": "fs2",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "2_compressor",
+   "label": "COMPRESS"
+  },
+  {
+   "source": "fs3",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "3_eq",
+   "label": "EQ"
+  },
+  {
+   "source": "fs4",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "4_delay",
+   "label": "DELAY"
+  },
+  {
+   "source": "fs5",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "5_reverb",
+   "label": "REVERB"
+  },
+  {
+   "source": "fs6",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "6_cabinet",
+   "label": "CABINET"
+  },
+  {
+   "source": "fs7",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "7_microphone",
+   "label": "MICROPHO"
+  }
+ ]
+}

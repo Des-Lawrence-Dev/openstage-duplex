@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "name": "Clean Combo Rig",
+ "nodes": [
+  {
+   "id": "in",
+   "type": "input",
+   "config": {
+    "bus": "in1"
+   }
+  },
+  {
+   "id": "1_compressor",
+   "type": "lib",
+   "config": {
+    "model": "orange_squeeze_comp"
+   }
+  },
+  {
+   "id": "2_amp",
+   "type": "lib",
+   "config": {
+    "model": "twin_verb_85_combo"
+   }
+  },
+  {
+   "id": "3_tremolo",
+   "type": "lib",
+   "config": {
+    "model": "bias_tremolo_60s"
+   }
+  },
+  {
+   "id": "4_reverb",
+   "type": "lib",
+   "config": {
+    "model": "blackface_amp_spring"
+   }
+  },
+  {
+   "id": "5_cabinet",
+   "type": "lib",
+   "config": {
+    "model": "blackface_open_2x12"
+   }
+  },
+  {
+   "id": "out",
+   "type": "output",
+   "config": {
+    "bus": "main_l"
+   }
+  }
+ ],
+ "chains": [
+  [
+   "in",
+   "1_compressor",
+   "2_amp",
+   "3_tremolo",
+   "4_reverb",
+   "5_cabinet",
+   "out"
+  ]
+ ],
+ "controls": [
+  {
+   "source": "fs1",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "1_compressor",
+   "label": "COMPRESS"
+  },
+  {
+   "source": "fs2",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "2_amp",
+   "label": "AMP"
+  },
+  {
+   "source": "fs3",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "3_tremolo",
+   "label": "TREMOLO"
+  },
+  {
+   "source": "fs4",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "4_reverb",
+   "label": "REVERB"
+  },
+  {
+   "source": "fs5",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "5_cabinet",
+   "label": "CABINET"
+  }
+ ]
+}

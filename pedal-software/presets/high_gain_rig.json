@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "name": "High-Gain Rig",
+ "nodes": [
+  {
+   "id": "in",
+   "type": "input",
+   "config": {
+    "bus": "in1"
+   }
+  },
+  {
+   "id": "1_gate",
+   "type": "lib",
+   "config": {
+    "model": "hush_gate_ns"
+   }
+  },
+  {
+   "id": "2_boost",
+   "type": "lib",
+   "config": {
+    "model": "emerald_scream_808"
+   }
+  },
+  {
+   "id": "3_amp",
+   "type": "lib",
+   "config": {
+    "model": "brit_stack_45_head"
+   }
+  },
+  {
+   "id": "4_cabinet",
+   "type": "lib",
+   "config": {
+    "model": "rect_stack_4x12"
+   }
+  },
+  {
+   "id": "out",
+   "type": "output",
+   "config": {
+    "bus": "main_l"
+   }
+  }
+ ],
+ "chains": [
+  [
+   "in",
+   "1_gate",
+   "2_boost",
+   "3_amp",
+   "4_cabinet",
+   "out"
+  ]
+ ],
+ "controls": [
+  {
+   "source": "fs1",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "1_gate",
+   "label": "GATE"
+  },
+  {
+   "source": "fs2",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "2_boost",
+   "label": "BOOST"
+  },
+  {
+   "source": "fs3",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "3_amp",
+   "label": "AMP"
+  },
+  {
+   "source": "fs4",
+   "on": "press",
+   "action": "toggle_bypass",
+   "target": "4_cabinet",
+   "label": "CABINET"
+  }
+ ]
+}

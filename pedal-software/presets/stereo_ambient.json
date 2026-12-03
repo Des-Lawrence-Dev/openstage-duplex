@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "name": "Stereo Ambient (demo)",
+  "default_scene": 0,
+
+  "nodes": [
+    { "id": "in",     "type": "input",  "stereo": true, "config": { "bus": "in1", "bus_r": "in2" } },
+    { "id": "amp",    "type": "neural", "stereo": true, "config": { "model": "builtin:demo_clean" }, "params": { "in_db": 0, "out_db": -6 } },
+    { "id": "delay",  "type": "pingpong", "stereo": true, "params": { "time_ms": 420, "feedback": 0.45, "mix": 0.35, "tone": 0.5 } },
+    { "id": "reverb", "type": "reverb", "stereo": true, "params": { "decay": 0.8, "damp": 0.45, "mix": 0.4 } },
+    { "id": "out",    "type": "output", "stereo": true, "config": { "bus": "main_l", "bus_r": "main_r" } },
+    { "id": "ph",     "type": "output", "stereo": true, "config": { "bus": "phones_l", "bus_r": "phones_r" } }
+  ],
+
+  "chains": [
+    ["in", "amp", "delay", "reverb", "out"],
+    ["reverb", "ph"]
+  ],
+
+  "scenes": [
+    { "name": "Dry",   "params": { "reverb.mix": 0.15, "delay.mix": 0.1 } },
+    { "name": "Space", "params": { "reverb.mix": 0.5,  "delay.mix": 0.4 } }
+  ],
+
+  "controls": [
+    { "source": "fs1", "action": "scene", "target": "Dry",   "label": "DRY",   "color": "teal" },
+    { "source": "fs2", "action": "scene", "target": "Space", "label": "SPACE", "color": "purple" },
+    { "source": "knob1", "action": "param_nudge", "target": "reverb.mix", "step": 0.03 },
+    { "source": "knob2", "action": "param_nudge", "target": "delay.mix",  "step": 0.03 }
+  ]
+}

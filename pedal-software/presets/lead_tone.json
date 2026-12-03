@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "name": "Lead Tone (demo)",
+  "default_scene": 0,
+
+  "nodes": [
+    { "id": "in1", "type": "input", "config": { "bus": "in1" } },
+    { "id": "in2", "type": "input", "config": { "bus": "in2" } },
+
+    { "id": "gate",  "type": "gate",  "params": { "threshold_db": -62, "release_ms": 90 } },
+    { "id": "drive", "type": "drive", "params": { "drive": 0.35, "tone": 0.55, "level_db": 0 }, "bypass": true },
+    { "id": "amp",   "type": "neural", "config": { "model": "builtin:demo_crunch" }, "params": { "in_db": 0, "out_db": -6 } },
+    { "id": "cab",   "type": "cab",   "config": { "ir": "builtin:cab_4x12" } },
+    { "id": "eq",    "type": "eq",    "params": { "low_db": 1.5, "mid_db": -1, "mid_hz": 750, "high_db": 1, "high_hz": 4500 } },
+    { "id": "delay", "type": "delay", "params": { "time_ms": 380, "feedback": 0.35, "mix": 0.28, "tone": 0.55 }, "bypass": true },
+    { "id": "reverb", "type": "reverb", "params": { "decay": 0.5, "damp": 0.5, "mix": 0.2 } },
+
+    { "id": "di_tap", "type": "host_send", "config": { "tap": 0 } },
+
+    { "id": "trim_b", "type": "gain", "params": { "gain_db": 0 } },
+    { "id": "hostfx", "type": "host_insert", "config": { "tap": 1 }, "bypass": true },
+
+    { "id": "backing", "type": "host_return", "config": { "tap": 2 } },
+    { "id": "backing_gain", "type": "gain", "params": { "gain_db": -8 } },
+
+    { "id": "outmix", "type": "mixer", "params": { "g0": 0, "g1": 0, "g2": 0 } },
+
+    { "id": "out_l", "type": "output", "config": { "bus": "main_l" } },
+    { "id": "out_r", "type": "output", "config": { "bus": "main_r" } },
+    { "id": "ph_l",  "type": "output", "config": { "bus": "phones_l" } },
+    { "id": "ph_r",  "type": "output", "config": { "bus": "phones_r" } },
+    { "id": "usb_1", "type": "output", "config": { "bus": "usb_out_1" } }
+  ],
+
+  "chains": [
+    ["in1", "gate", "drive", "amp", "cab", "eq", "delay", "reverb", "outmix"],
+    ["in1", "di_tap"],
+    ["in2", "trim_b", "hostfx", "outmix"],
+    ["backing", "backing_gain", "outmix"],
+    ["outmix", "out_l"],
+    ["outmix", "out_r"],
+    ["outmix", "ph_l"],
+    ["outmix", "ph_r"],
+    ["outmix", "usb_1"]
+  ],
+
+  "scenes": [
+    { "name": "Clean",
+      "params": { "amp.in_db": -8, "reverb.mix": 0.3, "eq.high_db": 1.5 },
+      "bypass": { "drive": true, "delay": true } },
+    { "name": "Crunch",
+      "params": { "amp.in_db": 0, "reverb.mix": 0.2, "drive.drive": 0.3 },
+      "bypass": { "drive": false, "delay": true } },
+    { "name": "Lead",
+      "params": { "amp.in_db": 4, "reverb.mix": 0.25, "drive.drive": 0.6, "delay.mix": 0.3 },
+      "bypass": { "drive": false, "delay": false } }
+  ],
+
+  "controls": [
+    { "source": "fs1", "action": "toggle_bypass", "target": "drive",  "label": "DRIVE",  "color": "amber" },
+    { "source": "fs2", "action": "toggle_bypass", "target": "delay",  "label": "DELAY",  "color": "teal" },
+    { "source": "fs3", "action": "scene", "target": "Clean",  "label": "CLEAN",  "color": "teal" },
+    { "source": "fs4", "action": "scene", "target": "Crunch", "label": "CRUNCH", "color": "amber" },
+    { "source": "fs5", "action": "scene", "target": "Lead",   "label": "LEAD",   "color": "purple" },
+    { "source": "fs6", "action": "toggle_bypass", "target": "hostfx", "label": "HOST FX", "color": "amber" },
+    { "source": "fs7", "on": "tap",  "action": "host", "message": { "t": "transport", "op": "toggle_play" }, "label": "PLAY", "color": "amber" },
+    { "source": "fs7", "on": "hold", "action": "host", "message": { "t": "transport", "op": "stop" } },
+    { "source": "fs8", "action": "prev_scene", "label": "PREV", "color": "teal" },
+    { "source": "fs9", "action": "next_scene", "label": "NEXT", "color": "teal" },
+    { "source": "fs10", "action": "tap_tempo", "target": "delay", "label": "TAP", "color": "teal" },
+
+    { "source": "knob1", "action": "param_nudge", "target": "amp.in_db",    "step": 0.02 },
+    { "source": "knob2", "action": "param_nudge", "target": "eq.mid_db",    "step": 0.03 },
+    { "source": "knob3", "action": "param_nudge", "target": "delay.mix",    "step": 0.03 },
+    { "source": "knob4", "action": "param_nudge", "target": "reverb.mix",   "step": 0.03 },
+    { "source": "exp1",  "action": "param",       "target": "drive.drive" }
+  ]
+}

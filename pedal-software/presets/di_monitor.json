@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "DI Monitor",
+  "nodes": [
+    { "id": "in1", "type": "input",  "config": { "bus": "in1" } },
+    { "id": "level", "type": "gain", "params": { "gain_db": 0 } },
+    { "id": "out_l", "type": "output", "config": { "bus": "main_l" } },
+    { "id": "out_r", "type": "output", "config": { "bus": "main_r" } }
+  ],
+  "chains": [
+    ["in1", "level", "out_l"],
+    ["level", "out_r"]
+  ],
+  "controls": [
+    { "source": "fs1", "action": "toggle_bypass", "target": "level", "label": "MUTE?", "color": "teal" }
+  ]
+}
