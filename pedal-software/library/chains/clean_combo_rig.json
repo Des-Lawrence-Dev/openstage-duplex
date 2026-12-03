@@ -1,0 +1,37 @@
+{
+  "schema": "pedal-library/chain/1",
+  "id": "clean_combo_rig",
+  "name": "Clean Combo Rig",
+  "category": "chain",
+  "description": "Blackface-style clean rig: compressor, combo amp with its tremolo and spring stand-ins, open 2x12.",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "blocks": [
+    {
+      "library_id": "orange_squeeze_comp",
+      "role": "compressor",
+      "params": {}
+    },
+    {
+      "library_id": "twin_verb_85_combo",
+      "role": "amp",
+      "params": {}
+    },
+    {
+      "library_id": "bias_tremolo_60s",
+      "role": "tremolo",
+      "params": {}
+    },
+    {
+      "library_id": "blackface_amp_spring",
+      "role": "reverb",
+      "params": {}
+    },
+    {
+      "library_id": "blackface_open_2x12",
+      "role": "cabinet",
+      "params": {}
+    }
+  ],
+  "note": "A chain is a preset signal path of existing library blocks (series order). Param indices are engine slots 0-11 normalised 0..1; omitted params use the block's defaults."
+}

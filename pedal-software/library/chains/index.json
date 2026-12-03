@@ -1,0 +1,26 @@
+{
+  "family": "chains",
+  "count": 4,
+  "items": [
+    {
+      "id": "multi_fx_rack_i",
+      "name": "Multi-FX Rack I",
+      "manifest": "chains/multi_fx_rack_i.json"
+    },
+    {
+      "id": "studio_guitar_rack",
+      "name": "Studio Guitar Rack",
+      "manifest": "chains/studio_guitar_rack.json"
+    },
+    {
+      "id": "clean_combo_rig",
+      "name": "Clean Combo Rig",
+      "manifest": "chains/clean_combo_rig.json"
+    },
+    {
+      "id": "high_gain_rig",
+      "name": "High-Gain Rig",
+      "manifest": "chains/high_gain_rig.json"
+    }
+  ]
+}

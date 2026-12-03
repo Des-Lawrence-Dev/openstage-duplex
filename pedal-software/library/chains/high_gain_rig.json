@@ -1,0 +1,32 @@
+{
+  "schema": "pedal-library/chain/1",
+  "id": "high_gain_rig",
+  "name": "High-Gain Rig",
+  "category": "chain",
+  "description": "Modern high-gain rig: gate, overdrive boost, stacked head, 4x12 and a close mic.",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "blocks": [
+    {
+      "library_id": "hush_gate_ns",
+      "role": "gate",
+      "params": {}
+    },
+    {
+      "library_id": "emerald_scream_808",
+      "role": "boost",
+      "params": {}
+    },
+    {
+      "library_id": "brit_stack_45_head",
+      "role": "amp",
+      "params": {}
+    },
+    {
+      "library_id": "rect_stack_4x12",
+      "role": "cabinet",
+      "params": {}
+    }
+  ],
+  "note": "A chain is a preset signal path of existing library blocks (series order). Param indices are engine slots 0-11 normalised 0..1; omitted params use the block's defaults."
+}

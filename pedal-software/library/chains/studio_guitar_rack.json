@@ -1,0 +1,47 @@
+{
+  "schema": "pedal-library/chain/1",
+  "id": "studio_guitar_rack",
+  "name": "Studio Guitar Rack",
+  "category": "chain",
+  "description": "Guitar rack rig: tube preamp, opto leveler, EQ, delay and plate into a bright 2x12 with a ribbon mic.",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "blocks": [
+    {
+      "library_id": "tube_preamp_mp1",
+      "role": "preamp",
+      "params": {}
+    },
+    {
+      "library_id": "opto_leveler_2b",
+      "role": "compressor",
+      "params": {}
+    },
+    {
+      "library_id": "prop_q_eq_550",
+      "role": "eq",
+      "params": {}
+    },
+    {
+      "library_id": "studio_delay_85",
+      "role": "delay",
+      "params": {}
+    },
+    {
+      "library_id": "digital_plate_250",
+      "role": "reverb",
+      "params": {}
+    },
+    {
+      "library_id": "tang_open_2x12",
+      "role": "cabinet",
+      "params": {}
+    },
+    {
+      "library_id": "ribbon_r12",
+      "role": "microphone",
+      "params": {}
+    }
+  ],
+  "note": "A chain is a preset signal path of existing library blocks (series order). Param indices are engine slots 0-11 normalised 0..1; omitted params use the block's defaults."
+}

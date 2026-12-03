@@ -1,0 +1,40 @@
+{
+  "schema": "pedal-library/chain/1",
+  "id": "multi_fx_rack_i",
+  "name": "Multi-FX Rack I",
+  "category": "chain",
+  "description": "Intellifex-style multi-effect rack: harmonizer, chorus, delay and reverb in series with a studio gate in front.",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "blocks": [
+    {
+      "library_id": "drawn_gate_ds2",
+      "role": "gate",
+      "params": {}
+    },
+    {
+      "library_id": "harmonizer_949_dual",
+      "role": "pitch",
+      "params": {
+        "p0": 0.5,
+        "p1": 0.35
+      }
+    },
+    {
+      "library_id": "stereo_chorus_82",
+      "role": "modulation",
+      "params": {}
+    },
+    {
+      "library_id": "studio_delay_85",
+      "role": "delay",
+      "params": {}
+    },
+    {
+      "library_id": "concert_hall_80",
+      "role": "reverb",
+      "params": {}
+    }
+  ],
+  "note": "A chain is a preset signal path of existing library blocks (series order). Param indices are engine slots 0-11 normalised 0..1; omitted params use the block's defaults."
+}
