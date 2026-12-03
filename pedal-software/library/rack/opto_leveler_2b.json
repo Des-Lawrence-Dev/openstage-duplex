@@ -1,0 +1,77 @@
+{
+  "schema": "pedal-library/rack/1",
+  "id": "opto_leveler_2b",
+  "name": "Opto Leveler 2B",
+  "category": "rack",
+  "description": "Tube-opto leveler: slow, programme-dependent release; peak reduction and gain.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "compressor",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kStudioComp",
+          "thrMinDb": -6,
+          "thrMaxDb": -36,
+          "ratioMin": 3,
+          "ratioMax": 3.01,
+          "atkMinMs": 10,
+          "atkMaxMs": 10.1,
+          "relMinMs": 60,
+          "relMaxMs": 2500,
+          "kneeDb": 18,
+          "makeMinDb": 0,
+          "makeMaxDb": 22,
+          "satK": 0.7,
+          "satAsym": 0.08,
+          "opto": 1,
+          "optoFastMs": 60,
+          "mixFixed": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Peak Reduction",
+      "param": "p0",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Gain",
+      "param": "p4",
+      "index": 4,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "p1": 0.5,
+    "p2": 0.5,
+    "p3": 1.0,
+    "p5": 1.0,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "rack_units": 2,
+  "art": "art/opto_leveler_2b.svg",
+  "palette": {
+    "body": "#c9ccd1",
+    "accent": "#1b1d21"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the technology class; not a capture or sample of any product"
+}

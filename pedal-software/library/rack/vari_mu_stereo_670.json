@@ -1,0 +1,81 @@
+{
+  "schema": "pedal-library/rack/1",
+  "id": "vari_mu_stereo_670",
+  "name": "Vari-Mu Bus 670",
+  "category": "rack",
+  "description": "Soft-knee vari-mu bus compressor with transformer-style saturation (mono path).",
+  "era_style": "1950s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "compressor",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kStudioComp",
+          "thrMinDb": -4,
+          "thrMaxDb": -34,
+          "ratioMin": 1.8,
+          "ratioMax": 4.5,
+          "atkMinMs": 0.2,
+          "atkMaxMs": 0.8,
+          "relMinMs": 300,
+          "relMaxMs": 25000,
+          "kneeDb": 20,
+          "makeMinDb": 0,
+          "makeMaxDb": 18,
+          "satK": 1.0,
+          "satAsym": 0.1,
+          "autoRel": 1,
+          "mixFixed": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Threshold",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Time Const",
+      "param": "p3",
+      "index": 3,
+      "default": 0.3
+    },
+    {
+      "label": "Output",
+      "param": "p4",
+      "index": 4,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "p1": 0.4,
+    "p2": 0.2,
+    "p5": 1.0,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "rack_units": 2,
+  "art": "art/vari_mu_stereo_670.svg",
+  "palette": {
+    "body": "#8c8f93",
+    "accent": "#101214"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the technology class; not a capture or sample of any product"
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "pedal-library/rack/1",
+  "id": "vca_comp_160",
+  "name": "VCA Comp 160",
+  "category": "rack",
+  "description": "Hard-knee VCA compressor with RMS detection; ratio from 1.5 to infinity-ish.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "compressor",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kStudioComp",
+          "thrMinDb": 0,
+          "thrMaxDb": -40,
+          "ratioMin": 1.5,
+          "ratioMax": 40,
+          "atkMinMs": 1.0,
+          "atkMaxMs": 15,
+          "relMinMs": 40,
+          "relMaxMs": 800,
+          "kneeDb": 0.5,
+          "rmsMs": 12,
+          "makeMinDb": 0,
+          "makeMaxDb": 20,
+          "mixFixed": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Threshold",
+      "param": "p0",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Ratio",
+      "param": "p1",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Attack",
+      "param": "p2",
+      "index": 2,
+      "default": 0.3
+    },
+    {
+      "label": "Release",
+      "param": "p3",
+      "index": 3,
+      "default": 0.4
+    },
+    {
+      "label": "Output",
+      "param": "p4",
+      "index": 4,
+      "default": 0.35
+    }
+  ],
+  "fixed_params": {
+    "p5": 1.0,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "rack_units": 2,
+  "art": "art/vca_comp_160.svg",
+  "palette": {
+    "body": "#1f1f23",
+    "accent": "#ffd166"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the technology class; not a capture or sample of any product"
+}

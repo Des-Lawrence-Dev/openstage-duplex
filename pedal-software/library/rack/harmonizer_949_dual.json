@@ -1,0 +1,76 @@
+{
+  "schema": "pedal-library/rack/1",
+  "id": "harmonizer_949_dual",
+  "name": "Harmonizer 949 Dual",
+  "category": "rack",
+  "description": "Rack harmonizer with wide interval range and smooth long-grain mode (mono approximation of the dual unit).",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "pitch",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kPitch",
+          "semiLo": -12,
+          "semiHi": 12,
+          "glideMs": 20,
+          "grainMs": 60,
+          "delayMaxMs": 200
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Pitch",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Mix",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Feedback",
+      "param": "p2",
+      "index": 2,
+      "default": 0.1
+    },
+    {
+      "label": "Delay",
+      "param": "p3",
+      "index": 3,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "p4": 0.5,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "rack_units": 2,
+  "art": "art/harmonizer_949_dual.svg",
+  "palette": {
+    "body": "#4a4e69",
+    "accent": "#f2e9e4"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the technology class; not a capture or sample of any product"
+}

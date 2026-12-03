@@ -1,0 +1,66 @@
+{
+  "schema": "pedal-library/rack/1",
+  "id": "sonic_lift_482",
+  "name": "Sonic Lift 482",
+  "category": "rack",
+  "description": "Phase-aligned maximizer: low band delayed ~2.5 ms, dynamic high-band lift and low contour.",
+  "era_style": "1990s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "enhancer",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kMaximizer"
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Process",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Lo Contour",
+      "param": "p1",
+      "index": 1,
+      "default": 0.4
+    },
+    {
+      "label": "Level",
+      "param": "p2",
+      "index": 2,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "p3": 0.5,
+    "p4": 0.5,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "rack_units": 2,
+  "art": "art/sonic_lift_482.svg",
+  "palette": {
+    "body": "#14213d",
+    "accent": "#fca311"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the technology class; not a capture or sample of any product"
+}

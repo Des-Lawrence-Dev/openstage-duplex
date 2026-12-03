@@ -1,0 +1,119 @@
+{
+  "family": "rack",
+  "count": 16,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "fet_limiter_1186",
+      "name": "FET Limiter 1186",
+      "category": "rack",
+      "manifest": "rack/fet_limiter_1186.json",
+      "art": "art/fet_limiter_1186.svg"
+    },
+    {
+      "id": "opto_leveler_2b",
+      "name": "Opto Leveler 2B",
+      "category": "rack",
+      "manifest": "rack/opto_leveler_2b.json",
+      "art": "art/opto_leveler_2b.svg"
+    },
+    {
+      "id": "vari_mu_stereo_670",
+      "name": "Vari-Mu Bus 670",
+      "category": "rack",
+      "manifest": "rack/vari_mu_stereo_670.json",
+      "art": "art/vari_mu_stereo_670.svg"
+    },
+    {
+      "id": "vca_comp_160",
+      "name": "VCA Comp 160",
+      "category": "rack",
+      "manifest": "rack/vca_comp_160.json",
+      "art": "art/vca_comp_160.svg"
+    },
+    {
+      "id": "diode_bridge_comp_3609",
+      "name": "Diode-Bridge Comp 3609",
+      "category": "rack",
+      "manifest": "rack/diode_bridge_comp_3609.json",
+      "art": "art/diode_bridge_comp_3609.svg"
+    },
+    {
+      "id": "glue_bus_comp_sl",
+      "name": "Glue Bus Comp SL",
+      "category": "rack",
+      "manifest": "rack/glue_bus_comp_sl.json",
+      "art": "art/glue_bus_comp_sl.svg"
+    },
+    {
+      "id": "distress_comp_dr1",
+      "name": "Distress Comp DR-1",
+      "category": "rack",
+      "manifest": "rack/distress_comp_dr1.json",
+      "art": "art/distress_comp_dr1.svg"
+    },
+    {
+      "id": "drawn_gate_ds2",
+      "name": "Drawn Gate DS-2",
+      "category": "rack",
+      "manifest": "rack/drawn_gate_ds2.json",
+      "art": "art/drawn_gate_ds2.svg"
+    },
+    {
+      "id": "passive_tube_eq_p1",
+      "name": "Passive Tube EQ P1",
+      "category": "rack",
+      "manifest": "rack/passive_tube_eq_p1.json",
+      "art": "art/passive_tube_eq_p1.svg"
+    },
+    {
+      "id": "prop_q_eq_550",
+      "name": "Proportional-Q EQ 550",
+      "category": "rack",
+      "manifest": "rack/prop_q_eq_550.json",
+      "art": "art/prop_q_eq_550.svg"
+    },
+    {
+      "id": "console_strip_1074",
+      "name": "Console Strip 1074",
+      "category": "rack",
+      "manifest": "rack/console_strip_1074.json",
+      "art": "art/console_strip_1074.svg"
+    },
+    {
+      "id": "harmonic_exciter_ax",
+      "name": "Harmonic Exciter AX",
+      "category": "rack",
+      "manifest": "rack/harmonic_exciter_ax.json",
+      "art": "art/harmonic_exciter_ax.svg"
+    },
+    {
+      "id": "sonic_lift_482",
+      "name": "Sonic Lift 482",
+      "category": "rack",
+      "manifest": "rack/sonic_lift_482.json",
+      "art": "art/sonic_lift_482.svg"
+    },
+    {
+      "id": "harmonizer_910",
+      "name": "Harmonizer 910",
+      "category": "rack",
+      "manifest": "rack/harmonizer_910.json",
+      "art": "art/harmonizer_910.svg"
+    },
+    {
+      "id": "harmonizer_949_dual",
+      "name": "Harmonizer 949 Dual",
+      "category": "rack",
+      "manifest": "rack/harmonizer_949_dual.json",
+      "art": "art/harmonizer_949_dual.svg"
+    },
+    {
+      "id": "multi_harmonizer_3k",
+      "name": "Multi Harmonizer 3K",
+      "category": "rack",
+      "manifest": "rack/multi_harmonizer_3k.json",
+      "art": "art/multi_harmonizer_3k.svg"
+    }
+  ]
+}

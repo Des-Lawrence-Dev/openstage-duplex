@@ -1,0 +1,165 @@
+{
+  "schema": "pedal-library/rack/1",
+  "id": "passive_tube_eq_p1",
+  "name": "Passive Tube EQ P1",
+  "category": "rack",
+  "description": "Boost-and-cut passive EQ: stepped low shelf with simultaneous boost/atten, bell boost and high atten.",
+  "era_style": "1950s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "eq",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kStudioEq",
+          "nBands": 4,
+          "eqSat": 0.9,
+          "outTrimDb": 0,
+          "pIn": 8,
+          "inMinDb": -12,
+          "inMaxDb": 12,
+          "band": [
+            {
+              "kind": 0,
+              "fl": [
+                20,
+                30,
+                60,
+                100
+              ],
+              "nf": 4,
+              "pFreq": 0,
+              "pGain": 1,
+              "gRangeDb": 14,
+              "bipolar": 0,
+              "q": 0.6,
+              "propQ": 0
+            },
+            {
+              "kind": 0,
+              "fl": [
+                20,
+                30,
+                60,
+                100
+              ],
+              "nf": 4,
+              "pFreq": 0,
+              "pGain": 2,
+              "gRangeDb": -16,
+              "bipolar": 0,
+              "q": 0.6,
+              "propQ": 0
+            },
+            {
+              "kind": 2,
+              "fl": [
+                3000,
+                4000,
+                5000,
+                8000,
+                10000,
+                12000,
+                16000
+              ],
+              "nf": 7,
+              "pFreq": 3,
+              "pGain": 4,
+              "gRangeDb": 16,
+              "bipolar": 0,
+              "q": 0.9,
+              "propQ": 0
+            },
+            {
+              "kind": 1,
+              "fl": [
+                5000,
+                10000,
+                20000
+              ],
+              "nf": 3,
+              "pFreq": 5,
+              "pGain": 6,
+              "gRangeDb": -16,
+              "bipolar": 0,
+              "q": 0.7,
+              "propQ": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Lo Freq",
+      "param": "p0",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Lo Boost",
+      "param": "p1",
+      "index": 1,
+      "default": 0.0
+    },
+    {
+      "label": "Lo Cut",
+      "param": "p2",
+      "index": 2,
+      "default": 0.0
+    },
+    {
+      "label": "Hi Freq",
+      "param": "p3",
+      "index": 3,
+      "default": 0.5
+    },
+    {
+      "label": "Hi Boost",
+      "param": "p4",
+      "index": 4,
+      "default": 0.0
+    },
+    {
+      "label": "Cut Freq",
+      "param": "p5",
+      "index": 5,
+      "default": 0.4
+    },
+    {
+      "label": "Hi Cut",
+      "param": "p6",
+      "index": 6,
+      "default": 0.0
+    },
+    {
+      "label": "Level",
+      "param": "p8",
+      "index": 8,
+      "default": 0.5
+    }
+  ],
+  "fixed_params": {
+    "p7": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "rack_units": 2,
+  "art": "art/passive_tube_eq_p1.svg",
+  "palette": {
+    "body": "#3b3b3a",
+    "accent": "#e9c46a"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the technology class; not a capture or sample of any product"
+}

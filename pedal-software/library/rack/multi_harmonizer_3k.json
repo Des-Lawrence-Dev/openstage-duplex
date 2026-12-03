@@ -1,0 +1,76 @@
+{
+  "schema": "pedal-library/rack/1",
+  "id": "multi_harmonizer_3k",
+  "name": "Multi Harmonizer 3K",
+  "category": "rack",
+  "description": "Wide-range harmonizer (\u00b124 semitones) with shifted-feedback delay up to 1 s.",
+  "era_style": "1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "pitch",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kPitch",
+          "semiLo": -24,
+          "semiHi": 24,
+          "glideMs": 25,
+          "grainMs": 45,
+          "delayMaxMs": 1000
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Pitch",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Mix",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Feedback",
+      "param": "p2",
+      "index": 2,
+      "default": 0.2
+    },
+    {
+      "label": "Delay",
+      "param": "p3",
+      "index": 3,
+      "default": 0.25
+    }
+  ],
+  "fixed_params": {
+    "p4": 0.5,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "rack_units": 2,
+  "art": "art/multi_harmonizer_3k.svg",
+  "palette": {
+    "body": "#003049",
+    "accent": "#fcbf49"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the technology class; not a capture or sample of any product"
+}

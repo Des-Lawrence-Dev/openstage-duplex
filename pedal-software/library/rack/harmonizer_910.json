@@ -1,0 +1,76 @@
+{
+  "schema": "pedal-library/rack/1",
+  "id": "harmonizer_910",
+  "name": "Harmonizer 910",
+  "category": "rack",
+  "description": "First-generation rack harmonizer: shift, feedback and delay with glitchy small-grain character.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "dynamics_filter",
+    "kind": "pitch",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kPitch",
+          "semiLo": -12,
+          "semiHi": 12,
+          "glideMs": 40,
+          "grainMs": 30,
+          "delayMaxMs": 100
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Pitch",
+      "param": "p0",
+      "index": 0,
+      "default": 0.5
+    },
+    {
+      "label": "Mix",
+      "param": "p1",
+      "index": 1,
+      "default": 0.5
+    },
+    {
+      "label": "Feedback",
+      "param": "p2",
+      "index": 2,
+      "default": 0.0
+    },
+    {
+      "label": "Delay",
+      "param": "p3",
+      "index": 3,
+      "default": 0.0
+    }
+  ],
+  "fixed_params": {
+    "p4": 0.5,
+    "p5": 0.5,
+    "p6": 0.5,
+    "p7": 0.5,
+    "p8": 0.5,
+    "p9": 0.5,
+    "p10": 0.5,
+    "p11": 0.5
+  },
+  "rack_units": 2,
+  "art": "art/harmonizer_910.svg",
+  "palette": {
+    "body": "#6d6875",
+    "accent": "#ffcdb2"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the technology class; not a capture or sample of any product"
+}
