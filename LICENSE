@@ -1,0 +1,115 @@
+Openstage Revenue-Share Source License (ORSL) v1.0
+
+Copyright (c) 2026 Desmond Lawrence ("Licensor"). All rights reserved except as granted below.
+Project: Openstage Duplex (https://github.com/Des-Lawrence-Dev/openstage-duplex)
+
+DRAFT NOTICE: This is a custom, source-available licence. It is NOT an
+OSI-approved open-source licence. Have a solicitor review it before relying on
+it commercially.
+
+1. DEFINITIONS
+
+"Work" means everything in this repository: software, firmware, hardware
+designs (schematics, PCB layouts, chassis/CAD files), documentation, and
+artwork, including any new version Licensor publishes.
+
+"Derivative" means anything that copies, adapts, translates or is built from
+the Work or any substantial part of it, including hardware built from the
+design files.
+
+"Commercial Use" means any use of the Work or a Derivative to earn money,
+including: selling, renting, licensing or leasing the Work, a Derivative, or
+any product or device containing or built from either; selling pre-built or
+kit units; offering a paid service, subscription or hosted service that
+relies on the Work or a Derivative; and crowdfunding or pre-selling any such
+product or service.
+
+"Commercial Revenue" means all money or other value received, before
+deductions for costs, from Commercial Use, less only sales taxes (VAT) and
+refunds actually paid. It means revenue, not profit.
+
+2. FREE USES
+
+You may, free of charge, use, copy, study, modify and share the Work for
+personal, hobby, educational, research and other non-commercial purposes. This
+includes building units for your own use, and sharing the Work or your
+modifications for free, provided this licence travels with it.
+
+3. COMMERCIAL USE: 20% REVENUE SHARE
+
+3.1 Commercial Use is permitted only if you pay Licensor 20% of all
+Commercial Revenue.
+
+3.2 Payment is due within 30 days after the end of each calendar quarter in
+which you received Commercial Revenue, with a written statement showing the
+revenue and the calculation.
+
+3.3 You must keep accurate records for six years. On 30 days' written notice,
+Licensor may have an independent accountant audit them. If an audit shows an
+underpayment of more than 5%, you bear the audit cost. Underpayments carry
+interest at 4% over the Bank of England base rate.
+
+3.4 The 20% share applies to Commercial Revenue from Derivatives and from
+products that incorporate the Work, whoever makes them. Licensor may agree a
+different rate in a separate written agreement.
+
+3.5 A contract manufacturer who builds units solely for Licensor, or for
+you under a Commercial Use you have already paid for, does not owe a second
+share on the same units.
+
+4. OWNERSHIP
+
+4.1 Licensor owns the Work. Nothing in this licence transfers ownership to you.
+
+4.2 You own your own independent original work that only interoperates with
+the Work, but any Derivative remains subject to this licence.
+
+4.3 Contributions: if you submit a contribution to the Work, you assign to
+Licensor all rights in it (or, where assignment is not possible, grant
+Licensor a perpetual, worldwide, irrevocable, royalty-free, sublicensable
+licence to use it for any purpose), and you confirm you have the right to do
+so. Contributors receive no revenue share unless agreed in writing.
+
+5. CONDITIONS
+
+5.1 Keep this licence and Licensor's copyright notice in every copy and
+Derivative.
+
+5.2 Credit: every copy, Derivative, product page, manual and repository that
+uses the Work must credit the original, in a place a reasonable reader will
+see, with the words: "Based on Openstage Duplex by Desmond Lawrence".
+
+5.3 Derivatives must be licensed under this licence. You may not sublicense
+the Work on different terms.
+
+5.4 Third-party plug-ins, models, profiles, and trademarks (including any
+named amp, pedal or brand) remain the property of their owners and are not
+licensed by this licence.
+
+5.5 Licensor's name and any product marks are not licensed. You may not imply
+endorsement.
+
+6. TERMINATION
+
+If you breach this licence, including by not paying under Section 3 or by
+removing the credit required by Section 5.2, your rights end. They are
+reinstated if you remedy the breach within 30 days of written notice, unless
+it is a repeat breach.
+
+7. NO WARRANTY; LIMIT OF LIABILITY
+
+The Work is provided "as is", with no warranty of any kind. Hardware built
+from these designs involves mains-powered electronics: you are solely
+responsible for safety, EMC, CE/UKCA and other compliance of anything you
+build or sell. To the fullest extent the law allows, Licensor is not liable
+for any loss or damage arising from the Work. Nothing excludes liability that
+cannot be excluded by law.
+
+8. GENERAL
+
+This licence is governed by the laws of England and Wales, and the courts of
+England and Wales have exclusive jurisdiction. If any part is unenforceable,
+the rest continues. Licensor may publish new versions of this licence; the
+version in force when you received the Work applies to that copy.
+
+Contact: desmondlawrence50@yahoo.com
