@@ -1,0 +1,72 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "stereo_delay_sd3",
+  "name": "Stereo Delay SD-3",
+  "category": "delay",
+  "description": "Studio digital delay with built-in modulation: hi-fi repeats, chorus and flange-style sweeps.",
+  "era_style": "late 1970s rack style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 1,
+      "timeMaxMs": 1500,
+      "aux3Role": 2,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kDigital",
+          "lpMinHz": 9000,
+          "lpMaxHz": 20000,
+          "hpHz": 20,
+          "slewMs": 40,
+          "fbMax": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Mod",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.3
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55,
+    "aux2": 0.5
+  },
+  "art": "art/stereo_delay_sd3.svg",
+  "palette": {
+    "body": "#212529",
+    "accent": "#e63946"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

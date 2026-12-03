@@ -1,0 +1,83 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "memory_lane_deluxe",
+  "name": "Memory Lane Deluxe",
+  "category": "delay",
+  "description": "Longer analogue delay with dedicated chorus/vibrato rate and depth.",
+  "era_style": "late 1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "bbd",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 25,
+      "timeMaxMs": 550,
+      "aux2Role": 2,
+      "aux3Role": 3,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kBBD",
+          "bbdStages": 4096,
+          "bbdBw": 0.75,
+          "lpMinHz": 900,
+          "lpMaxHz": 3800,
+          "hpHz": 60,
+          "satDrive": 1.4,
+          "slewMs": 120,
+          "fbMax": 1.08,
+          "modRateHz": 1.0,
+          "modDepthMs": 0.9
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Depth",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.35
+    },
+    {
+      "label": "Rate",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55
+  },
+  "art": "art/memory_lane_deluxe.svg",
+  "palette": {
+    "body": "#344e41",
+    "accent": "#f8f9fa"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

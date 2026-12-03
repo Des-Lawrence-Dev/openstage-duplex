@@ -1,0 +1,69 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "warm_analog_84",
+  "name": "Warm Analog 84",
+  "category": "delay",
+  "description": "Tighter, slightly brighter successor with cleaner repeats.",
+  "era_style": "mid 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "bbd",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 20,
+      "timeMaxMs": 300,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kBBD",
+          "bbdStages": 4096,
+          "bbdBw": 0.8,
+          "lpMinHz": 1300,
+          "lpMaxHz": 5200,
+          "hpHz": 60,
+          "satDrive": 0.8,
+          "slewMs": 120,
+          "fbMax": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/warm_analog_84.svg",
+  "palette": {
+    "body": "#9d4edd",
+    "accent": "#fff3ff"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

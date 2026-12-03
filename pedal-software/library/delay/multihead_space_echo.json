@@ -1,0 +1,97 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "multihead_space_echo",
+  "name": "Multihead Space Echo",
+  "category": "delay",
+  "description": "Three-head tape echo with twelve-style head combinations and lush swirl.",
+  "era_style": "mid 1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "tape",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 50,
+      "timeMaxMs": 330,
+      "aux3Role": 1,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kTape",
+          "lpMinHz": 1800,
+          "lpMaxHz": 6500,
+          "hpHz": 70,
+          "satDrive": 1.8,
+          "bumpHz": 90,
+          "bumpDb": 2.0,
+          "gapLpHz": 7000,
+          "wowHz": 0.8,
+          "wowMs": 0.16,
+          "flutterHz": 7.5,
+          "flutterMs": 0.025,
+          "driftMs": 0.05,
+          "slewMs": 220,
+          "fbMax": 1.05,
+          "numHeads": 3,
+          "headRatio": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "headGain": [
+            1.0,
+            0.85,
+            0.7
+          ]
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Heads",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5
+  },
+  "art": "art/multihead_space_echo.svg",
+  "palette": {
+    "body": "#1d3557",
+    "accent": "#f1faee"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

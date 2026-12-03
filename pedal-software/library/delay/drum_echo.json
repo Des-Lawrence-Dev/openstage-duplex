@@ -1,0 +1,97 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "drum_echo",
+  "name": "Drum Echo",
+  "category": "delay",
+  "description": "Magnetic-drum echo: smooth, swirling, slightly murky repeats.",
+  "era_style": "1950s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "tape",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 60,
+      "timeMaxMs": 420,
+      "aux3Role": 1,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kTape",
+          "lpMinHz": 1400,
+          "lpMaxHz": 4800,
+          "hpHz": 70,
+          "satDrive": 1.2,
+          "bumpHz": 90,
+          "bumpDb": 2.0,
+          "gapLpHz": 7000,
+          "wowHz": 1.1,
+          "wowMs": 0.2,
+          "flutterHz": 7.5,
+          "flutterMs": 0.01,
+          "driftMs": 0.05,
+          "slewMs": 300,
+          "fbMax": 1.0,
+          "numHeads": 3,
+          "headRatio": [
+            1.0,
+            1.6,
+            2.6
+          ],
+          "headGain": [
+            1.0,
+            0.8,
+            0.6
+          ]
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Heads",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.4
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5
+  },
+  "art": "art/drum_echo.svg",
+  "palette": {
+    "body": "#7f5539",
+    "accent": "#ede0d4"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

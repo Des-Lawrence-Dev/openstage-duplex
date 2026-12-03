@@ -1,0 +1,122 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "time_warp_delay",
+  "name": "Time Warp Delay",
+  "category": "delay",
+  "description": "Studio multi-algorithm delay with ducking and tempo subdivisions.",
+  "era_style": "2010s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 5,
+      "timeMaxMs": 3000,
+      "aux2Role": 1,
+      "aux3Role": 2,
+      "numVoices": 4,
+      "voices": [
+        {
+          "type": "kDigital",
+          "lpMinHz": 6000,
+          "lpMaxHz": 16000,
+          "hpHz": 30,
+          "slewMs": 60,
+          "fbMax": 1.0,
+          "duck": 0.4
+        },
+        {
+          "type": "kTape",
+          "lpMinHz": 1800,
+          "lpMaxHz": 6500,
+          "hpHz": 70,
+          "satDrive": 1.5,
+          "bumpHz": 90,
+          "bumpDb": 2.0,
+          "gapLpHz": 7000,
+          "wowHz": 0.8,
+          "wowMs": 0.12,
+          "flutterHz": 7.5,
+          "flutterMs": 0.025,
+          "driftMs": 0.05,
+          "slewMs": 220,
+          "fbMax": 1.0
+        },
+        {
+          "type": "kBBD",
+          "bbdStages": 4096,
+          "bbdBw": 0.75,
+          "lpMinHz": 1100,
+          "lpMaxHz": 5000,
+          "hpHz": 60,
+          "satDrive": 1.1,
+          "slewMs": 120,
+          "fbMax": 1.0,
+          "modRateHz": 0.5,
+          "modDepthMs": 0.25
+        },
+        {
+          "type": "kReverse",
+          "lpMinHz": 4000,
+          "lpMaxHz": 14000,
+          "hpHz": 40,
+          "slewMs": 80,
+          "fbMax": 0.9,
+          "duck": 0.3
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 3,
+      "default": 0.55
+    },
+    {
+      "label": "Mode",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.1
+    },
+    {
+      "label": "Subdiv",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {},
+  "art": "art/time_warp_delay.svg",
+  "palette": {
+    "body": "#212529",
+    "accent": "#e9ecef"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

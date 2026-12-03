@@ -1,0 +1,71 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "memory_lane",
+  "name": "Memory Lane",
+  "category": "delay",
+  "description": "Dark, chorused analogue repeats with self-oscillating feedback.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "bbd",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 25,
+      "timeMaxMs": 550,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kBBD",
+          "bbdStages": 4096,
+          "bbdBw": 0.75,
+          "lpMinHz": 900,
+          "lpMaxHz": 3600,
+          "hpHz": 60,
+          "satDrive": 1.4,
+          "slewMs": 120,
+          "fbMax": 1.08,
+          "modRateHz": 0.55,
+          "modDepthMs": 0.35
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/memory_lane.svg",
+  "palette": {
+    "body": "#3a5a40",
+    "accent": "#dad7cd"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

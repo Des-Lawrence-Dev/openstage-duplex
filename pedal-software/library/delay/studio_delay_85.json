@@ -1,0 +1,73 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "studio_delay_85",
+  "name": "Studio Delay 85",
+  "category": "delay",
+  "description": "Rack-grade hi-fi digital delay with ducking and subdivisions.",
+  "era_style": "mid 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 1,
+      "timeMaxMs": 3000,
+      "aux3Role": 2,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kDigital",
+          "lpMinHz": 9000,
+          "lpMaxHz": 20000,
+          "hpHz": 20,
+          "slewMs": 30,
+          "fbMax": 1.0,
+          "duck": 0.55
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Subdiv",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55,
+    "aux2": 0.5
+  },
+  "art": "art/studio_delay_85.svg",
+  "palette": {
+    "body": "#14213d",
+    "accent": "#fca311"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

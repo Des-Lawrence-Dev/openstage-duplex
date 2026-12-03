@@ -1,0 +1,74 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "pitch_delay_42",
+  "name": "Pitch Delay 42",
+  "category": "delay",
+  "description": "Early rack digital delay with grainy lo-fi converters and short-time modulation.",
+  "era_style": "early 1980s rack style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 1,
+      "timeMaxMs": 1600,
+      "aux3Role": 2,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kDigital",
+          "lpMinHz": 5000,
+          "lpMaxHz": 12000,
+          "hpHz": 30,
+          "slewMs": 60,
+          "fbMax": 1.0,
+          "bits": 14,
+          "holdHz": 36000
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Mod",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.2
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55,
+    "aux2": 0.5
+  },
+  "art": "art/pitch_delay_42.svg",
+  "palette": {
+    "body": "#1d3557",
+    "accent": "#a8dadc"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "analog_82_compact",
+  "name": "Analog 82 Compact",
+  "category": "delay",
+  "description": "Clean-ish analogue delay with a clear, present top end.",
+  "era_style": "early 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "bbd",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 25,
+      "timeMaxMs": 600,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kBBD",
+          "bbdStages": 4096,
+          "bbdBw": 0.8,
+          "lpMinHz": 1500,
+          "lpMaxHz": 6000,
+          "hpHz": 60,
+          "satDrive": 0.7,
+          "slewMs": 120,
+          "fbMax": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 3,
+      "default": 0.55
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/analog_82_compact.svg",
+  "palette": {
+    "body": "#2a9d8f",
+    "accent": "#264653"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

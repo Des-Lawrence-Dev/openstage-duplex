@@ -1,0 +1,77 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "carbon_delay",
+  "name": "Carbon Delay",
+  "category": "delay",
+  "description": "Modern take on warm analogue delay with a chorus-to-vibrato mod.",
+  "era_style": "2000s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "bbd",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 20,
+      "timeMaxMs": 600,
+      "aux2Role": 2,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kBBD",
+          "bbdStages": 4096,
+          "bbdBw": 0.72,
+          "lpMinHz": 1000,
+          "lpMaxHz": 4200,
+          "hpHz": 60,
+          "satDrive": 1.1,
+          "slewMs": 120,
+          "fbMax": 1.0,
+          "modRateHz": 0.6,
+          "modDepthMs": 0.5
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Mod",
+      "param": "aux2",
+      "index": 4,
+      "default": 0.3
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55,
+    "aux3": 0.5
+  },
+  "art": "art/carbon_delay.svg",
+  "palette": {
+    "body": "#212529",
+    "accent": "#ced4da"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

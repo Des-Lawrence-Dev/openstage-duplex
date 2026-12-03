@@ -1,0 +1,73 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "sampling_delay_dmx",
+  "name": "Sampling Delay DMX",
+  "category": "delay",
+  "description": "Long, clean 80s rack delay with crisp transients and a hint of converter grit.",
+  "era_style": "early 1980s rack style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 1,
+      "timeMaxMs": 3000,
+      "aux3Role": 2,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kDigital",
+          "lpMinHz": 8000,
+          "lpMaxHz": 17000,
+          "hpHz": 25,
+          "slewMs": 30,
+          "fbMax": 1.0,
+          "bits": 16
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Subdiv",
+      "param": "aux3",
+      "index": 5,
+      "default": 0.1
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55,
+    "aux2": 0.5
+  },
+  "art": "art/sampling_delay_dmx.svg",
+  "palette": {
+    "body": "#3a0ca3",
+    "accent": "#f1faee"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "reel_echo_60",
+  "name": "Reel Echo 60",
+  "category": "delay",
+  "description": "Warm 1960s reel-to-reel echo: soft repeats, gentle wobble.",
+  "era_style": "1960s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "tape",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 70,
+      "timeMaxMs": 650,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kTape",
+          "lpMinHz": 1800,
+          "lpMaxHz": 6500,
+          "hpHz": 70,
+          "satDrive": 1.5,
+          "bumpHz": 90,
+          "bumpDb": 2.0,
+          "gapLpHz": 7000,
+          "wowHz": 0.8,
+          "wowMs": 0.12,
+          "flutterHz": 7.5,
+          "flutterMs": 0.025,
+          "driftMs": 0.05,
+          "slewMs": 220,
+          "fbMax": 1.0,
+          "preGainDb": 0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 3,
+      "default": 0.55
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/reel_echo_60.svg",
+  "palette": {
+    "body": "#4a3b2a",
+    "accent": "#f2d49b"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

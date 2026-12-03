@@ -1,0 +1,161 @@
+{
+  "family": "delay",
+  "count": 22,
+  "generated": "2026-12-03",
+  "items": [
+    {
+      "id": "reel_echo_60",
+      "name": "Reel Echo 60",
+      "category": "delay",
+      "manifest": "delay/reel_echo_60.json",
+      "art": "art/reel_echo_60.svg"
+    },
+    {
+      "id": "reel_echo_70",
+      "name": "Reel Echo 70",
+      "category": "delay",
+      "manifest": "delay/reel_echo_70.json",
+      "art": "art/reel_echo_70.svg"
+    },
+    {
+      "id": "multihead_space_echo",
+      "name": "Multihead Space Echo",
+      "category": "delay",
+      "manifest": "delay/multihead_space_echo.json",
+      "art": "art/multihead_space_echo.svg"
+    },
+    {
+      "id": "drum_echo",
+      "name": "Drum Echo",
+      "category": "delay",
+      "manifest": "delay/drum_echo.json",
+      "art": "art/drum_echo.svg"
+    },
+    {
+      "id": "british_tape_copier",
+      "name": "British Tape Copier",
+      "category": "delay",
+      "manifest": "delay/british_tape_copier.json",
+      "art": "art/british_tape_copier.svg"
+    },
+    {
+      "id": "boutique_tube_tape",
+      "name": "Boutique Tube Tape",
+      "category": "delay",
+      "manifest": "delay/boutique_tube_tape.json",
+      "art": "art/boutique_tube_tape.svg"
+    },
+    {
+      "id": "memory_lane",
+      "name": "Memory Lane",
+      "category": "delay",
+      "manifest": "delay/memory_lane.json",
+      "art": "art/memory_lane.svg"
+    },
+    {
+      "id": "memory_lane_deluxe",
+      "name": "Memory Lane Deluxe",
+      "category": "delay",
+      "manifest": "delay/memory_lane_deluxe.json",
+      "art": "art/memory_lane_deluxe.svg"
+    },
+    {
+      "id": "warm_analog_81",
+      "name": "Warm Analog 81",
+      "category": "delay",
+      "manifest": "delay/warm_analog_81.json",
+      "art": "art/warm_analog_81.svg"
+    },
+    {
+      "id": "warm_analog_84",
+      "name": "Warm Analog 84",
+      "category": "delay",
+      "manifest": "delay/warm_analog_84.json",
+      "art": "art/warm_analog_84.svg"
+    },
+    {
+      "id": "analog_82_compact",
+      "name": "Analog 82 Compact",
+      "category": "delay",
+      "manifest": "delay/analog_82_compact.json",
+      "art": "art/analog_82_compact.svg"
+    },
+    {
+      "id": "carbon_delay",
+      "name": "Carbon Delay",
+      "category": "delay",
+      "manifest": "delay/carbon_delay.json",
+      "art": "art/carbon_delay.svg"
+    },
+    {
+      "id": "digital_83_compact",
+      "name": "Digital 83 Compact",
+      "category": "delay",
+      "manifest": "delay/digital_83_compact.json",
+      "art": "art/digital_83_compact.svg"
+    },
+    {
+      "id": "digital_86_compact",
+      "name": "Digital 86 Compact",
+      "category": "delay",
+      "manifest": "delay/digital_86_compact.json",
+      "art": "art/digital_86_compact.svg"
+    },
+    {
+      "id": "multimode_delay_99",
+      "name": "Multimode Delay 99",
+      "category": "delay",
+      "manifest": "delay/multimode_delay_99.json",
+      "art": "art/multimode_delay_99.svg"
+    },
+    {
+      "id": "studio_delay_85",
+      "name": "Studio Delay 85",
+      "category": "delay",
+      "manifest": "delay/studio_delay_85.json",
+      "art": "art/studio_delay_85.svg"
+    },
+    {
+      "id": "flash_delay",
+      "name": "Flash Delay",
+      "category": "delay",
+      "manifest": "delay/flash_delay.json",
+      "art": "art/flash_delay.svg"
+    },
+    {
+      "id": "time_warp_delay",
+      "name": "Time Warp Delay",
+      "category": "delay",
+      "manifest": "delay/time_warp_delay.json",
+      "art": "art/time_warp_delay.svg"
+    },
+    {
+      "id": "timeline_delay",
+      "name": "Timeline Delay",
+      "category": "delay",
+      "manifest": "delay/timeline_delay.json",
+      "art": "art/timeline_delay.svg"
+    },
+    {
+      "id": "stereo_delay_sd3",
+      "name": "Stereo Delay SD-3",
+      "category": "delay",
+      "manifest": "delay/stereo_delay_sd3.json",
+      "art": "art/stereo_delay_sd3.svg"
+    },
+    {
+      "id": "pitch_delay_42",
+      "name": "Pitch Delay 42",
+      "category": "delay",
+      "manifest": "delay/pitch_delay_42.json",
+      "art": "art/pitch_delay_42.svg"
+    },
+    {
+      "id": "sampling_delay_dmx",
+      "name": "Sampling Delay DMX",
+      "category": "delay",
+      "manifest": "delay/sampling_delay_dmx.json",
+      "art": "art/sampling_delay_dmx.svg"
+    }
+  ]
+}

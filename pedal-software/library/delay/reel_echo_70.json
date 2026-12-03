@@ -1,0 +1,81 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "reel_echo_70",
+  "name": "Reel Echo 70",
+  "category": "delay",
+  "description": "Transistor-preamp reel echo: brighter, pushes the front of an amp.",
+  "era_style": "1970s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "tape",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 70,
+      "timeMaxMs": 650,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kTape",
+          "lpMinHz": 2500,
+          "lpMaxHz": 9000,
+          "hpHz": 70,
+          "satDrive": 2.4,
+          "bumpHz": 90,
+          "bumpDb": 2.0,
+          "gapLpHz": 7000,
+          "wowHz": 0.8,
+          "wowMs": 0.09,
+          "flutterHz": 7.5,
+          "flutterMs": 0.025,
+          "driftMs": 0.05,
+          "slewMs": 220,
+          "fbMax": 1.0,
+          "preGainDb": 7
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    },
+    {
+      "label": "Tone",
+      "param": "tone",
+      "index": 3,
+      "default": 0.65
+    }
+  ],
+  "fixed_params": {
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/reel_echo_70.svg",
+  "palette": {
+    "body": "#2f3e46",
+    "accent": "#cad2c5"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}

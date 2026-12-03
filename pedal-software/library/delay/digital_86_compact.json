@@ -1,0 +1,66 @@
+{
+  "schema": "pedal-library/delay/1",
+  "id": "digital_86_compact",
+  "name": "Digital 86 Compact",
+  "category": "delay",
+  "description": "Clean, simple, ubiquitous digital delay.",
+  "era_style": "mid 1980s style",
+  "version": "0.1.0",
+  "license": "MIT (original implementation)",
+  "engine": {
+    "family": "delay",
+    "kind": "digital",
+    "oversampling": 1,
+    "latency_samples": 0,
+    "config": {
+      "timeMinMs": 12,
+      "timeMaxMs": 800,
+      "numVoices": 1,
+      "voices": [
+        {
+          "type": "kDigital",
+          "lpMinHz": 6000,
+          "lpMaxHz": 16000,
+          "hpHz": 30,
+          "slewMs": 60,
+          "fbMax": 1.0
+        }
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "Time",
+      "param": "time",
+      "index": 0,
+      "default": 0.45
+    },
+    {
+      "label": "Repeats",
+      "param": "feedback",
+      "index": 1,
+      "default": 0.35
+    },
+    {
+      "label": "Mix",
+      "param": "mix",
+      "index": 2,
+      "default": 0.35
+    }
+  ],
+  "fixed_params": {
+    "tone": 0.55,
+    "aux2": 0.5,
+    "aux3": 0.5
+  },
+  "art": "art/digital_86_compact.svg",
+  "palette": {
+    "body": "#0077b6",
+    "accent": "#f8f9fa"
+  },
+  "circuit_basis": {
+    "level": "approximate",
+    "fitted": []
+  },
+  "model_status": "behavioural model of the delay technology; not a capture or sample of any product"
+}
