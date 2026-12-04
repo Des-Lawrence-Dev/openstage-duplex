@@ -10,27 +10,36 @@
 
 > Design stage. Renders, UI mockups, architecture notes and an early software prototype exist (the software prototype is published in `pedal-software/` and `companion-software/`; it has not been tested on real hardware). **No physical prototype has been built yet.**
 
-## Design renders
+## 3D model views
 
-![Front view](docs/images/render-front.png)
+Captured from the interactive 3D build-design model (assembled and exploded):
 
-![Rear panel](docs/images/render-rear.png)
-
-| | |
-|---|---|
-| ![Top](docs/images/render-top.png) | ![Screen close-up](docs/images/render-screen-closeup.png) |
-| ![Rear close-up](docs/images/render-rear-closeup.png) | |
-
-## Screen UI mockups
-
-Early simulator screens (the on-device UI is still being designed):
+![Front 3/4 view](docs/images/3d-assembled-front.png)
 
 | | |
 |---|---|
-| ![Perform](docs/images/ui-gig-perform.png) | ![Backing track](docs/images/ui-gig-backing.png) |
-| ![Default perform](docs/images/ui-default-perform.png) | ![System](docs/images/ui-default-system.png) |
+| ![Rear 3/4 view with connectors](docs/images/3d-assembled-rear.png) | ![Exploded view, side](docs/images/3d-exploded-side.png) |
+| ![Partly exploded](docs/images/3d-exploded-partial.png) | ![Fully exploded](docs/images/3d-exploded-full.png) |
 
-![Footswitch strips](docs/images/ui-footswitch-strips.png)
+## Front panel and rear panel
+
+![Front panel, top](docs/images/pedal-front-top.png)
+
+![Front panel, footswitches](docs/images/pedal-front-bottom.png)
+
+![Rear panel](docs/images/pedal-rear-panel.png)
+
+## On-device OS screens
+
+Captured from the live OS and UI demo (audio is simulated; this shows controls, routing and behaviour):
+
+| | |
+|---|---|
+| ![Perform](docs/images/os-perform.png) | ![Browse](docs/images/os-browse.png) |
+| ![Chain](docs/images/os-chain.png) | ![Backing tracks](docs/images/os-backing.png) |
+| ![Scenes](docs/images/os-scenes.png) | ![Host](docs/images/os-host.png) |
+
+![System](docs/images/os-system.png)
 
 ## Spec and cost
 
